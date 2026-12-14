@@ -1,0 +1,10 @@
+{
+  "type": "preload-native",
+  "name": "LeviShader",
+  "author": "danielzinn/claude",
+  "version": "2.14.0",
+  "entry": "LeviShader.so",
+  "minecraft_versions": [
+    "1.26.*"
+  ]
+}
