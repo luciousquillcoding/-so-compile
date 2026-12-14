@@ -1098,4 +1098,3539 @@ static const char kCloudNoiseB64[] =
     "VWFufIqNfm9gUkQ4LykpLzlFUmFvfo6Wk5KSlYl7bWBUSkI9PD9GT1pndIKQn669t66mn5qWlJSVmJyiqrKonJCFfHNtaGZlW1JMSEhMUltlcX"
     "6Lj4mEgYCChYmQmKGXjIF3b2llY2RnXk8/MCIXFBsoN0ZVZXFnXlhUU1ZbYmt2go6VjYaBfnx9f4SKkpulsLu4tbOztLOuq6mpq62yt7SqoJiR"
     "i4eEhIaJjpWdprC6sqymoqCfoKKZiXprXE5ANColJi45RVNicYCIeWtdUEQ5MjAyOURQXWt5iIFzZVhMNSwmJy44RVNhamttcnlsX1RJQTw7P0"
-    "VPWlRPTE1RWGFseISSkoR2aFtPRT05OT1FT1todoSLhoOCg4WDdGVXSj40LSw
+    "VPWlRPTE1RWGFseISSkoR2aFtPRT05OT1FT1todoSLhoOCg4WDdGVXSj40LSwwOURRXm18i5qpucS7tK6ppqSjpaersbitn5KFem9mXllWV1pf"
+    "W1hYW2BocXyIlJ2YlJGQkZSYnqWbjoF1amFaVVNUWF5URjktJSMoMj5MWml4dG1nZGNlanB4goyYo5uVkI2MjY+TmZ+osbvGyMO6saqkn5uamZ"
+    "ueoqiwt66mn5qWlJSVmJ2jqq+zuL66trKwr7CmloZ2Z1dIOSoeFRgiMD5OXW18g3RlVkc5LSQgJC05R1ZldIN7bF5PQiwfFxgiLz5NXGx7fYFz"
+    "ZVdJPTMtKzA5RFFfXlxdYWZueIKOm5mLfnFlW1JMSEhMUltmcn6EfHdzcnN2e29gUUI0Jx4cIi07SVhnd4aWprbFycO9ubW0s7S3u8C0pZeJfG"
+    "9jWFBJRkdLUVtlaGpvdn6Ik56rp6OhoJ+cmpqbk4V3al9UTEZDRElQWk9EOzUzNz5IVGJwfoJ7d3RzdXl+ho6Yo6+qpKCdnJyfoqeutb7Ex8K3"
+    "raSclY+MiomLjpSaoqu1tK6ppqSkoZ2bm5yfo6mwuMLCvbStpJSFdWVVRTUlFQcMGys7S1tre4BxYVFCMiQXEBckMkJRYXGAeGhYSTomFwgMGy"
+    "o6Slpqeop+bl9QQTMmHRwiLjtKWWhsbXB1fISOmaWhlIh8cWhgW1hYW2FocnyAdm5oZGJjZmxsXE09LR4RDRcmNUVVZHSElKS0xNTRzMjFxMPE"
+    "x8q9rp+QgnNmWE1COjY3PERPW2h2foSLlJ6pta2knJWQjIqKi4x+b2FUSD42MzU7RE9aUUlEQ0ZMVF9reIWQioaEg4WIjZSbpa+6ubOwraysrr"
+    "K1s7KytLe3rKGXjoaAfHp6e3+FjJWeqbW6r6ael5KOi4uMkJSboqu1urCnnpeShXVlVUY2JhgMEB0sPExba3t/cGBQQDAgEAAQIDBAUGBwgHZm"
+    "VkY2JxgMDhwrO0paanqKe2tcTDwtHRAMFyY2RVVldX1/hIqSm6Wwqp6TiH52b2toaGtvdn6AdGlgWVRSU1deZlxMPCwcDQYUJDREVGR0hJSjs8"
+    "PT4NvY1dTTy8O8tqqbi3xtXlBCNiwnJy44RVNhcH+OmaGrtayhl46HgXx6enx/eGlaTD4yKCMlLTlGVF5YVFNVWmJrdoGOm5qWlJOUl5qcn6Op"
+    "sLjBv728ta+ppaOioqSoraGVioF4cW1qamxwdn6Ik56qrqOZkImCfnx7fYCGjZWfqa6jmZGJg354aFlKOy4iGx0mM0FPX259gHFhUUIyJBcQFy"
+    "QyQlFhcYB2ZlZGNy4iGxwlMT9OXW18i3trW0s7KxwMBxUlNUVVZHSEj5OZoKixu7WpnpSLhH56eHh6foSEdmldU0pFQkNIUFpeTj8wIhcUHCk4"
+    "R1ZmdYWVpbTE1OTr59zRx761raeil4h4aFlJOiwfFxgiLz5NXGx7i5uqt62hlYuBeHJtampscHRlVUY2KBsTFyIxQE9eZ2RjZWlweIGMmKSlnZ"
+    "aRjYuKjI+UmqKrtcC5sKegmpaTkpKVmZ6Xin90amNdWlpcYWhyfIiUoaOXjYN6dG9sa21xd3+Ik56jmI2De3RvbGtfUUQ5MCssMz1JVmRzgoN0"
+    "ZVZHOS0kICQtOUdWZXSDeGlZSjw4LyorMTtHVWNygYx9bV1OPzAiFxUdKjhHV2Z2hpaip661vrisoJWLg3x2c3FydXqBfG5gU0c9NTI0OkRPXF"
+    "RGOS0mJCkzP01banmImKe3x9bm6t3Rxruxp5+Yk4+GdmZWRjYnFwkMGio6SlppeYmZqbKkl4t/dGtjXVpaXGFpY1NDMyMTBA0dLT1NXWx0c3V4"
+    "foWOmKOimI+HgX17enyAhYyVnqm0raOakouGg4KDhYqQjoF0aF1VTkpKTVNbZXF+i5mZjYF2bWVfXFtdYmlyfIeUmY2Bd21lX1xbXlpPRT47PE"
+    "FJU19seoiIeWtdUEQ5MjAyOURQXWt5iH1uX1FERT46Oz9HUl5reIePgHFiU0U5LiYlKjRATlxreomZqLa8w7yvopWKf3VtZ2NhYmZsc3doWUo9"
+    "MCciJS05RlVcT0Q7NTQ4P0lVY3B/jZyru8ra6eHUx7uvpJqRioR/fXZmV0c3JxgMDhsrOkpaanqJmamqnI6BdGheVU5KSk1TW2RURDUlFw0SHy"
+    "4+Tl1tfYOEiI2Tm6SilouCeXJua2pscXd/iJOeqqGWjIR8d3Nyc3Z7gYZ4al1RRz86Oj5FT1tndYOSkIN2amBXUExLTlRcZnF9ipGDd2tgV1BM"
+    "TE5UW1NOS0xPVl9qdoKQj4BzZlpQR0JAQkdQWmZzgI+DdWdbT1NNSkpOVV5odIGOlIZ3aVxPRDs2NThASlZjcYCOnay7y8O0ppmLf3NoX1hTUV"
+    "NXXmZxZFRFNScaEhcjMUBQX1pRSUVER01VYGx5hpSiscDP3ubYy76xpJmOhHx1cG1saVpLPC4iGhskMT9OXWx8jJurpJWHeGteUkc/Ozo+RU9b"
+    "WEk7LSIdHyk1Q1JhcICPlJecoamlmIuAdWxkXltaXWJpcnyHlKGWi4B2bmhkYmNmbHR9cWNVRzsxKyovOERRX259jIl6bWBUSUE8Oz9GT1pndI"
+    "KJe21gVEpCPTw/Rk9aXVtbX2RsdoCMmJaJfHFmXVZRUFFWXWZxfImWi35xZVthXFpaXWNrdH+Ll5uNf3JmWlFKRUVHTlZhbXmHlaOywcy9rp+R"
+    "g3VoXVJKREFDSFBaZmJSQjIiEgMOHi49TV1nXlhVVFZbY2x2go+cqrjG1ePf0cO1p5qOgnduZmBdXF5fUUQ4LyorMTtHVGNxgI+frp+QgXJjVU"
+    "c7MSsqLzhEUV5QRDkxLS41P0tZZ3WEk6Knq7CrnY+CdWlfVk9LS01TW2VxfYuYjIB0aWBZVFJTV15mcW1dTj8xJBwaIi48SlppeIiCdGVXST0z"
+    "LSwwOURRX218g3RlV0o+NC0sMDlEUV9ra25zeoKMl6Kfk4d8c2tlYWBhZWtzfIeTlIuEfHJpaGpqam1yeIGLlaGilYh8cWdfWVVVV1xjbXeDkJ"
+    "2quMfHuKmZinxtX1JGPDUyNDpET1xjU0M0JRcOEyEwP09ebm1nZGRmanB5go2ZpbK/zdvo2cq8rZ+RhHdsYVhRTUxPVFtPRT46Oj9HUV1qeIaV"
+    "pKucjHxtXU4/MSUcGyIuPEpZWk9GQD0+Q0tWYm98ipmotrq0pZaHeWxfU0hAOzs+RU9aZ3WDkYR2aV1TSkVCQ0hQWmZqWko6KxwODBgnN0dWZn"
+    "aGfm9fUEEzJx4cIi47Slhod35vX1BCNCceHCItO0lYaHd9goiQmKKtqZ6TiYB5dHFwcXR5gImTk4h+dm9qaFhbYGhxfIeOl6Gsq5+Th310bWhl"
+    "ZGZrcXmDjpqms8DOxLSllYZ2Z1hKPC8mIiQtOUdVZFdIOi0jHiEqNkRTYnF8d3R0dXl/ho+ZpK+7yNXj5NTFtqeYinxuYVVLQj08P0ZPWlNNSk"
+    "pOVF1odICOnKqqmop6alpKOyscDgwYJzdGVmZcVE9NTlJZYmx4hZKgrry/r6CRgXJkVkg8MiwrMDhEUV9ufIt8bmBTRz01MjQ6RE9calpKOioa"
+    "DAkXJzZGVmZ2hnxsXEw8LR4QDBcmNkVVZXV8bFxMPS0eEQwXJjVFVWV0hJGWnaavubSpn5aPiIOAgICDiI+WlIh8cWhgW1hITFJbZXF+i5motr"
+    "WpnpSKgnx3dXR2eoCHkJqksLzJ0sKyopKCc2NTRDUmGRIXIzFAUGBeUEQ5MS4wNkBMWmh2hYaEhIWIjZScpa+6xtHa4+DQwbGik4R1ZlhLPzQu"
+    "LDA5RFFeXFpaXWNqdH6Kl6SxqpqKempaSjoqGwwIFyY2RlZmamNeXV1hZ294g46bqLbDvKycjX1uXk9AMiYdGyIuO0pZaHiGd2hZSj0wJyIlLT"
+    "lGVWNcTT4vIhgXHyw6SVloeId7a1tLOywcDAYVJTREVGR0e2tbTDwsHAwGFSQ0RFRkdISUpKyzvMXAtqyknZeTkI+Qk5edmYt+cWVbUkxIOD1F"
+    "T1todoSTobDAtKqgmJGLh4WEhomOlZ2msLvH09HBsaGRgXFhUUEyIhICDh4uPk5eZlpPRkA9P0RMV2NwfYuWlJSVmJyipqmutLvEzdfdzr6uno"
+    "9/cGBRQjQoHx0iLTtJWGdpamxxeICKlaGtuqubi3xsXE0+LyIYFx8sOklYaHdybmxtcHV8hY6ZpbG+yrqqmot7a1tLOywdDwwYJzZGVmV1g3Nk"
+    "VEU1JxoSFyMxQE9fYVNFOC4nJyw2QlBebXyLfW1dTj8wIhcVHSo4R1dmdn1tXk4/MCIXFR0pOEdWZnaFlaW1wcHBw8O6sqymo6CfoKOmoZOEdm"
+    "hbT0U9OCkuOEVSYG9+jZ2svMC3rqafmpeVlJaZnaOqs7i9w8nRwbKikoJyYlNDNCQXDhQhMEBPXVxeXFVQTU9TWmNteYaToaOdmJWUlJaan6au"
+    "t8DL1sy8rJyMfW1dTT0uHxENFyY1RFRaYGhxfIaOl6Grt72uno9/cGFTRTguJyYsNUJPXmx7gX58fYCEipKbpbC7yMq6qpqKempaSzsrGwwHFi"
+    "Y1RVVldYJyYlJCMiISAw4eLj1NXWhbT0Q8NzY6QkxYZXOBioBxYlRGOS4mJSozQE1canqAcWJURjktJiQpMz9NW2p5iZiotLKxsbO3u8G7trKw"
+    "r7CyrJ2Nfm9gUkU4LikZIi49TFtqeoqZqbnJxLy0rqqmpKSlp6SjpKaprrS7xMO0pJSFdWZXSDotIx4hKzdFUk5NT1RcX11eYmhweYSQnJ2Vjo"
+    "mGhISHi5GYoKq0wMzMvKycjHxsXEw8LB0NBRQkNENHS1JbZXF+jJqot8LBsqOUhXdpW09EPDc2OkJMWGVzgZCOjI2Pk5mgqLG7xtLLu6ucjHxs"
+    "XU0+MCIYFh4rOUhYZ3eDc2NTQzQlFw4TIS8/T15uZVtRSkdGSVBYY297g3t2cmlcT0Q7NjQ4QEpWY3F/hndpXE9EOzU0OD9KVmNxf46dqKSioa"
+    "Gkp6yzusPCwL/AuamZinpqW0w9LiIZCxkpOEhYaHiImKi3x9HKw725sqminJiVk5SWmp+mrrbAtqiYiXpsXlBEOTEuMDdBS0M+PUBGT1pnbnF2"
+    "fYaQm5mPh396dnR1d3yCipSeqbXCzb2tnY19bl5PPzAiFxQcKDc3ODxET1todoSTorHAxrepmox/cmVbUUpGRklPWGNue4mXnZydn6Korra+yN"
+    "Ldzb6un4+AcWJTRTguJyYrNUFOXWx7d3VmV0g6LSMeISo2RFNicXFnX1pWVlleZW95f3VtZ2NhYlpRSkVER01WYGx5h41/cmZaUUlFREdNVmBs"
+    "eYaUn5mVkpGSlJiepa22wMvPx7eomIh4aFhIOCkZCw==";
+static GLuint g_noiseTex, g_sampRep; static double g_t0 = -1.0;
+// v2.5.0: cache da cupula de nuvens (hemisferio de cima em projecao estereografica; RGBA8 pre-multiplicado) + frequencia dos passes de aprendizado
+static const int CLOUD_TEX = 1024;         // v2.6.1: 512 -> 1024 (nuvens ~2x mais nitidas). O culling por ladrilhos paga o custo (so o que a camera ve e' refeito)
+static const int CLOUD_TS = 8, CLOUD_NT = CLOUD_TS * CLOUD_TS;   // v2.6.1: cache em 8x8 ladrilhos de 128x128 (shader: uCloudAge[64])
+static const int FR_CLOUD_CULL = 1;        // 1 = so redesenha ladrilhos do cache que o jogador pode ver (campo de visao + espelho); 0 = todos em rodizio
+static_assert(CLOUD_NT == 64, "uCloudAge[64] no shader");
+static float g_tileT[CLOUD_NT]; static bool g_tileOK[CLOUD_NT];   // instante (s) do ultimo desenho de cada ladrilho / ja foi desenhado
+static GLuint g_cloudProg = 0, g_cloudTex = 0, g_cloudFbo = 0; static Locs LC; static bool g_cloudOK = false; static bool g_cloudDirty = true;
+// v2.8.1: cache em DOIS buffers. g_cloudTex = FRENTE (lida pelo passe principal); g_cloudTex2/g_cloudFbo2 = TRAS (onde a geracao nova e' desenhada).
+// Todos os ladrilhos de uma geracao usam o MESMO tempo (g_genT), entao nao ha emenda entre ladrilhos; quando a geracao termina, os buffers trocam.
+static GLuint g_cloudTex2 = 0, g_cloudFbo2 = 0, g_cloudTexO = 0, g_cloudFboO = 0;   // v2.8.2: + buffer ANTERIOR (O)
+static float g_swapT = -1.0e9f, g_swapPeriod = 0.6f;   // v2.8.2: instante da ultima troca e duracao do intervalo anterior (rampa da mistura)
+static float g_genT = 0.0f, g_genStart = -1.0e9f; static bool g_genDone[CLOUD_NT];
+static GLuint g_skyFillProg = 0, g_skyFillTex = 0, g_skyFillFbo = 0; static GLint g_skyFillLoc = -1; static bool g_skyFillOK = false;   // v2.6.1
+// v2.7.0: reflexo em resolucao reduzida. g_rtState: 0 = nao testado, 1 = ok, -1 = falhou (volta pro caminho de resolucao cheia)
+static GLuint g_compProg = 0, g_rtTex = 0, g_rtFbo = 0; static Locs LK; static GLint g_rtW = 0, g_rtH = 0, g_rtFmt = 0; static int g_rtState = 0;
+// v2.8.0: sol/nuvens por dimensao. g_ev* = passe de evidencia 2x1 (RGBA8) lido por PBO; g_dim* = maquina de estados na CPU.
+static GLuint g_evProg = 0, g_evTex = 0, g_evFbo = 0, g_evPbo = 0; static Locs LE; static bool g_evOK = false;
+enum { DS_ASSUMED = 0, DS_OVERWORLD = 1, DS_OTHER = 2 };
+static int    g_dimState = DS_ASSUMED;     // assumido Overworld | Overworld confirmado | Nether/End
+static int    g_dimMem = 0;                // memoria da ultima dimensao: 0 nenhuma | 1 Overworld (assumido/confirmado) | 2 Nether/End
+static float  g_dimVis = 1.0f;             // 0..1: visibilidade do sol e das nuvens (vai pro shader em uDim.x)
+static bool   g_dimEnd = false;            // v2.9.0: o estado Nether/End atual veio de evidencia de End (vazio abaixo do horizonte)
+static float  g_endVis = 0.0f;             // v2.9.0: 0..1 fade do buraco negro (vai pro shader em uDim.z)
+static float  g_spaceVis = 0.0f;           // v2.10.0: 0..1 fade do skybox de espaco / estrelas cadentes (End)
+static float  g_dimFadeIn = 3.5f;          // duracao (s) do fade-in
+static double g_lastSceneT = -1.0, g_dimLastT = -1.0;
+static bool   g_gapHandled = false, g_sunCatchUp = false;
+static int    g_brightN = 0, g_voidN = 0, g_netherN = 0, g_dayContraN = 0;   // contadores de evidencia
+static int    g_evTick = 0, g_evIssued = -1000, g_evLogN = 0; static bool g_evPending = false;
+static GLuint g_rnProg = 0, g_rnTex = 0, g_rnFbo = 0, g_rnPbo = 0; static Locs LR; static GLint g_rnSeedLoc = -1; static bool g_rnOK = false, g_rnPending = false; static int g_rnIssued = -1000, g_rnLogN = 0;   // v2.11.1: evidencia de chuva
+static float  g_rainScore = 0.0f, g_rainVis = 0.0f; static bool g_rainOn = false;                          // v2.11.1: placar, fade 0..1 e estado ligado/desligado da chuva
+static const int RN_W = 24, RN_H = 12;
+static GLuint g_grTex = 0, g_grFbo = 0; static int g_grW = 0, g_grH = 0; static bool g_grFail = false;   // v2.12.0: alvo dos god rays
+static GLuint g_spProg = 0, g_spTex = 0, g_spFbo = 0; static int g_spBand = 0; static bool g_spBaked = false, g_spFail = false;   // v2.11.2: nebulosa assada
+static float  g_skyFrac = 0.5f;   // v2.11.2: fracao de amostras de ceu na tela (evidencia de dimensao); 0 = sem ceu visivel, 1 = so ceu
+static const double FR_DIM_MEM_SEC = 300.0;   // memoria da dimensao anterior vale por ~5 min
+static const int    FR_EV_EVERY    = 6;       // passe de evidencia a cada N quadros
+static const int FR_LEARN_EVERY = 2;   // ceu (LUT) e probe aprendem a cada N quadros, com peso x N (mesma velocidade em tempo real)
+static_assert(FR_LEARN_EVERY == 2, "v2.7.0: o aprendizado alterna ceu (quadros pares) / probe (impares); com outro valor ajuste reflectInner");
+static const int FR_SUN_EVERY   = 4;   // rastreador do sol a cada N quadros
+static int g_learnTick = 0, g_sunTick = 0;
+static bool b64decode(const char* in, unsigned char* out, size_t outN) {
+    static int T[256]; static bool init = false;
+    if (!init) { for (int i = 0; i < 256; i++) T[i] = -1; const char* A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"; for (int i = 0; i < 64; i++) T[(unsigned char)A[i]] = i; init = true; }
+    size_t o = 0; int acc = 0, bits = 0;
+    for (const char* q = in; *q; q++) {
+        int v = T[(unsigned char)*q]; if (v < 0) continue;
+        acc = (acc << 6) | v; bits += 6;
+        if (bits >= 8) { bits -= 8; if (o < outN) out[o++] = (unsigned char)((acc >> bits) & 0xFF); }
+    }
+    return o == outN;
+}
+// mesmo cabecalho com o probe ligado (se o shader principal falhar com isso, recompila sem)
+static const char* kHdrProbe = R"GLSL(#version 300 es
+precision highp float;
+precision highp int;
+#define FR_PROBE 1
+vec3 frSanB(vec3 c, vec3 fb) { return (any(isnan(c)) || any(isinf(c))) ? fb : clamp(c, 0.0, 64.0); }
+float frSanA(float a) { return (isnan(a) || isinf(a)) ? 0.0 : clamp(a, 0.0, 1.0); }
+)GLSL";
+
+// código comum aos dois shaders: reconstrução de posição/normal e estimativa do "pra cima" do mundo
+static const char* kCommon = R"GLSL(
+uniform highp sampler2D uDepth;
+uniform vec2 uSize; uniform vec2 uP; uniform vec2 uAB;
+vec3 viewPos(ivec2 px){
+  float d = texelFetch(uDepth, px, 0).r;
+  float zv = -uAB.y / (d*2.0 - 1.0 + uAB.x);
+  vec2 ndc = (vec2(px) + 0.5) / uSize * 2.0 - 1.0;
+  return vec3(ndc.x * (-zv) / uP.x, ndc.y * (-zv) / uP.y, zv);
+}
+vec3 normalAtR(ivec2 px, int r){
+  ivec2 ex = ivec2(r, 0), ey = ivec2(0, r);
+  vec3 P = viewPos(px), Pr = viewPos(px+ex), Pl = viewPos(px-ex);
+  vec3 Pu = viewPos(px+ey), Pd = viewPos(px-ey);
+  vec3 dx = abs(Pr.z-P.z) < abs(P.z-Pl.z) ? Pr-P : P-Pl;
+  vec3 dy = abs(Pu.z-P.z) < abs(P.z-Pd.z) ? Pu-P : P-Pd;
+  return normalize(cross(dx, dy));
+}
+vec3 normalAt(ivec2 px){ return normalAtR(px, 1); }
+// superfície mais comum numa grade 8x6 sobre a tela toda = chão. Retorna quantas amostras concordam (0 = falhou).
+float estimateUp(out vec3 up, vec3 prior){
+  vec3 ns[48]; float okf[48];
+  for (int k = 0; k < 48; k++) {
+    float fx = (float(k % 8) + 0.5) / 8.0;
+    float fy = (float(k / 8) + 0.5) / 6.0;
+    ivec2 px = ivec2(vec2(fx, fy) * uSize);
+    float d = texelFetch(uDepth, px, 0).r;
+    vec3 n = normalAt(px);
+    ns[k] = n;
+    okf[k] = (d < 0.9999 && abs(n.x) < 0.2 && n.y > -0.05) ? 1.0 : 0.0;
+  }
+  // v2.0.2: olhando RETO, paredes/morros de frente (normal ~ (0,0,1)) tambem passam no filtro acima e podiam formar o maior grupo,
+  // fazendo o "pra cima" estimado virar 90 graus e o chao ser descartado. Agora o grupo que concorda com o "pra cima" anterior ganha bonus.
+  int bestI = -1; int bestC = 0; float bestS = 0.0;
+  for (int i = 0; i < 48; i++) {
+    if (okf[i] < 0.5) continue;
+    int c = 0;
+    for (int j = 0; j < 48; j++) { if (okf[j] > 0.5 && dot(ns[i], ns[j]) > 0.95) c++; }
+    float sc = float(c) + (dot(ns[i], prior) > 0.9 ? 6.0 : 0.0);
+    if (sc > bestS) { bestS = sc; bestC = c; bestI = i; }
+  }
+  up = vec3(0.0, 1.0, 0.0);
+  if (bestI >= 0 && bestC >= 3) {
+    vec3 acc = vec3(0.0);
+    for (int j = 0; j < 48; j++) { if (okf[j] > 0.5 && dot(ns[bestI], ns[j]) > 0.95) acc += ns[j]; }
+    if (length(acc.yz) > 1e-3) { up = normalize(vec3(0.0, acc.y, acc.z)); return float(bestC); }
+  }
+  return 0.0;
+}
+// "pra cima" do mundo no espaço da câmera, guardado de um frame pro outro (textura 1x1: R=up.y, G=up.z)
+uniform highp sampler2D uUpTex;
+vec3 getUp(){
+  vec4 v = texelFetch(uUpTex, ivec2(0, 0), 0);
+  return normalize(vec3(0.0, v.r * 2.0 - 1.0, v.g * 2.0 - 1.0));
+}
+// v2.0.1: confianca (0..1) de que a matriz de view capturada esta certa (canal B do estado). Sobe devagar quando matriz e chao concordam
+// COM evidencia forte e desce quando discordam; nao oscila com o movimento da camera. Quando alta, o "pra cima" passa a vir da matriz
+// (sem atraso), e os portoes (probe/nuvens) usam a confianca em vez da concordancia instantanea (que caia ao girar e as nuvens piscavam).
+float getTrust(){ return texelFetch(uUpTex, ivec2(0, 0), 0).b; }
+// v2.3.0: camera submersa (0..1, canal A do estado, com histerese). > 0.5 = debaixo d'agua: o passe todo fica desligado.
+float getSub(){ return texelFetch(uUpTex, ivec2(0, 0), 0).a; }
+float viewGate(vec3 matUp, vec3 up){
+  return max(smoothstep(0.93, 0.985, dot(matUp, up)), smoothstep(0.3, 0.7, getTrust()));
+}
+)GLSL";
+
+static const char* kVS = R"GLSL(
+// v2.5.0: tudo que e' CONSTANTE no quadro (sol, fade, portao da matriz, camera submersa) e' calculado aqui, 3x por quadro, e passado como "flat".
+// Antes o fragment shader refazia isso por pixel (cos/sin, leituras de textura) no ceu inteiro e em todo pixel de chao que refletia o ceu.
+uniform highp sampler2D uSky;
+uniform mat3 uR;
+uniform vec4 uSun;    // x = brilho (0 desliga)  y = raio do sprite (tan)  z = azimute (rad)  w = elevacao (rad)
+uniform vec4 uSun2;   // x = reflexo na agua  y = reflexo no chao  z = some de noite (1 liga)  w = 1 se segue o jogo
+uniform highp sampler2D uSunTex;
+uniform float uSunAxis;
+uniform vec4 uDim;     // v2.8.0: x = visibilidade do sol/nuvens por dimensao (0..1)  v2.9.0: z = fade do buraco negro (End)
+uniform vec4 uBH;      // v2.9.0: x = brilho (0 desliga)  y = raio (tan)  z = azimute (rad)  w = elevacao (rad)
+uniform vec4 uRainU;   // v2.11.0: x = forca (0 desliga)  y = modo (1 auto | 2 sempre)  z = chuva detectada 0..1 (v2.11.1)
+flat out float vRain;  // v2.11.0: chuva 0..1*forca
+out vec2 vUV;
+flat out vec3 vUp;
+flat out float vSub;    // camera submersa (0..1)
+flat out float vGate;   // portao da matriz de view (0..1)
+flat out vec3 vSunD;    // direcao do sol no mundo
+flat out float vDim;   // v2.8.0
+flat out float vTime;   // v2.8.8: tempo (s, mod 3600) p/ as faiscas do sol na agua
+flat out vec3 vBHD;     // v2.9.0: direcao do buraco negro no mundo
+flat out vec4 vBHK;     // v2.9.0: x = brilho*fade  y = cos minimo do disco  z = fade (oclusao)  w = 1 no passe SO do buraco negro (resolucao cheia)
+flat out vec4 vSunK;    // x = fade dia/noite  y = sol visivel (0/1)  z = cos minimo do disco (ceu/agua)  w = cos minimo do brilho no chao
+void main(){
+  vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));
+  vUV = p;
+  vDim = uDim.x;
+  vTime = uDim.y;
+  gl_Position = vec4(p*2.0-1.0, 0.0, 1.0);
+  vec3 upv = getUp();
+  vUp = upv;
+  vSub = getSub();
+  vGate = viewGate(uR * vec3(0.0, 1.0, 0.0), upv);
+  float ce = cos(uSun.w);
+  vec3 S = vec3(sin(uSun.z) * ce, sin(uSun.w), cos(uSun.z) * ce);
+  if (uSun2.w > 0.5) {
+    vec4 st = texelFetch(uSunTex, ivec2(0, 0), 0);
+    if (st.g > 0.3) {                                        // rastreador travou no sol do jogo
+      float c = cos(st.r), sn = sin(st.r), cp = cos(uSunAxis), sp = sin(uSunAxis);
+      S = vec3(c * cp, sn, -c * sp);                         // Ry(phi) * (cos, sin, 0)
+    }
+  }
+  float fade = smoothstep(-0.10, 0.03, S.y);                 // abaixo do horizonte = noite: sem sol
+  if (uSun2.z > 0.5) {
+    // v2.8.0: media (so dos bins APRENDIDOS) em vez do bin do zenite sozinho: ele so atualiza olhando reto pra cima e ficava com o azul velho do Overworld (sol no End)
+    float sl = 0.0, sw = 0.0;
+    for (int i = 0; i < 64; i++) {
+      vec4 t = texelFetch(uSky, ivec2(i, 0), 0);
+      float wgt = step(0.3, t.a);
+      sl += wgt * dot(t.rgb, vec3(0.2125, 0.7154, 0.0721)); sw += wgt;
+    }
+    fade *= smoothstep(0.18, 0.40, sw > 0.5 ? sl / sw : 0.0);
+  }
+  fade *= uDim.x;                                            // v2.8.0: dimensao (End/Nether = 0)
+  float seen = 1.0;                                          // 0 se o centro do sol cai num pixel que NAO e ceu; 1 se visivel ou fora da tela
+  vec3 sv = uR * S;
+  if (sv.z <= -0.05) {
+    vec2 suv = vec2(sv.x * uP.x, sv.y * uP.y) / (-sv.z) * 0.5 + 0.5;
+    if (suv.x >= 0.02 && suv.x <= 0.98 && suv.y >= 0.02 && suv.y <= 0.98) {
+      seen = textureLod(uDepth, suv, 0.0).r > 0.9999 ? 1.0 : 0.0;
+    }
+  }
+  float r1 = max(uSun.y, 1e-4);
+  float r2 = max(uSun.y * 2.4, 1e-4);
+  vSunD = S;
+  vSunK = vec4(fade, seen, max(inversesqrt(1.0 + r1 * r1), 0.05), max(inversesqrt(1.0 + r2 * r2), 0.05));
+  float bce = cos(uBH.w);
+  vBHD = vec3(sin(uBH.z) * bce, sin(uBH.w), cos(uBH.z) * bce);
+  float rb = max(uBH.y, 1e-4);
+  vBHK = vec4(uDim.z * uBH.x, max(inversesqrt(1.0 + rb * rb), 0.05), uDim.z, uDim.w);
+  float rn = 0.0;                                            // v2.11.0/2.11.1: chuva (modo 1 = detectada pelos tracos na tela, uRainU.z; modo 2 = sempre)
+  if (uRainU.x > 0.0 && uDim.w > 2.5) {
+    rn = uRainU.y > 1.5 ? 1.0 : uRainU.z;
+    rn *= uRainU.x * uDim.x;                                 // Nether/End (uDim.x = 0): sem chuva
+  }
+  vRain = rn;
+}
+)GLSL";
+
+static const char* kSpaceFns = R"GLSL(
+float spH(vec3 p){ p = fract(p * 0.1031); p += dot(p, p.zyx + 31.32); return fract((p.x + p.y) * p.z); }   // hash sem sin() (barato no Mali)
+float spN(vec3 p){
+  vec3 i = floor(p); vec3 f = fract(p); f = f * f * (3.0 - 2.0 * f);
+  float a = spH(i);                    float b = spH(i + vec3(1.0, 0.0, 0.0));
+  float c = spH(i + vec3(0.0, 1.0, 0.0)); float e = spH(i + vec3(1.0, 1.0, 0.0));
+  float g = spH(i + vec3(0.0, 0.0, 1.0)); float h = spH(i + vec3(1.0, 0.0, 1.0));
+  float k = spH(i + vec3(0.0, 1.0, 1.0)); float m = spH(i + vec3(1.0, 1.0, 1.0));
+  return mix(mix(mix(a, b, f.x), mix(c, e, f.x), f.y), mix(mix(g, h, f.x), mix(k, m, f.x), f.y), f.z);
+}
+// nebulosa: roxo profundo -> magenta, azul onde n2 alto, vermelho escuro onde n2 baixo, nucleos rosados. Escura de proposito (luminancia media ~0.06: nao engana a deteccao de dimensao).
+vec3 spaceSky(vec3 d, float tm){
+  float w = tm * (6.2831853 / 3600.0) * 6.0;                       // periodo de 10 min (vTime e' mod 3600: sem salto)
+  vec3 q = d * 2.1 + 0.10 * vec3(sin(w), 0.0, cos(w));
+  float n1 = 0.0; float amp = 0.5; vec3 pp = q;
+  for (int i = 0; i < 4; i++) { n1 += amp * spN(pp); pp = pp * 2.03 + 1.7; amp *= 0.5; }
+  float n2 = spN(d * 1.3 + 11.0);
+  float n3 = spN(d * 3.4 + 5.0);
+  float dens = smoothstep(0.34, 0.86, n1);
+  float core = smoothstep(0.60, 0.95, n1 * (0.75 + 0.5 * n3));
+  vec3 hue = mix(vec3(0.20, 0.04, 0.42), vec3(0.70, 0.14, 0.80), smoothstep(0.25, 0.75, n2));
+  hue = mix(hue, vec3(0.08, 0.16, 0.72), smoothstep(0.62, 0.88, n2) * 0.85);
+  hue = mix(hue, vec3(0.60, 0.10, 0.22), smoothstep(0.30, 0.10, n2) * 0.8);
+  float lane = 1.0 - 0.45 * smoothstep(0.55, 0.80, spN(d * 5.2 + 3.0)) * dens;   // poeira escura dentro da nuvem
+  return vec3(0.004, 0.003, 0.016) + (hue * dens * 0.42 + vec3(1.0, 0.55, 0.95) * core * 0.28) * lane;
+}
+)GLSL";
+
+static const char* kFS = R"GLSL(
+uniform sampler2D uColor;
+uniform highp sampler2D uSky;     // LUT 64x1: cor do céu por elevação (aprendida dos pixels de céu vistos na tela)
+uniform highp sampler2D uSkyFill; // v2.6.1: LUT 64x1 "preenchida": em cada bin, o bin aprendido mais proximo (alpha 0 = nenhum aprendido)
+uniform vec4 uParams;   // x=strength y=stepLen z=thickness w=floorCos
+uniform vec3 uParams2;  // x=steps y=tint z=debugMode
+uniform vec3 uParams3;  // x=F0 y=forca do reflexo do ceu z=raio (px) do teste de planaridade (0=desliga)
+uniform vec3 uRT;       // v2.7.0: x = 1 se o destino e' o alvo de resolucao reduzida (saida pre-multiplicada: rgb = cor*opacidade, a = opacidade)  yz = tamanho do alvo (px)
+uniform float uMaxDist; // v2.7.0: distancia maxima do reflexo (blocos; 0 = sem limite)
+in vec2 vUV;
+flat in vec3 vUp;
+flat in float vSub;
+flat in float vGate;
+flat in vec3 vSunD;
+flat in float vDim;
+flat in vec4 vSunK;
+flat in vec3 vBHD;
+flat in vec4 vBHK;
+flat in float vRain;   // v2.11.0
+flat in float vTime;
+out vec4 oColor;
+float viewZ(vec2 uv){
+  float d = textureLod(uDepth, uv, 0.0).r;
+  return -uAB.y / (d*2.0 - 1.0 + uAB.x);
+}
+#ifdef FR_PROBE
+uniform sampler2D uProbe;   // 512x128: memoria do ambiente por DIRECAO do mundo (azimute x elevacao 0..90), aprendida dos pixels acima do horizonte
+uniform mat3 uR;            // rotacao mundo->view da camera (capturada das matrizes que o jogo envia)
+uniform vec2 uProbeOn;      // x = 1 se probe+matriz ok   y = peso (0..1)
+#endif
+// v2.0.0: NUVENS POR PARALLAX OCCLUSION MAPPING (POM). Antes: N camadas de fbm empilhadas (1 fbm por camada). Agora: UM heightfield 2D
+// (o fbm voronoi = espessura da nuvem, pendurada no teto: a nuvem ocupa t >= 1-H) e um ray-march curto por ele, com deslocamento de
+// paralaxe (uv = p0*(1+k*t)). O primeiro ponto onde o raio entra na nuvem e' a BARRIGA visivel (refinada por interpolacao linear
+// entre os dois passos); a cor vem da espessura (borda fina = clara, miolo grosso = escuro) + auto-sombra de 1 amostra rumo a uma
+// "luz" fixa no espaco da nuvem. Jitter por pixel esconde o degrau. Passos = antigo "camadas".
+uniform vec4 uCloudA;             // x = 0 desliga as nuvens (o resto so e' usado pelo passe que enche o cache)
+uniform vec4 uCloudB;             // z = opacidade das nuvens no ceu visivel
+uniform highp sampler2D uCloudTexO;  // v2.8.2: geracao ANTERIOR do cache (mistura suave com a atual)
+uniform float uCloudMix;               // v2.8.2: 0 = so a anterior, 1 = so a atual
+uniform highp sampler2D uCloudTex;   // v2.5.0: CACHE da cupula de nuvens 256x256 (projecao estereografica do hemisferio de cima), RGBA8 pre-multiplicado: rgb = cor*alpha*0.5, a = alpha
+uniform vec4 uWater;              // v2.2.0: x = intensidade do reflexo (0 desliga)  y = transparencia (0..1)  z = opacidade estimada do azul da agua (0..0.9)  w = Fresnel da agua (0 = forte, mostra nuvens | 1 = so rasante)
+// v2.1.1: a agua do Minecraft e' translucida e NAO entra na profundidade (so o fundo dela), entao o teste de chao/ray-march nunca
+// via a superficie e o estilo da v2.1.0 nao pegava. Agora a agua e' achada pela COR (azul dominante) e refletida so com a direcao do raio
+// (ceu + nuvens), sem precisar de profundidade: normal plana (sem ondas) e Fresnel de Schlick com rugosidade (F0 0.0023, max 0.696).
+float waterness(vec3 c){ return smoothstep(0.06, 0.20, c.b - c.r) * smoothstep(-0.06, 0.0, c.b - c.g); }
+// v2.8.3: MASCARA DE AGUA MAIS ESTAVEL. A agua e' achada pela cor, e em rasos claros (areia), agua esverdeada (pantano) ou fundo com textura, o pixel
+// falha no teste sozinho: o reflexo aparecia so em retalhos (bordas retas, "cortado ao meio"). Pixel que NAO e' terroso (azul >= vermelho) ganha o status de agua
+// se a media de 8 amostras vizinhas (raios 8 e 24 px, ignorando ceu) for agua. So roda nos pixels que falharam no teste direto.
+float waterAvg(ivec2 px){
+  const ivec2 o[8] = ivec2[8](ivec2(8, 0), ivec2(-8, 0), ivec2(0, 8), ivec2(0, -8), ivec2(24, 24), ivec2(-24, 24), ivec2(24, -24), ivec2(-24, -24));
+  ivec2 mx = ivec2(uSize) - ivec2(1);
+  float acc = 0.0;
+  for (int i = 0; i < 8; i++) {
+    ivec2 q = clamp(px + o[i], ivec2(0), mx);
+    if (texelFetch(uDepth, q, 0).r < 0.9999) acc += waterness(texelFetch(uColor, q, 0).rgb);
+  }
+  return acc * 0.125;
+}
+// v2.5.0: nuvens = 1 leitura do cache (antes: hash/POM por pixel). dirW = direcao UNITARIA no mundo com y > 0. Cor final = fundo*(1-a*m) + rgb*m.
+// v2.7.1: so POM (o estilo em blocos e a compensacao de vento por idade da faixa foram removidos).
+vec4 cloudAt(vec3 dirW){
+  vec2 uv = dirW.xz * (0.5 / (1.0 + dirW.y)) + 0.5;
+  vec4 t = mix(textureLod(uCloudTexO, uv, 0.0), textureLod(uCloudTex, uv, 0.0), uCloudMix);   // v2.8.2: 2 leituras, movimento continuo entre geracoes
+  return vec4(t.rgb * 2.0, t.a);
+}
+// v2.5.0: asin(x)/(pi/2) para x em 0..1 (Abramowitz-Stegun 4.4.45, erro < 3e-5) e atan2 (erro < 1e-4 rad): bem mais baratos que os da GPU
+float asinN(float x){
+  x = clamp(x, 0.0, 1.0);
+  return 1.0 - sqrt(1.0 - x) * (0.99995696 + x * (-0.13503823 + x * (0.04727743 - 0.01192305 * x)));
+}
+float atan2f(float y, float x){
+  float ax = abs(x), ay = abs(y);
+  float a = min(ax, ay) / max(max(ax, ay), 1e-8);
+  float s = a * a;
+  float r = ((-0.0464964749 * s + 0.15931422) * s - 0.327622764) * s * a + a;
+  if (ay > ax) r = 1.57079637 - r;
+  if (x < 0.0) r = 3.14159274 - r;
+  return y < 0.0 ? -r : r;
+}
+
+// v2.3.0 SOL PROPRIO: sprite radial (perfil extraido da imagem do sol: centro branco, anel amarelo, borda suave) desenhado no ceu visivel,
+// refletido na agua (espelho exato, sem ondas) e no chao (brilho largo e fraco). Direcao fixa no MUNDO (azimute/elevacao do menu) ou seguindo o jogo.
+// v2.5.0: a direcao (vSunD), o fade e o "visivel" vem do VS. O sprite e' radial: rho = tan(angulo ao sol) / raio, e |q|^2 = (|d|^2 - c^2) / c^2 (c = d.S, S unitario),
+// entao nao precisa mais da base do plano tangente (cross/normalize). cosMin = 1/sqrt(1+raio^2): fora do disco o custo e' 1 produto escalar + 1 comparacao.
+uniform vec4 uSun;    // x = brilho (0 desliga)  y = raio do sprite (tan)  z = azimute (rad)  w = elevacao (rad)
+uniform vec4 uSun2;   // x = reflexo na agua  y = reflexo no chao  z = some de noite (1 liga)  w = 1 se segue o jogo
+uniform vec4 uBH;     // v2.9.0
+uniform vec4 uEnd;    // v2.10.0: x = reflexo do buraco negro (0..1)  y = skybox (forca*fade)  z = estrelas cadentes ativas (>0.5)  w = brilho das cadentes*fade
+uniform vec4 uGodU;   // v2.12.0: x = forca  y = passos  z = alcance (fracao do caminho ate o sol)  w = decaimento por passo
+uniform highp sampler2D uGodTex;   // v2.12.0: alvo dos god rays (baixa resolucao)
+uniform vec4 uStarA[10];   // v2.10.0: xyz = cabeca (mundo)  w = cos minimo do alcance (2 = estrela apagada)
+uniform vec4 uStarB[10];   // xyz = S (inicio do arco)  w = angulo da cabeca no arco (rad)
+uniform vec4 uStarC[10];   // xyz = T (direcao do arco)  w = comprimento da cauda (rad)
+uniform vec4 uStarD[10];   // xyz = S x T (normal do plano do arco)  w = fade da vida
+#ifdef FR_PROBE
+const vec4 SUN_LUT[32] = vec4[32](vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.996,0.996,0.996,1.0), vec4(0.995,0.995,0.989,1.0), vec4(0.994,0.995,0.974,1.0), vec4(0.996,0.994,0.957,1.0), vec4(0.995,0.994,0.930,1.0), vec4(0.995,0.993,0.897,1.0), vec4(0.995,0.992,0.854,1.0), vec4(0.996,0.987,0.803,1.0), vec4(0.997,0.978,0.792,1.0), vec4(0.997,0.973,0.798,1.0), vec4(0.997,0.970,0.814,1.0), vec4(0.997,0.971,0.834,0.77), vec4(0.997,0.972,0.852,0.10), vec4(0.997,0.972,0.854,0.0));
+// rgb+alpha do sprite na direcao dirW (mundo). rs = escala do raio (chao = maior). soft > 0 amacia a borda (superficie fosca).
+vec4 sunSprite(vec3 dirW, float rs, float cosMin, float soft){
+  float c = dot(dirW, vSunD);
+  if (c < cosMin) return vec4(0.0);
+  float rho = sqrt(max(dot(dirW, dirW) - c * c, 0.0)) / (c * max(uSun.y * rs, 1e-4));
+  if (rho >= 1.0) return vec4(0.0);
+  float f = rho * 31.0; int i0 = int(f); int i1 = min(i0 + 1, 31);
+  vec4 sp = mix(SUN_LUT[i0], SUN_LUT[i1], f - float(i0));
+  sp.a *= mix(1.0, 1.0 - smoothstep(0.0, 1.0, rho), soft);
+  return sp;
+}
+// v2.8.8 CHAO: brilho do sol REDONDO e macio (sem aro). Rw = direcao do espelho do plano (mundo, unitaria). Retorna 0..1 (nucleo 1, borda 0, suave).
+float sunGlow(vec3 Rw, float cosMin){
+  float c = dot(Rw, vSunD);
+  if (c < cosMin) return 0.0;
+  float R = max(uSun.y * 2.4, 1e-4);
+  float rho2 = (1.0 - c * c) / (c * c) / (R * R);   // (tan do angulo / raio)^2
+  if (rho2 >= 1.0) return 0.0;
+  float g = 1.0 - rho2;
+  return g * g;
+}
+// v2.9.0 BURACO NEGRO (End). Porte do shader de tela cheia "Gargantua" (original: shivam/himansu, melhorado por antispiral/leon): sombra do horizonte,
+// anel de fotons (+ anel n=2), disco turbulento, raios horizontais e franjas cromaticas. Aqui e um sprite no ceu: a direcao do mundo vira coordenadas no plano
+// tangente a vBHD (gnomonico), o efeito some suavemente na borda do disco, e a saida e (emissao aditiva, oclusao): a sombra tapa o ceu, o brilho soma.
+// Sem vinheta, sem grao e sem estrelas de fundo (o ceu do End ja tem as dele). Fora do disco o custo e 1 produto escalar + 1 comparacao.
+highp float bhHash(highp vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float bhNoise(vec2 p){
+  vec2 i = floor(p); vec2 f = fract(p);
+  float a = bhHash(i); float b = bhHash(i + vec2(1.0, 0.0)); float c = bhHash(i + vec2(0.0, 1.0)); float d = bhHash(i + vec2(1.0, 1.0));
+  vec2 u = f * f * (3.0 - 2.0 * f);
+  return mix(a, b, u.x) + (c - a) * u.y * (1.0 - u.x) + (d - b) * u.x * u.y;
+}
+float bhFbm(vec2 p){ float v = 0.0; float amp = 0.5; for (int i = 0; i < 4; i++) { v += amp * bhNoise(p); p *= 2.05; amp *= 0.5; } return v; }
+float bhFbm2(vec2 p){ float v = 0.0; float amp = 0.5; for (int i = 0; i < 2; i++) { v += amp * bhNoise(p); p *= 2.05; amp *= 0.5; } return v; }
+vec3 bhPhoton(float t){
+  vec3 white  = vec3(1.7, 1.45, 2.1);     // v2.9.1: paleta ROXA (original: branco / dourado / laranja / marrom)
+  vec3 gold   = vec3(1.55, 0.6, 2.05);
+  vec3 orange = vec3(0.85, 0.2, 1.5);
+  vec3 dark   = vec3(0.22, 0.04, 0.42);
+  vec3 c = mix(white, gold, smoothstep(0.0, 0.35, t));
+  c = mix(c, orange, smoothstep(0.3, 0.7, t));
+  c = mix(c, dark, smoothstep(0.65, 1.0, t));
+  return c;
+}
+vec3 bhTonemap(vec3 c){ c = c / (1.0 + c * 0.6); return pow(c, vec3(0.85)); }
+// dirW = direcao do mundo (unitaria). Retorna rgb = emissao (ja com brilho/fade), a = oclusao (sombra do horizonte).
+vec4 blackHole(vec3 dirW, bool cheap){   // cheap = sem fbm (reflexo)
+  float cs = dot(dirW, vBHD);
+  if (cs < vBHK.y) return vec4(0.0);
+  vec3 ea = normalize(cross(vBHD, vec3(0.0, 1.0, 0.0)));
+  vec3 eu = cross(ea, vBHD);
+  float Rb = max(uBH.y, 1e-4);
+  vec2 uv = vec2(dot(dirW, ea), dot(dirW, eu)) / cs / Rb * 0.62;      // r = 0.62 na borda do disco (mesma escala do shader original: sombra 0.19)
+  float r = length(uv);
+  float ef = 1.0 - smoothstep(0.40, 0.62, r);                         // borda macia: nada de corte seco
+  if (ef <= 0.0) return vec4(0.0);
+  float t = vTime * 0.22;
+  float pxUV = (2.0 / (uP.y * uSize.y)) / Rb * 0.62;                  // tamanho de 1 pixel em unidades do shader original
+    float ang = atan(uv.y, uv.x + 1e-6);
+
+    float shadowR = 0.19;
+    float photonR = shadowR * 1.04; 
+
+    float lensStrength = 0.045 / max(r - shadowR * 0.4, 0.012);
+    lensStrength *= smoothstep(1.0, 0.15, r);
+    float bentAng = ang + lensStrength * 0.85;
+    float bentR = r - lensStrength * 0.018;
+
+    vec3 col = vec3(0.0);
+
+    // horizon edge width 
+    float edgeAA = max(1.4 * pxUV, 0.0015);
+    float shadow = smoothstep(shadowR, shadowR - edgeAA, bentR);
+
+    float asym = 0.5 + 0.5 * cos(bentAng - 3.14159265 * 0.35);
+    float ringDist = abs(bentR - photonR);
+    float ring = exp(-ringDist * ringDist / (0.0008 + 0.005 * (1.0 - asym)));
+    vec3 ringCol = bhPhoton(1.0 - asym) * ring * mix(1.6, 5.5, asym);
+
+    // faint n=2 photon ring - higher-order images crowd exponentially close
+    // to the photon sphere, just outside the shadow edge
+    float ring2Dist = abs(bentR - (photonR - 0.0065));
+    float ring2 = exp(-ring2Dist * ring2Dist / 0.00016) * mix(0.12, 0.4, asym);
+    vec3 ring2Col = bhPhoton(1.0 - asym) * ring2;
+
+    float bandInner = photonR + 0.01;
+    float bandOuter = photonR + 0.16;
+    float bandMask = smoothstep(bandInner, bandInner + 0.015, bentR)
+                    * smoothstep(bandOuter, bandOuter - 0.1, bentR);
+
+    // so the equatorial disk's image opens from a thin band into a ring
+    // Gargantua-style halo
+    float wrapAmount = 1.0 - smoothstep(photonR + 0.02, bandOuter, bentR);
+    float horizonMask = smoothstep(0.4, 0.0, abs(uv.y) * 2.6 / max(r, 0.001));
+    bandMask *= mix(horizonMask, 1.0, wrapAmount);
+
+    vec3 bandCol = vec3(0.0);
+    if (bandMask > 0.002) {                                              // v2.9.1: o fbm so roda onde o disco existe
+      vec2 flowUv = vec2(bentAng * 2.6 - t * 2.2, bentR * 12.0 - t * 0.6);
+      float turb = 0.5; float fine = 0.5;
+      if (!cheap) { turb = bhFbm(flowUv); fine = bhFbm(flowUv * 3.0 + turb); }   // v2.9.2: versao barata (reflexo) sem ruido
+      float flowT = clamp((bentR - bandInner) / (bandOuter - bandInner), 0.0, 1.0);
+      bandCol = bhPhoton(flowT) * (0.35 + 1.4 * turb) * (0.8 + 0.35 * fine);
+      bandCol *= bandMask * mix(0.5, 2.2, asym);
+    }
+
+    col += bandCol;
+    col += ringCol;
+    col += ring2Col;
+    col *= (1.0 - shadow);
+
+    float tightGlow = exp(-16.0 * ringDist);
+    float softHalo   = exp(-3.5 * ringDist);
+    float outerGlow  = exp(-1.1 * ringDist) * 0.05;
+    col += bhPhoton(0.05) * 0.35 * tightGlow * (1.0 - shadow);
+    col += bhPhoton(0.3)  * 0.10 * softHalo  * (1.0 - shadow);
+    col += bhPhoton(0.2)  * outerGlow * (1.0 - shadow);
+
+    // chromatic fringing and lightingbsteenfh 
+    // a lens
+    float ringSpread = 0.0008 + 0.005 * (1.0 - asym);
+    float ringDistR = abs(bentR - (photonR + 0.002));
+    float ringDistB = abs(bentR - (photonR - 0.002));
+    float fringeR = max(exp(-ringDistR * ringDistR / ringSpread) - ring, 0.0);
+    float fringeB = max(exp(-ringDistB * ringDistB / ringSpread) - ring, 0.0);
+    col += vec3(fringeR, 0.0, fringeB) * 1.2 * mix(1.6, 5.5, asym) * (1.0 - shadow);
+
+    float rim = smoothstep(shadowR + 0.006, shadowR, bentR) * smoothstep(shadowR - 0.02, shadowR, bentR);
+    col += bhPhoton(0.0) * rim * 1.4 * (1.0 - shadow);
+
+    // wide horizontal light rays 
+    float distFromAxis = abs(uv.y);
+    float beamWidth = 0.11 + 0.02 * sin(uv.x * 6.0 + t * 1.5);
+    float beamMask = smoothstep(beamWidth, 0.0, distFromAxis);
+
+    float beamReach = exp(-0.55 * max(r - photonR, 0.0));
+    float beamSideTint = mix(0.35, 1.0, asym);
+
+    float beamNoise = 0.5;
+    if (!cheap && beamMask > 0.002) beamNoise = bhFbm2(vec2(uv.x * 3.0 - t * 1.8, uv.y * 20.0));
+    float beamMaskFinal = beamMask * beamReach * step(photonR, r) * (0.6 + 0.4 * beamNoise);
+
+    vec3 beamCol = bhPhoton(0.15) * beamMaskFinal * beamSideTint * 2.2;
+    col += beamCol * (1.0 - shadow);
+
+    float haloWidth = beamWidth * 2.6;
+    float beamHalo = smoothstep(haloWidth, 0.0, distFromAxis) * beamReach * step(photonR, r);
+    col += bhPhoton(0.3) * beamHalo * 0.4 * beamSideTint * (1.0 - shadow);
+
+    col = bhTonemap(col);
+
+    col = mix(col, col * vec3(0.94, 0.94, 1.08), smoothstep(0.4, 0.0, dot(col, vec3(0.333))));
+    col = mix(col, col * vec3(1.0, 0.96, 1.06), smoothstep(0.3, 0.9, dot(col, vec3(0.333))));
+
+    col = max(col + (bhHash(gl_FragCoord.xy + fract(vTime)) - 0.5) * (2.0 / 255.0) * step(0.002, dot(col, vec3(1.0))), vec3(0.0));   // v2.9.1: dither
+    col *= vBHK.x * ef * vGate;
+    return vec4(col, clamp(shadow * ef * vBHK.z * vGate, 0.0, 1.0));
+}
+
+// v2.10.0 CEU ESPACIAL DO END. Tudo em funcao da DIRECAO DO MUNDO (d unitaria): nao treme com a camera e nao precisa de textura.
+uniform highp sampler2D uSpaceTex;   // v2.11.2: nebulosa assada (equirretangular, 1024x512)
+vec3 spaceNeb(vec3 d){ return textureLod(uSpaceTex, vec2(atan(d.x, d.z) * 0.15915494 + 0.5, asin(clamp(d.y, -1.0, 1.0)) * 0.31830989 + 0.5), 0.0).rgb; }
+vec3 spaceStars(vec3 d, float tm){
+  vec3 col = vec3(0.0);
+  {   // estrelas finas (muitas, pequenas)
+    vec3 p = d * 46.0; vec3 c = floor(p); vec3 f = p - c;
+    float h = spH(c);
+    if (h > 0.80) {
+      vec3 o = vec3(spH(c + 7.1), spH(c + 13.7), spH(c + 23.3)) * 0.6 + 0.2;
+      float s = smoothstep(0.10, 0.0, length(f - o));
+      float b = (0.35 + 0.65 * fract(h * 37.0)) * (0.82 + 0.18 * sin(tm * (1.5 + 3.0 * fract(h * 53.0)) + h * 40.0));
+      col += mix(vec3(0.75, 0.82, 1.0), vec3(1.0, 0.82, 1.0), fract(h * 91.0)) * s * s * b * 1.3;
+    }
+  }
+  {   // estrelas brilhantes (poucas, com halo)
+    vec3 p = d * 21.0; vec3 c = floor(p); vec3 f = p - c;
+    float h = spH(c + 41.0);
+    if (h > 0.92) {
+      vec3 o = vec3(spH(c + 3.3), spH(c + 17.9), spH(c + 29.1)) * 0.5 + 0.25;
+      float dd = length(f - o);
+      float b = 0.8 + 0.2 * sin(tm * (1.0 + 2.0 * fract(h * 71.0)) + h * 60.0);
+      col += mix(vec3(0.85, 0.9, 1.0), vec3(1.0, 0.75, 1.0), fract(h * 17.0)) * (exp(-dd * dd / 0.0016) * 1.6 + exp(-dd * dd / 0.02) * 0.22) * b;
+    }
+  }
+  return col;
+}
+// estrelas cadentes: a CPU entrega o arco de cada uma (circulo maximo S->T) e a posicao da cabeca; aqui so desenha cabeca + cauda afunilada (roxo -> azul)
+vec3 shootStars(vec3 d, float nAct){
+  vec3 acc = vec3(0.0);
+  for (int i = 0; i < 10; i++) {
+    if (float(i) >= nAct) break;                                   // v2.11.2: so as estrelas ativas
+    vec4 A = uStarA[i];
+    if (dot(d, A.xyz) < A.w) continue;                             // fora do alcance (ou apagada): 1 dot + 1 comparacao
+    vec4 B = uStarB[i]; vec4 C = uStarC[i]; vec4 D = uStarD[i];
+    float x = dot(d, B.xyz); float y = dot(d, C.xyz); float z = dot(d, D.xyz);
+    float behind = B.w - atan(y, x);                               // rad atras da cabeca (> 0 = na cauda)
+    float L = max(C.w, 1e-3);
+    float hd2 = behind * behind + z * z;
+    float t = clamp(behind / L, 0.0, 1.0);
+    float tailOn = step(0.0, behind) * step(behind, L);
+    float wd = max(mix(0.0038, 0.0007, t), 0.0010);
+    float core = exp(-(z * z) / (wd * wd));
+    float tail = tailOn * core * pow(1.0 - t, 1.7);
+    float head = exp(-hd2 / 0.000025) * 1.6 + exp(-hd2 / 0.000484) * 0.30;
+    vec3 tc = mix(vec3(1.0, 0.62, 1.0), vec3(0.32, 0.22, 1.0), pow(t, 0.7));
+    acc += (tc * tail * 1.5 + vec3(1.0, 0.92, 1.0) * head + tc * tailOn * exp(-(z * z) / 0.000144) * (1.0 - t) * 0.12) * D.w;
+  }
+  return acc;
+}
+
+// v2.11.0 RESPINGOS DE CHUVA (porte do nlRainSplash). gp = xz do mundo (aqui relativo a camera), t = tempo. Retorna aneis + ponto de impacto 0..1.
+float nlSplashHash(vec2 p) {
+  p = fract(p*vec2(0.1031, 0.1030));
+  p += dot(p, p.yx + 33.33);
+  return fract((p.x + p.y)*p.x);
+}
+float nlRainSplash(vec2 gp, float t, float nl) {
+  float res = 0.0;
+  for (int i = 0; i < 2; i++) {
+    if (float(i) >= nl) break;   // v2.11.2: 1 camada de aneis ao longe
+    float fi = float(i);
+    vec2 p = gp*(2.0 + 1.1*fi) + 19.7*fi;
+    vec2 id = mod(floor(p), 61.0);
+    vec2 f = fract(p) - 0.5;
+    float h = nlSplashHash(id);
+    float x = t*(1.1 + 0.4*fi) + 5.3*h;
+    float cyc = floor(x);
+    float ph = x - cyc;
+    vec2 seed = id + cyc*1.37;
+    float on = step(0.4, nlSplashHash(seed + 11.7));
+    vec2 c = (vec2(nlSplashHash(seed), nlSplashHash(seed + 3.1)) - 0.5)*0.5;
+    float d = length(f - c);
+    float r = ph*0.42;
+    float fade = (1.0 - ph)*(1.0 - ph);
+    float ring = smoothstep(0.05, 0.0, abs(d - r)) + 0.6*smoothstep(0.03, 0.0, abs(d - 0.6*r));
+    float dotv = smoothstep(0.07, 0.0, d)*smoothstep(0.3, 0.0, ph);
+    res += on*(ring*fade + dotv);
+  }
+  return min(res, 1.0);
+}
+// v2.8.12 AGUA (importado do skywaterreflection2, sem as nuvens): normal de onda animada (altura por ruido) + brilho do sol por espalhamento de MIE
+// (fase Henyey-Greenstein g~0.8: lobo largo, borrado e quente) na direcao refletida com a normal da onda. Vw = direcao camera->pixel no mundo (unitaria).
+// Com o sol baixo o lobo estica na vertical (coluna do por do sol). Retorna ~0..1.7 (nucleo mais forte).
+float wRand(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+float wNoise(vec2 p){
+  vec2 i = floor(p), f = fract(p);
+  float a = wRand(i), b = wRand(i + vec2(1.0, 0.0)), c = wRand(i + vec2(0.0, 1.0)), d = wRand(i + vec2(1.0, 1.0));
+  vec2 u = f * f * (3.0 - 2.0 * f);
+  return mix(a, b, u.x) + (c - a) * u.y * (1.0 - u.x) + (d - b) * u.x * u.y;
+}
+float wWave(vec2 uv, float t){
+  float gt = -t;
+  float A = sin(wNoise(gt + uv - sin(uv.y * 0.2) + uv.x)) * 0.5;
+  float B = cos(wNoise(-gt + uv + cos(uv.y * 0.2) + uv.x)) * 0.5;
+  return A + B;
+}
+float sunWaterGlow(vec3 Vw){
+  vec3 n = vec3(0.0, 1.0, 0.0);                                   // v2.8.13: normal PLANA (sem ondulacoes): brilho liso, sem ondas animadas
+  vec3 R = reflect(Vw, n);
+  if (R.y <= 0.0) return 0.0;
+  float c = dot(R, vSunD);
+  if (c < 0.5) return 0.0;
+  vec3 eu = vec3(0.0, 1.0, 0.0) - vSunD * vSunD.y; float lu = length(eu);
+  eu = lu > 1e-3 ? eu / lu : vec3(0.0, 0.0, 1.0);
+  vec3 ea = cross(vec3(0.0, 1.0, 0.0), vSunD); float la = length(ea);
+  ea = la > 1e-3 ? ea / la : vec3(1.0, 0.0, 0.0);
+  vec2 tt = vec2(dot(R, ea), dot(R, eu)) / c;
+  float stretch = 1.0 + 3.0 * (1.0 - smoothstep(0.05, 0.60, vSunD.y));
+  float wl = (stretch - 1.0) / 3.0;
+  tt.y /= stretch * (tt.y < 0.0 ? mix(1.0, 1.8, wl) : mix(1.0, 0.7, wl));   // sol baixo: estica rumo ao horizonte
+  float cs = inversesqrt(1.0 + dot(tt, tt));
+  float g = mix(0.9, 0.7, clamp((uSun.y - 0.06) / 0.30, 0.0, 1.0));       // 'Sol: tamanho' alarga/estreita o lobo
+  float g2 = g * g;
+  float m = (1.0 - g2) / (12.5663706 * pow(1.0 + g2 - 2.0 * g * cs, 1.5));
+  float depth = 1.0 - exp(-2.0 * R.y);
+  return m * depth * smoothstep(0.5, 0.75, cs);
+}
+#endif
+
+uniform float uFresPow;   // expoente do Fresnel
+uniform vec4 uLeafT;              // x = tolerancia de folhas (blocos, 0 desliga) y = quanto "fundo" a amostra anterior precisa ter visto (blocos) z = mistura do ambiente aprendido (0..1) w = reflexo da borda de cima (0..1)
+uniform highp sampler2D uFill;   // v1.5.0: meia resolucao. rgb = cor com buracos de folha tapados, a = distancia (blocos) com buracos tapados
+uniform vec2 uFillOn;            // x = 1 se o mapa preenchido existe neste frame
+vec3 blurColor(vec2 euv){
+  vec2 texel = 1.0 / uSize;
+  return texture(uColor, euv).rgb * 0.4
+       + texture(uColor, euv + vec2( texel.x, 0.0)).rgb * 0.15
+       + texture(uColor, euv - vec2( texel.x, 0.0)).rgb * 0.15
+       + texture(uColor, euv + vec2(0.0,  texel.y)).rgb * 0.15
+       + texture(uColor, euv - vec2(0.0,  texel.y)).rgb * 0.15;
+}
+// profundidade (z de view) da superficie que o raio testa: com o mapa preenchido a folha vira bloco cheio
+float surfZ(vec2 uv){
+  if (uFillOn.x > 0.5) {
+    ivec2 fs = textureSize(uFill, 0);
+    ivec2 q = clamp(ivec2(uv * vec2(fs)), ivec2(0), fs - 1);
+    return -texelFetch(uFill, q, 0).a;
+  }
+  return viewZ(uv);
+}
+vec3 reflColor(vec2 euv){
+  if (uFillOn.x > 0.5) {
+    vec2 t = 2.0 / uSize;
+    return texture(uFill, euv).rgb * 0.4
+         + texture(uFill, euv + vec2( t.x, 0.0)).rgb * 0.15
+         + texture(uFill, euv - vec2( t.x, 0.0)).rgb * 0.15
+         + texture(uFill, euv + vec2(0.0,  t.y)).rgb * 0.15
+         + texture(uFill, euv - vec2(0.0,  t.y)).rgb * 0.15;
+  }
+  return blurColor(euv);
+}
+void main(){
+  if (vSub > 0.5) discard;                 // v2.3.0: camera debaixo d'agua: nada de reflexo/nuvens/sol
+#ifdef FR_PROBE
+  if (vBHK.w > 3.5 && vBHK.w < 4.5) {      // v2.12.0: GOD RAYS - geracao no alvo pequeno (limpo antes: discard = sem raio)
+    if (uProbeOn.x < 0.5 || vGate <= 0.0 || vSunK.x <= 0.002 || uGodU.x <= 0.0) discard;
+    vec3 svg = uR * vSunD;
+    if (svg.z > -0.05) discard;                                            // sol atras da camera
+    vec2 sunUV = vec2(svg.x * uP.x, svg.y * uP.y) / (-svg.z) * 0.5 + 0.5;
+    if (sunUV.x < -0.5 || sunUV.x > 1.5 || sunUV.y < -0.5 || sunUV.y > 1.5) discard;   // sol longe demais fora da tela
+    vec2 uvg = gl_FragCoord.xy / uRT.yz;
+    vec2 dlg = sunUV - uvg;
+    float distg = length(vec2(dlg.x * (uSize.x / uSize.y), dlg.y));        // em alturas de tela
+    int ntap = int(clamp(uGodU.y, 4.0, 48.0));
+    vec2 stg = dlg * (uGodU.z / float(ntap));
+    vec2 pg = uvg + stg * spH(vec3(gl_FragCoord.xy, 7.0));                 // jitter por pixel: sem faixas
+    float cmg = uCloudB.z * vGate * vDim;
+    bool dcl = uCloudA.x > 0.5 && uCloudB.z > 0.0 && vDim > 0.002;
+    float accg = 0.0; float wg = 1.0; float wsg = 0.0;
+    for (int i = 0; i < 48; i++) {
+      if (i >= ntap) break;
+      float opn = 0.6;                                                     // fora da tela: assume ceu parcialmente aberto
+      if (pg.x > 0.0 && pg.x < 1.0 && pg.y > 0.0 && pg.y < 1.0) {
+        opn = 0.0;
+        if (texelFetch(uDepth, ivec2(pg * uSize), 0).r > 0.9999) {        // ceu: a luz passa
+          opn = 1.0;
+          if (dcl) {                                                       // nuvem tapa
+            vec3 vdg = normalize(vec3((pg.x * 2.0 - 1.0) / uP.x, (pg.y * 2.0 - 1.0) / uP.y, -1.0));
+            vec3 dwg = vdg * uR;
+            if (dwg.y > 0.02) { vec4 clg = cloudAt(dwg); opn = 1.0 - clamp(clg.a * cmg, 0.0, 1.0); }
+          }
+        }
+      }
+      accg += opn * wg; wsg += wg; wg *= uGodU.w; pg += stg;
+    }
+    float shaft = smoothstep(0.25, 0.95, accg / max(wsg, 1e-3));
+    float fall = 1.0 - smoothstep(0.0, 1.4, distg);                        // mais forte perto do sol
+    float warm = 1.0 - smoothstep(0.04, 0.55, vSunD.y);                    // sol baixo = alaranjado
+    vec3 rc = mix(vec3(1.0, 0.93, 0.80), vec3(1.0, 0.55, 0.25), warm);
+    float kg = shaft * fall * fall * uGodU.x * vSunK.x * vGate * 0.45;
+    if (kg <= 0.002) discard;
+    oColor = vec4(rc * kg, 1.0);
+    return;
+  }
+  if (vBHK.w > 4.5) {                      // v2.12.0: GOD RAYS - composicao aditiva em resolucao cheia (saida (rgb, 1) com blend ONE, SRC_ALPHA)
+    if (uProbeOn.x < 0.5 || vGate <= 0.0 || vSunK.x <= 0.002) discard;
+    vec3 grc = textureLod(uGodTex, gl_FragCoord.xy / uSize, 0.0).rgb;
+    if (grc.r + grc.g + grc.b <= 0.006) discard;                           // quase todo pixel sai aqui
+    grc = max(grc + (spH(vec3(gl_FragCoord.xy, vTime)) - 0.5) * (1.5 / 255.0), vec3(0.0));   // dither leve
+    oColor = vec4(grc, 1.0);
+    return;
+  }
+  if (vBHK.w > 2.5) {                      // v2.11.0: passe dos RESPINGOS DE CHUVA (resolucao cheia, aditivo: saida (rgb, 1) com blend ONE, SRC_ALPHA)
+    if (vRain <= 0.002 || uProbeOn.x < 0.5 || vGate <= 0.0) discard;
+    ivec2 pxr = ivec2(gl_FragCoord.xy);
+    vec2 sr = (vec2(pxr) + 0.5) / uSize;
+    vec3 vdr = normalize(vec3((sr.x * 2.0 - 1.0) / uP.x, (sr.y * 2.0 - 1.0) / uP.y, -1.0));
+    if ((vdr * uR).y > 0.12) discard;                                      // v2.11.2: bem acima do horizonte nao ha chao (sai sem ler nada)
+    float dr = texelFetch(uDepth, pxr, 0).r;
+    if (dr > 0.9999) discard;                                              // ceu
+    float zr = -uAB.y / (dr * 2.0 - 1.0 + uAB.x);                          // z de vista (negativo)
+    float distr = -zr;
+    if (distr > 28.0) discard;
+    vec3 Pr = vec3((sr.x * 2.0 - 1.0) * distr / uP.x, (sr.y * 2.0 - 1.0) * distr / uP.y, zr);   // mesma conta do viewPos, sem reler a profundidade
+    vec3 wr = Pr * uR;                                                     // posicao relativa a camera, no mundo (y pra cima)
+    float spr = nlRainSplash(wr.xz, vTime, distr < 14.0 ? 2.0 : 1.0);
+    if (spr <= 0.01) discard;                                              // quase todo pixel sai aqui
+    vec3 cr = texelFetch(uColor, pxr, 0).rgb;
+    if (waterness(cr) > 0.35 || (cr.b >= cr.r - 0.03 && waterAvg(pxr) > 0.30)) discard;   // nunca na agua
+    if (dot(normalAtR(pxr, 1), vUp) < 0.9) discard;                        // so face de cima
+    for (int k = 0; k < 3; k++) {                                          // teto: superficie visivel na posicao 2 / 3.5 / 5.5 blocos acima do ponto
+      float hk = k == 0 ? 2.0 : (k == 1 ? 3.5 : 5.5);
+      vec3 Q = Pr + vUp * hk;
+      if (Q.z < -0.1) {
+        vec2 uq = vec2(Q.x * uP.x, Q.y * uP.y) / (-Q.z) * 0.5 + 0.5;
+        if (uq.x > 0.0 && uq.x < 1.0 && uq.y > 0.0 && uq.y < 1.0) {
+          float dq = texelFetch(uDepth, ivec2(uq * uSize), 0).r;
+          if (dq <= 0.9999) {
+            float zq = -uAB.y / (dq * 2.0 - 1.0 + uAB.x);
+            if (zq > Q.z - 0.5 && zq < Q.z + 1.5) discard;                 // (zq negativo: mais perto = mais proximo de zero)
+          }
+        }
+      }
+    }
+    float fdr = 1.0 - smoothstep(10.0, 28.0, distr);
+    vec3 spc = vec3(0.75, 0.88, 1.0) * spr * vRain * fdr * 0.22;
+    oColor = vec4(spc, 1.0);
+    return;
+  }
+  if (vBHK.w > 1.5) {                      // v2.10.0: passe do CEU ESPACIAL do End (resolucao cheia). Saida (rgb = cor*k + cadentes, a = 1-k); blend ONE, SRC_ALPHA: dst*(1-k) + rgb
+    if (uProbeOn.x < 0.5 || vGate <= 0.0) discard;
+    float ks = clamp(uEnd.y, 0.0, 1.0);
+    float ns = uEnd.w;
+    if (ks <= 0.002 && ns <= 0.002) discard;
+    ivec2 pxf = ivec2(gl_FragCoord.xy);
+    if (texelFetch(uDepth, pxf, 0).r <= 0.9999) discard;                   // so ceu/vazio (terreno nao e tocado)
+    vec2 suvf = (vec2(pxf) + 0.5) / uSize;
+    vec3 vdf = normalize(vec3((suvf.x * 2.0 - 1.0) / uP.x, (suvf.y * 2.0 - 1.0) / uP.y, -1.0));
+    vec3 dwf = vdf * uR;
+    vec3 colf = vec3(0.0);
+    if (ks > 0.002) colf = (spaceNeb(dwf) + spaceStars(dwf, vTime)) * ks;
+    if (ns > 0.002 && uEnd.z > 0.5) colf += shootStars(dwf, uEnd.z) * ns;
+    colf = max(colf + (bhHash(gl_FragCoord.xy + fract(vTime)) - 0.5) * (1.5 / 255.0), vec3(0.0));   // dither leve: sem faixas no degrade da nebulosa
+    oColor = vec4(colf, 1.0 - ks);
+    return;
+  }
+  if (vBHK.w > 0.5) {                      // v2.9.1: passe SO do buraco negro, resolucao cheia. Saida (rgb = emissao R, a = transmitancia T); blend ONE, SRC_ALPHA: dst*T + R
+    if (uProbeOn.x < 0.5 || vGate <= 0.0 || uBH.x <= 0.0 || vBHK.z <= 0.002) discard;
+    ivec2 pxb = ivec2(gl_FragCoord.xy);
+    vec2 suvb = (vec2(pxb) + 0.5) / uSize;
+    vec3 vdb = normalize(vec3((suvb.x * 2.0 - 1.0) / uP.x, (suvb.y * 2.0 - 1.0) / uP.y, -1.0));
+    vec3 dwb = vdb * uR;
+    if (dot(dwb, vBHD) < vBHK.y) discard;                                  // fora do disco: nem le a profundidade
+    if (texelFetch(uDepth, pxb, 0).r <= 0.9999) discard;                   // so no ceu
+    vec4 bhb = blackHole(dwb, false);
+    if (bhb.a <= 0.002 && bhb.r + bhb.g + bhb.b <= 0.002) discard;
+    oColor = vec4(bhb.rgb, 1.0 - clamp(bhb.a, 0.0, 1.0));
+    return;
+  }
+#endif
+  // v2.7.0: no alvo reduzido cada pixel representa um bloco da cena em resolucao cheia: le a profundidade/cor do pixel central do bloco
+  ivec2 px = (uRT.x > 0.5) ? min(ivec2(gl_FragCoord.xy / uRT.yz * uSize), ivec2(uSize) - ivec2(1)) : ivec2(gl_FragCoord.xy);
+  float d0 = texelFetch(uDepth, px, 0).r;
+  if (d0 > 0.9999) {                                                                                   // céu
+    if (uParams2.z > 0.5) { oColor = vec4(0.0, 0.0, 1.0, 1.0); return; }
+#ifdef FR_PROBE
+    // v1.9.0 NUVENS NO CEU VISIVEL: o reflexo e o ceu mostram as MESMAS nuvens (direcao do mundo do pixel). So com a matriz da camera valida.
+    // v2.5.0: portao/sol/fade vem do VS e as nuvens saem do cache da cupula (1 leitura); ceu limpo e sem sol visivel = discard direto.
+    if (uProbeOn.x > 0.5 && vGate > 0.0) {
+      bool doSun = uSun.x > 0.0 && vSunK.x > 0.002;
+      bool doCloud = uCloudA.x > 0.5 && uCloudB.z > 0.0 && vDim > 0.002;
+      bool doBH = false;                                    // v2.9.2: o buraco negro sai SEMPRE no passe proprio (resolucao cheia, por cima da neblina)
+      if (doSun || doCloud || doBH) {
+        vec2 suv = (vec2(px) + 0.5) / uSize;
+        vec3 vd = normalize(vec3((suv.x * 2.0 - 1.0) / uP.x, (suv.y * 2.0 - 1.0) / uP.y, -1.0));
+        vec3 dws = vd * uR;
+        // v2.7.0: acumula (cor pre-multiplicada cR, transmitancia cT): cena*cT + cR. Direto: grava o resultado; alvo reduzido: grava (cR, 1-cT) e a composicao aplica na cena
+        vec3 cR = vec3(0.0); float cT = 1.0; bool paint = false;
+        if (doSun) {                                          // v2.3.0: sol proprio (fica ATRAS das nuvens)
+          vec4 sp = sunSprite(dws, 1.0, vSunK.z, 0.0);
+          float sa = sp.a * vSunK.x * vGate;
+          if (sa > 0.002) { float sk2 = clamp(sa, 0.0, 1.0); cR = sp.rgb * uSun.x * sk2; cT = 1.0 - sk2; paint = true; }
+        }
+        if (doSun && dws.y < -0.003 && uWater.x > 0.0) {      // v2.8.10: agua aberta longe (a profundidade dela cai como 'ceu'): brilho do sol tambem aqui
+          vec3 cws = texelFetch(uColor, px, 0).rgb;
+          // v2.8.11: SO POR CIMA D'AGUA. Debaixo d'agua a tela toda tem a mesma cor (neblina d'agua) e isso passava como 'mar'. Por cima, o mar tem cor
+          // diferente do ceu logo acima do horizonte (mesmo azimute). Sem horizonte visivel/sem essa diferenca: sem brilho.
+          float hOk = 0.0;
+          {
+            vec2 hxz = dws.xz; float hl = length(hxz);
+            if (hl > 0.05) {
+              vec3 hd = normalize(vec3(hxz.x / hl, 0.03, hxz.y / hl));
+              vec3 hv = uR * hd;
+              if (hv.z < -0.05) {
+                vec2 huv = vec2(hv.x * uP.x, hv.y * uP.y) / (-hv.z) * 0.5 + 0.5;
+                if (huv.x > 0.02 && huv.x < 0.98 && huv.y > 0.02 && huv.y < 0.98 && textureLod(uDepth, huv, 0.0).r > 0.9999) {
+                  hOk = smoothstep(0.15, 0.35, length(texelFetch(uColor, px, 0).rgb - textureLod(uColor, huv, 0.0).rgb));
+                }
+              }
+            }
+          }
+          if (hOk > 0.0 && waterness(cws) > 0.35) {
+            float cosi = clamp(-dws.y, 0.0, 1.0);
+            float fr = 0.2 + 0.8 * pow(1.0 - cosi, 5.0);
+            float gw = sunWaterGlow(dws);
+            float kw = gw * vSunK.x * vSunK.y * vGate * uSun2.x * clamp(0.5 + fr * 1.5, 0.0, 1.0) * 0.65 * hOk;
+            if (kw > 0.002) {
+              float wm = 1.0 - smoothstep(0.04, 0.55, vSunD.y);
+              vec3 tn = mix(vec3(1.0, 0.97, 0.90), vec3(1.0, 0.72, 0.46), wm);
+              tn = mix(tn, vec3(1.0, 0.98, 0.93), smoothstep(0.9, 2.2, gw) * 0.6);
+              float kq = clamp(kw, 0.0, 1.0);
+              cR = cR * (1.0 - kq) + tn * uSun.x * kq; cT *= (1.0 - kq); paint = true;
+            }
+          }
+        }
+        if (doBH) {                                           // v2.9.0: buraco negro: a sombra tapa o ceu (oclusao), o brilho soma
+          vec4 bhc = blackHole(dws, false);
+          if (bhc.a > 0.002 || bhc.r + bhc.g + bhc.b > 0.002) { cR = cR * (1.0 - bhc.a) + bhc.rgb; cT *= (1.0 - bhc.a); paint = true; }
+        }
+        if (doCloud && dws.y > 0.02) {
+          vec4 cl = cloudAt(dws);
+          float cm = uCloudB.z * vGate * vDim;
+          if (cl.a * cm > 0.002) { cR = cR * (1.0 - cl.a * cm) + cl.rgb * cm; cT *= (1.0 - cl.a * cm); paint = true; }
+        }
+        if (paint) {
+          if (uRT.x > 0.5) oColor = vec4(frSanB(cR, vec3(0.0)), frSanA(1.0 - cT));
+          else { vec3 b0 = texelFetch(uColor, px, 0).rgb; oColor = vec4(frSanB(b0 * cT + cR, b0), 1.0); }
+          return;
+        }
+      }
+    }
+#endif
+    discard;
+  }
+  vec3 P = viewPos(px);
+  if (uParams2.z > 0.5 && uParams2.z < 1.5) { oColor = vec4(vec3(clamp(-P.z / 64.0, 0.0, 1.0)), 1.0); return; }
+  vec3 c0 = texelFetch(uColor, px, 0).rgb;
+  bool isW = uWater.x > 0.0 && waterness(c0) > 0.35;      // v2.1.1: pixel de agua (pela cor)
+  if (!isW && uWater.x > 0.0 && c0.b >= c0.r - 0.03 && waterAvg(px) > 0.30) isW = true;   // v2.8.3: raso claro / agua esverdeada / textura do fundo: vizinhanca decide
+  if (!isW) discard;                      // v2.14.0: SO A AGUA REFLETE (chao e paredes desligados)
+  float distP = -P.z;
+  if (uMaxDist > 0.0 && distP > uMaxDist) discard;     // v2.7.0: alem da distancia maxima nem entra no ray-march
+  vec3 N = isW ? vUp : normalAtR(px, int(clamp(distP / 12.0, 1.0, 3.0)));     // v2.0.2: base maior p/ chao distante
+  float floorCos = uParams.w - 0.10 * smoothstep(8.0, 40.0, distP);   // v2.0.2: limiar relaxado com a distancia
+  float up = isW ? 1.0 : dot(N, vUp);
+  if (uParams2.z > 1.5) { oColor = vec4(up >= floorCos ? vec3(0.0, 1.0, 0.0) : vec3(N.xy * 0.5 + 0.5, 0.0), 1.0); return; }
+  vec3 V = normalize(P);
+  // v2.1.0 AGUA (skywaterreflection2): SEM ondas = normal do reflexo plana (o "pra cima" do mundo), em vez da normal ruidosa da profundidade;
+  // e Fresnel de Schlick com rugosidade (F0 0.0023, max 1-0.304): de frente quase nao reflete (a textura original aparece), so em angulo rasante.
+  vec3 Nr = isW ? vUp : N;
+  vec3 R = reflect(V, Nr);
+  float F0 = isW ? mix(0.20, 0.0023, uWater.w) : uParams3.x;     // v2.2.0: Fresnel proprio da agua (w=0: F0 0.20..1.0 = reflexo forte c/ nuvens; w=1: Schlick do Skywater)
+  float Fmax = isW ? mix(1.0, 0.696, uWater.w) : 1.0;
+  float fres = F0 + (Fmax - F0) * pow(1.0 - clamp(dot(Nr, -V), 0.0, 1.0), isW ? 5.0 : uFresPow);
+  if (isW) fres *= uWater.x;
+  fres *= (uMaxDist > 0.0) ? 1.0 - smoothstep(0.7 * uMaxDist, uMaxDist, distP) : 1.0;   // v2.7.0: some suavemente nos ultimos 30% da distancia maxima
+  float edgeFloor = isW ? 1.0 : smoothstep(floorCos, 1.0, up);
+  // v2.7.1: o TESTE DE PLANARIDADE foi removido (so servia p/ folhas): em chao distante/rasante os vizinhos falhavam e o reflexo apagava conforme o angulo.
+  float stepLen = uParams.y; float lastStep = stepLen; float prevDiff = -1.0;
+  vec3 pos = P + N * 0.02;
+  vec2 uv = vUV; float hit = 0.0;
+  int steps = isW ? 0 : int(uParams2.x);       // agua: sem ray-march (so ceu/nuvens)
+  for (int i = 0; i < 64; i++) {
+    if (i >= steps) break;
+    lastStep = stepLen; pos += R * stepLen; stepLen *= 1.10;
+    if (pos.z > -0.05) break;
+    float izr = 1.0 / (-pos.z);
+    uv = vec2(pos.x * uP.x, pos.y * uP.y) * izr * 0.5 + 0.5;
+    if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) break;
+    float sz = surfZ(uv);
+    float diff = sz - pos.z;                      // >0: o raio passou atrás da superfície
+    float tAllow = uParams.z * clamp(-pos.z / 10.0, 0.4, 1.5) + abs(R.z) * lastStep;   // espessura + extensão do passo
+    if (diff > 0.0 && diff < tAllow && prevDiff <= 0.0) { hit = 1.0; break; }          // só conta se o raio estava na FRENTE antes
+    // v2.7.1: a TOLERANCIA DE FOLHAS foi removida. Ela contava como acerto qualquer superficie ate ~2.5 (ate 7.5 de perto) blocos atras do raio,
+    // sem refinamento: o raio "batia" em bordas de morros/arvores/paredes por engano e o reflexo mostrava a cor errada no lugar do ceu+nuvens.
+    prevDiff = diff;
+  }
+  if (hit > 0.5) {
+    // refinamento binário entre o último ponto antes e o primeiro depois da superfície (tira o "esticado" do reflexo)
+    vec3 lo = pos - R * lastStep, hi = pos;
+    for (int k = 0; k < 4; k++) {
+      vec3 mid = (lo + hi) * 0.5;
+      vec2 muv = vec2(mid.x * uP.x / (-mid.z), mid.y * uP.y / (-mid.z)) * 0.5 + 0.5;
+      if (surfZ(muv) - mid.z > 0.0) hi = mid; else lo = mid;
+    }
+    uv = vec2(hi.x * uP.x / (-hi.z), hi.y * uP.y / (-hi.z)) * 0.5 + 0.5;
+  }
+  vec2 euv = clamp(uv, 0.0, 1.0);
+  float edge = smoothstep(0.0, 0.12, min(min(euv.x, 1.0-euv.x), min(euv.y, 1.0-euv.y)));
+  float base = uParams.x * fres * edgeFloor;
+  float sinE = dot(R, vUp);                        // >0: o reflexo aponta pra cima (céu)
+  vec3 refl; float w; float geoOcc = 0.0;
+  if (hit > 0.5) {
+    refl = reflColor(euv); w = base * edge;
+  } else if (sinE > 0.0) {
+    // raio escapou: reflete o CÉU. 1) se a direção refletida cai num pixel de céu visível, usa ele (pega sol e nuvens);
+    // 2) senão usa a cor do céu aprendida por elevação.
+    float e = asinN(sinE);
+    vec4 sk = texture(uSky, vec2(e * (63.0 / 64.0) + 0.5 / 64.0, 0.25));   // linha 0 (ceu)
+    if (sk.a < 0.3) {
+      // bin ainda não aprendido (ex.: zênite quando nunca se viu o céu lá em cima): usa o bin aprendido mais próximo.
+      // v2.6.1: a busca (ate 63 iteracoes x 2 leituras POR PIXEL, na tela inteira olhando pra agua/chao) agora e' feita 1x por bin num passe de 64 pixels (uSkyFill).
+      vec4 tf = texelFetch(uSkyFill, ivec2(int(e * 63.0 + 0.5), 0), 0);
+      if (tf.a > 0.3) sk = tf;
+    }
+    vec3 sc = sk.rgb; float conf = smoothstep(0.0, 0.35, sk.a); bool onSky = false; bool onGeo = false;
+    float geoDev = 0.0;   // v2.7.1: o quanto o que a memoria DIRECIONAL (probe/borda) viu nessa direcao NAO e ceu (0..1); so isso apaga as nuvens
+    if (R.z < -0.02) {
+      vec2 duv = vec2(R.x * uP.x, R.y * uP.y) / (-R.z) * 0.5 + 0.5;
+      if (duv.x > 0.02 && duv.x < 0.98 && duv.y > 0.02 && duv.y < 0.98) {
+        float dd = textureLod(uDepth, duv, 0.0).r;
+        if (dd > 0.9999) { sc = texture(uColor, duv).rgb; conf = 1.0; onSky = true; }
+        else if (isW) {
+          // v2.3.0: a agua nao faz ray-march; se a direcao refletida cai em terreno/arvore VISIVEL na tela, reflete isso (antes pintava
+          // ceu + nuvens por cima do terreno, e as nuvens pareciam estar "embaixo" da agua).
+          // v2.8.3: o reflexo da agua usa so a DIRECAO (sem a posicao do ponto d'agua). Objeto MAIS PERTO da camera que o ponto d'agua nao pode ser refletido nele
+          // (o raio refletido segue pra longe da camera): era o que pintava copa/tronco proximos em agua distante. Longe o bastante = reflete; perto = ceu.
+          float dq = uAB.y / (dd * 2.0 - 1.0 + uAB.x);
+          float okQ = smoothstep(0.55 * distP, 0.95 * distP, dq);
+          sc = mix(sc, blurColor(duv), okQ); conf = mix(conf, 1.0, okQ);
+          if (okQ > 0.5) { onGeo = true; geoOcc = 1.0; }
+        }
+      }
+    }
+    // v1.6.3: o raio saiu da tela (ex.: olhando pro chao a copa fica ACIMA do quadro). Usa o que ja foi visto nessa elevacao
+    // (linha 1 da LUT: media de tudo acima do horizonte = copa + ceu na proporcao certa), em vez de so azul de ceu.
+    if (!onSky && !onGeo && uLeafT.z > 0.0) {
+      vec4 ev = texture(uSky, vec2(e * (63.0 / 64.0) + 0.5 / 64.0, 0.75));
+      if (ev.a > 0.3) { sc = mix(sc, ev.rgb, uLeafT.z); conf = max(conf, smoothstep(0.0, 0.35, ev.a)); }
+    }
+#ifdef FR_PROBE
+    // v1.8.0 PROBE: direcao do raio no MUNDO = R^T * (direcao no view). Usa o que a tela ja viu naquela direcao (copa, morros, ceu),
+    // mesmo que agora esteja fora do quadro. So vale se a matriz bater com o "pra cima" estimado (autovalidacao).
+    if (!onSky && !onGeo && uProbeOn.x > 0.5) {
+      vec3 dw = R * uR;
+      float g = vGate;
+      if (g > 0.0 && dw.y > 0.02) {
+        float pe = asinN(dw.y);
+        float pa = atan2f(dw.x, dw.z) * 0.15915494 + 0.5;
+        vec4 pr = texture(uProbe, vec2(pa, pe));
+        if (pr.a < 0.3) {
+          // direcao nunca vista (ex.: copa quase em cima de voce, que so foi vista de longe): herda o que foi visto na MESMA direcao
+          // horizontal em elevacoes menores (a copa "sobe"), em vez de cair no azul do ceu.
+          for (int k = 1; k <= 6; k++) {
+            float pe2 = pe - 0.04 * float(k);
+            if (pe2 < 0.0) break;
+            vec4 t2 = texture(uProbe, vec2(pa, pe2));
+            if (t2.a > 0.3) { pr = t2; break; }
+          }
+        }
+        float pw = smoothstep(0.05, 0.4, pr.a) * g * uProbeOn.y;
+        sc = mix(sc, pr.rgb, pw); conf = mix(conf, 1.0, pw);
+        geoDev = max(geoDev, pw * smoothstep(0.10, 0.30, length(pr.rgb - sk.rgb)));
+      }
+    }
+#endif
+    // v1.7.0 BORDA: o raio saiu pelo TOPO do quadro. Se a linha de cima da tela esta acima do horizonte do mundo (ceu/copa),
+    // reflete a cor dessa linha na coluna onde o raio saiu, em vez de so a media do ambiente: a copa que ainda aparece no alto
+    // do quadro continua refletida mesmo quando o resto dela ja saiu da tela. Olhando pro chao (linha de cima abaixo do
+    // horizonte) isso nao faz nada: ai nao existe nenhuma copa na tela pra copiar.
+    if (!onSky && !onGeo && uLeafT.w > 0.0 && uv.y > 1.0) {
+      vec2 tuv = vec2(clamp(uv.x, 0.03, 0.97), 0.985);
+      vec3 dT = normalize(vec3((tuv.x * 2.0 - 1.0) / uP.x, (tuv.y * 2.0 - 1.0) / uP.y, -1.0));
+      float elT = dot(dT, vUp);                       // >0: a linha de cima esta acima do horizonte
+      if (elT > 0.03) {
+        float w2 = uLeafT.w * smoothstep(0.03, 0.2, elT);
+        vec3 tcol = blurColor(tuv);
+        geoDev = max(geoDev, w2 * smoothstep(0.10, 0.30, length(tcol - sk.rgb)));
+        sc = mix(sc, tcol, w2);
+        conf = mix(conf, 1.0, w2);
+      }
+    }
+    // v1.8.4 NUVENS: aplicadas por ULTIMO (a BORDA acima troca sc pela linha de cima da tela quando o raio sai pelo topo - o caso
+    // comum olhando pra frente - e apagava as nuvens). Sobre o ceu VISIVEL refletido (onSky) e onde o resultado ainda e "ceu".
+    // Com a matriz da camera (a do probe) as nuvens ficam presas ao mundo; sem ela (ou sem probe) usam o "pra cima" estimado + yaw
+    // da camera (acompanham o giro, mas aparecem).
+    if (uCloudA.x > 0.5) {
+      vec3 dwc = vec3(0.0, 1.0, 0.0); float gc = 0.0;
+#ifdef FR_PROBE
+      if (uProbeOn.x > 0.5) {
+        dwc = R * uR;
+        gc = vGate;
+      }
+#endif
+      if (gc <= 0.0) {
+        vec3 fw = vec3(0.0, 0.0, -1.0); fw = normalize(fw - dot(fw, vUp) * vUp);
+        vec3 rt = cross(fw, vUp);
+        dwc = vec3(dot(R, rt), dot(R, vUp), dot(R, fw)); gc = 1.0;
+      }
+      if (gc > 0.0 && dwc.y > 0.02) {
+        // v2.7.1: antes comparava `sc` (ja misturada com o AMBIENTE medio da elevacao e com o probe) com a LUT do ceu: bastava ter copa/morro
+        // naquela faixa de elevacao pra `sc` se afastar do ceu e as nuvens SUMIREM mesmo com o raio apontando pro ceu aberto.
+        float skyness = onSky ? 1.0 : (onGeo ? 0.0 : 1.0 - geoDev);
+        if (skyness > 0.01 && vDim > 0.002) {
+          vec4 cl = cloudAt(dwc);                               // v2.5.0: 1 leitura do cache da cupula
+          float cm = skyness * gc * vDim;
+          sc = sc * (1.0 - cl.a * cm) + cl.rgb * cm;
+          conf = mix(conf, 1.0, vDim);   // v2.8.0: com as nuvens desligadas pela dimensao, a confianca vem so do ceu aprendido
+        }
+      }
+    }
+    refl = sc; w = base * uParams3.y * conf;
+  } else {
+    refl = reflColor(euv); w = base * 0.35 * edge;
+  }
+  vec3 baseC = c0;
+  if (isW && uWater.y > 0.0 && uRT.x < 0.5) {   // v2.7.0: no alvo reduzido isto e' feito na composicao, com a cor em resolucao cheia
+    // v2.2.0 AGUA TRANSPARENTE: a cor ja vem com a agua misturada (c = fundo*(1-a) + azul*a). Desfaz a mistura estimando o azul da agua e a
+    // opacidade a (uWater.z): fundo ~ (c - a*azul)/(1-a). Com transparencia 1 o azul some e a textura original do fundo aparece; o reflexo
+    // (Fresnel) e' aplicado por cima disso.
+    float wa = clamp(uWater.z, 0.0, 0.9);
+    vec3 S = (baseC - wa * vec3(0.25, 0.46, 0.89)) / (1.0 - wa);
+    S = clamp(max(S, baseC * 0.35), 0.0, 1.0);
+    baseC = mix(baseC, S, uWater.y);
+  }
+  // v2.7.0: mesma conta de antes escrita como (cor pre-multiplicada Rr, transmitancia Tr): resultado = cena*Tr + Rr
+  float wc = clamp(w, 0.0, 1.0);
+  vec3 Rr = refl * wc; float Tr = 1.0 - wc;
+#ifdef FR_PROBE
+  // v2.8.8 REFLEXO DO SOL. Agua: brilho (glitter) com faiscas, sem disco. Chao: mancha redonda e macia usando o espelho do PLANO (nao a normal de cada pixel).
+  // So quando o sol nao esta atras de terreno visivel (vSunK.y). A agua tambem respeita geoOcc (direcao refletida cai em terreno da tela).
+  if (uSun.x > 0.0 && uProbeOn.x > 0.5) {
+    float amt = isW ? uSun2.x : uSun2.y;
+    float gS = vGate;
+    if (amt > 0.0 && gS > 0.0 && vSunK.x > 0.002) {
+      float base0 = vSunK.x * vSunK.y * gS * amt;
+      float k = 0.0; float gv = 0.0;
+      if (isW) {
+        if (geoOcc < 0.5 && sinE > 0.0) {
+          gv = sunWaterGlow(V * uR);
+          k = gv * base0 * clamp(0.5 + fres * 1.5, 0.0, 1.0) * 0.65;
+        }
+      } else {
+        float gl = sunGlow(reflect(V, vUp) * uR, vSunK.w);
+        k = gl * base0 * mix(0.6, 1.0, clamp(fres, 0.0, 1.0)) * edgeFloor * uParams.x * (1.0 - 0.75 * hit) * 0.55;
+      }
+      if (k > 0.002) {
+        float warm = 1.0 - smoothstep(0.04, 0.55, vSunD.y);   // sol baixo = brilho alaranjado
+        vec3 tint = mix(vec3(1.0, 0.97, 0.90), vec3(1.0, 0.72, 0.46), warm);
+        tint = mix(tint, vec3(1.0, 0.98, 0.93), smoothstep(0.9, 2.2, gv) * 0.6);   // nucleo mais branco
+        float kc = clamp(k, 0.0, 1.0);
+        Rr = Rr * (1.0 - kc) + tint * uSun.x * kc; Tr *= (1.0 - kc);
+      }
+    }
+  }
+  // v2.9.2 REFLEXO DO BURACO NEGRO: espelho do PLANO (como a mancha do sol no chao), versao barata do shader (sem fbm); so onde o raio escapa pro ceu. Menu: bh_refl
+  if (uEnd.x > 0.0 && uBH.x > 0.0 && vBHK.z > 0.002 && uProbeOn.x > 0.5 && vGate > 0.0 && hit < 0.5 && (!isW || geoOcc < 0.5)) {
+    vec3 Rm = reflect(V, vUp);
+    if (dot(Rm, vUp) > 0.0) {
+      vec3 Rw = Rm * uR;
+      if (dot(Rw, vBHD) >= vBHK.y) {
+        vec4 bhr = blackHole(normalize(Rw), true);
+        float wB = clamp(uParams.x * edgeFloor * mix(0.45, 1.0, clamp(fres, 0.0, 1.0)) * uEnd.x, 0.0, 1.0);
+        float kB = clamp(bhr.a, 0.0, 1.0) * wB;
+        Rr = Rr * (1.0 - kB) + bhr.rgb * wB; Tr *= (1.0 - kB);
+      }
+    }
+  }
+#endif
+  float tt = clamp(uParams2.y * edgeFloor, 0.0, 1.0);
+  Rr = Rr * (1.0 - tt) + vec3(1.0, 0.0, 1.0) * tt; Tr *= (1.0 - tt);
+  oColor = (uRT.x > 0.5) ? vec4(frSanB(Rr, vec3(0.0)), frSanA(1.0 - Tr)) : vec4(frSanB(baseC * Tr + Rr, baseC), 1.0);
+}
+)GLSL";
+
+// passe que estima o "pra cima" do mundo e guarda no estado 1x1 (com histerese p/ não perder em certos ângulos)
+static const char* kUpVS = R"GLSL(
+void main(){
+  vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));
+  gl_Position = vec4(p*2.0-1.0, 0.0, 1.0);
+}
+)GLSL";
+static const char* kUpFS = R"GLSL(
+uniform mat3 uR;          // v1.9.1: matriz de view capturada (mundo -> view), a mesma do probe
+uniform vec2 uProbeOn;    // x = 1 se ha matriz
+uniform highp sampler2D uColor;
+uniform highp sampler2D uSky;   // v2.5.2: LUT do ceu aprendido (seco): ceu visivel que nao bate com ela = visto atraves da agua
+uniform int uTick;        // v2.8.4: contador de quadros (decaimento lento da confianca)
+uniform float uSubMode;   // v2.3.0: 0 desliga | 1 liga (v2.7.1: o modo "forte" foi removido)
+out vec4 oC;
+void main(){
+  vec3 prevUp = getUp();
+  vec3 up; float c = estimateUp(up, prevUp);
+  vec3 res = prevUp;
+  float tr = getTrust();
+  vec3 mu0 = uR * vec3(0.0, 1.0, 0.0);
+  bool haveM = uProbeOn.x > 0.5 && length(vec2(mu0.y, mu0.z)) > 0.5;
+  vec3 matUp0 = normalize(vec3(0.0, mu0.y, mu0.z));
+  // sobe rapido quando matriz e chao concordam; desce DEVAGAR e so com muito consenso discordante (olhando reto, uma parede/morro
+  // de frente da evidencia forte mas errada - antes isso derrubava a confianca e matava nuvens/reflexo)
+  if (haveM && c >= 8.0 && dot(matUp0, up) > 0.97) tr = mix(tr, 1.0, 0.2);
+  // v2.8.4: antes descia 0.004/quadro sempre que >= 14 amostras formavam uma superficie "plana" discordando da matriz. Parede/morro/tronco de FRENTE
+  // olhando pra cima passam no filtro do estimador (n.y >= -0.05) e viram um "chao" falso: a confianca caia em ~1.5 s, o portao das nuvens (vGate)
+  // fechava e elas sumiam; so voltava quando um chao grande aparecia. Agora: so desce a cada 8 quadros (1/255 por vez; o estado e' RGBA8, entao
+  // passos menores que 1/255 seriam arredondados pra zero) e so com discordancia forte (dot < 0.6).
+  else if (haveM && c >= 14.0 && dot(matUp0, up) < 0.6 && (uTick & 7) == 0) tr = max(tr - 1.0 / 255.0, 0.0);
+  if (haveM && tr > 0.6) {
+    res = matUp0;                                                        // matriz confiavel: segue a camera sem atraso
+  } else if (c >= 3.0) {
+    if (dot(up, prevUp) > 0.94) res = normalize(mix(prevUp, up, 0.5));   // mudança pequena: suaviza
+    else if (c >= 8.0) res = up;                                         // mudança grande: só com bastante consenso
+  } else if (uProbeOn.x > 0.5) {
+    // v1.9.1: SEM chao na tela (olhando pra cima/ceu) o "pra cima" ficava velho (nao acompanhava a camera), a matriz deixava de
+    // bater e as nuvens/probe sumiam. Se a matriz JA concordava com o ultimo "pra cima" medido no chao, passa a seguir a matriz.
+    // (Se a matriz estiver errada nunca concorda, e o estimador do chao continua mandando.)
+    vec3 mu = uR * vec3(0.0, 1.0, 0.0);
+    vec3 matUp = normalize(vec3(0.0, mu.y, mu.z));
+    if (length(vec2(mu.y, mu.z)) > 0.5 && dot(prevUp, matUp) > 0.93) res = matUp;
+  }
+  // v2.3.0 CAMERA SUBMERSA. Sinais (grade 8x6, so pixels opacos): A) agua (azul dominante) ACIMA do horizonte (de fora d'agua a agua so aparece
+  // abaixo do horizonte); C) sem ceu na tela e quase tudo "frio" (R bem menor que G e B); B) REMOVIDO na v2.7.1 (terreno
+  // acima do horizonte "frio" = neblina/montanha distante/noite: falso positivo que desligava TODO o reflexo e as nuvens por ~1 s). Histerese: liga em ~3 frames, desliga em ~10.
+  float subPrev = texelFetch(uUpTex, ivec2(0, 0), 0).a;
+  float subNew = 0.0;
+  if (uSubMode > 0.5) {
+    float nSky = 0.0, nOpq = 0.0, nCool = 0.0, nWA = 0.0, nSkyL = 0.0, nSkyDev = 0.0, nHor = 0.0;
+    for (int k = 0; k < 48; k++) {
+      vec2 f = vec2((float(k % 8) + 0.5) / 8.0, (float(k / 8) + 0.5) / 6.0);
+      ivec2 spx = ivec2(f * uSize);
+      if (texelFetch(uDepth, spx, 0).r > 0.9999) {
+        nSky += 1.0;
+        // v2.5.2: olhando pra cima debaixo d'agua so ha ceu (tingido) na tela; os sinais A/B/C nao pegavam e sol/nuvens voltavam.
+        // Compara o ceu visivel com a LUT aprendida a seco (o aprendizado fica parado enquanto submerso).
+        vec3 vds = normalize(vec3((f.x * 2.0 - 1.0) / uP.x, (f.y * 2.0 - 1.0) / uP.y, -1.0));
+        float els = dot(vds, res);   // v2.8.5: 'res' = pra cima DESTE quadro (prevUp e' do quadro anterior, em outro referencial de camera)
+        if (els > 0.05) {
+          int bi = int(clamp(asin(clamp(els, 0.0, 1.0)) / 1.5707963, 0.0, 1.0) * 63.0 + 0.5);
+          vec4 lt = texelFetch(uSky, ivec2(bi, 0), 0);
+          if (lt.a > 0.3) {
+            vec3 cs = texelFetch(uColor, spx, 0).rgb;
+            nSkyL += 1.0;
+            // v2.8.6: o ceu de debaixo d'agua e' MAIS ESCURO que o ceu aprendido a seco. Olhando pro sol o halo/brilho do vanilla deixa o ceu MAIS CLARO
+            // que a LUT (que so conhece a elevacao, nao o azimute): isso contava como "ceu diferente e frio" em >= 70% das amostras, ligava o estado submerso
+            // e o passe inteiro (nuvens + sol proprio) era descartado - aparecia o sol branco do jogo. Agora so conta se for mais escuro.
+            if (length(cs - lt.rgb) > 0.15 && (min(cs.g, cs.b) - cs.r) > 0.05 && dot(cs, vec3(0.2125, 0.7154, 0.0721)) < dot(lt.rgb, vec3(0.2125, 0.7154, 0.0721)) - 0.03) nSkyDev += 1.0;
+          }
+        }
+        continue;
+      }
+      vec3 c = texelFetch(uColor, spx, 0).rgb;
+      vec3 vd = normalize(vec3((f.x * 2.0 - 1.0) / uP.x, (f.y * 2.0 - 1.0) / uP.y, -1.0));
+      float el = dot(vd, res);     // v2.8.5: idem
+      float wn = smoothstep(0.06, 0.20, c.b - c.r) * smoothstep(-0.06, 0.0, c.b - c.g);
+      bool cool = (min(c.g, c.b) - c.r) > 0.05;
+      nOpq += 1.0; if (cool) nCool += 1.0;
+      if (el > 0.05 && wn > 0.35) nWA += 1.0;
+      if (el > -0.10) nHor += 1.0;     // v2.8.1: amostras no horizonte ou acima (ate ~6 graus abaixo)
+    }
+    bool subA = nWA >= 3.0;
+    // v2.8.1: OLHANDO RETO PRA BAIXO (nenhum ceu e nenhuma amostra perto do horizonte na tela) o sinal C nao distingue "camera dentro d'agua" de
+    // "olhando a agua de cima": a tela inteira e' agua azulada nos dois casos. Antes isso ligava o estado submerso e o passe INTEIRO era descartado
+    // (reflexo some, e o FPS sobe porque nada e' desenhado). Agora, nesse caso o estado fica CONGELADO no valor anterior: quem estava fora d'agua
+    // continua com reflexo; quem estava submerso continua submerso. A decisao volta a ser tomada assim que a camera sobe e aparece horizonte/ceu.
+    bool lookDown = nSky < 0.5 && nOpq >= 12.0 && nHor < 3.0;
+    bool subC = nSky < 0.5 && nOpq >= 12.0 && nCool >= 0.85 * nOpq && !lookDown;
+    bool subD = nSkyL >= 4.0 && nSkyDev >= 0.7 * nSkyL;                 // v2.5.2: ceu visivel todo diferente do ceu aprendido a seco e frio
+    bool dry = nSkyL >= 3.0 && nSkyDev <= 0.2 * nSkyL;                   // v2.5.2: evidencia POSITIVA de que esta fora d'agua (ceu igual ao aprendido)
+    // v2.8.7: subD (ceu visivel diferente da LUT) NAO liga mais o estado submerso. A LUT so conhece a ELEVACAO; no por do sol a cor do ceu muda muito com o AZIMUTE
+    // (lado do sol: laranja/claro; lado oposto: azul escuro). Virar a camera de um lado pro outro fazia >= 70% das amostras divergirem da LUT, ligava o estado e o
+    // passe inteiro (nuvens + sol) era descartado. subD continua servindo so como evidencia de "seco" (dry) acima. Custo: olhando reto pra cima DEBAIXO d'agua as nuvens podem aparecer.
+    float hit = ((subA || subC) && !dry) ? 1.0 : 0.0;           // v2.7.1: ceu normal visivel VETA os outros sinais (montanha com neblina azulada nao e agua)
+    subNew = hit > 0.5 ? min(subPrev + 0.2, 1.0) : max(subPrev - (dry ? 0.10 : 0.05), 0.0);   // v2.8.5: liga em 3 quadros (era 2), solta 2.5x mais rapido sem sinal   // v2.5.2: sem evidencia de seco solta devagar (~25 quadros); antes 5 quadros sem sinal ja religavam o reflexo
+    if (lookDown) subNew = subPrev;                                      // v2.8.1: sem informacao confiavel olhando reto pra baixo: mantem o estado
+  }
+  oC = vec4(res.y * 0.5 + 0.5, res.z * 0.5 + 0.5, tr, subNew);
+}
+)GLSL";
+
+// passe de "aprendizado do céu": pontos que espalham a cor dos pixels de céu visíveis numa LUT por elevação
+static const char* kSkyVS = R"GLSL(
+uniform highp sampler2D uColor;
+uniform float uLearnK;   // v2.5.0: aprende a cada N quadros -> peso x N (0 = nao setado = 1)
+uniform float uEnvMode;   // 0 = so pixels de ceu (linha 0 da LUT)  1 = qualquer pixel acima do horizonte (linha 1: "ambiente": copa, morros, nuvens...)
+out vec4 vC;
+void main(){
+  int gx = gl_VertexID % 32; int gy = gl_VertexID / 32;
+  vec2 f = (vec2(float(gx), float(gy)) + 0.5) / vec2(32.0, 12.0);
+  ivec2 px = ivec2(f * uSize);
+  float d = texelFetch(uDepth, px, 0).r;
+  vec3 up = getUp(); float conf = 1.0;
+  vec2 ndc = f * 2.0 - 1.0;
+  vec3 dir = normalize(vec3(ndc.x / uP.x, ndc.y / uP.y, -1.0));
+  float sinE = dot(dir, up);
+  gl_PointSize = 1.0;
+  bool env = uEnvMode > 0.5;
+  float dist = uAB.y / (d * 2.0 - 1.0 + uAB.x);           // distancia ao pixel (blocos); so vale p/ d < 1
+  vC = vec4(texelFetch(uColor, px, 0).rgb, (env ? 0.06 : 0.12) * max(uLearnK, 1.0));
+  bool skip = conf < 0.5 || getSub() > 0.15 || sinE < 0.02 || (!env && d < 0.9999) || (env && d < 0.9999 && dist < 2.0);   // env ignora o que esta colado na camera (mao/item)
+  if (skip) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
+  float e = asin(clamp(sinE, 0.0, 1.0)) / 1.5707963;
+  gl_Position = vec4(((e * 63.0 + 0.5) / 64.0) * 2.0 - 1.0, env ? 0.5 : -0.5, 0.0, 1.0);
+}
+)GLSL";
+// v1.8.1: atualiza o probe por direcao com um passe de TELA CHEIA sobre o proprio probe (gather): cada texel (azimute, elevacao)
+// calcula sua direcao no mundo, projeta na tela e le a cor com filtro bilinear. Sem splat => sem blocos nem buracos.
+// Ignora o que esta fora da tela, atras da camera, colado na camera (mao/item, < 3 blocos) e quando a matriz nao bate com o "pra cima".
+static const char* kProbeFS = R"GLSL(
+uniform highp sampler2D uColor;
+uniform mat3 uR;
+uniform float uLearnK;   // v2.5.0
+out vec4 oC;
+void main(){
+  if (getSub() > 0.15) discard;                            // v2.3.0: nao aprende o ceu tingido de debaixo d'agua
+  vec2 t = gl_FragCoord.xy / vec2(512.0, 128.0);          // (azimute, elevacao) em 0..1
+  float az = (t.x - 0.5) * 6.2831853;
+  float el = t.y * 1.5707963;
+  float ce = cos(el);
+  vec3 dw = vec3(sin(az) * ce, sin(el), cos(az) * ce);    // inverso de az = atan(x, z), el = asin(y)
+  vec3 dv = uR * dw;
+  if (dv.z > -0.05) discard;
+  vec2 uv = vec2(dv.x * uP.x, dv.y * uP.y) / (-dv.z) * 0.5 + 0.5;
+  if (uv.x < 0.01 || uv.x > 0.99 || uv.y < 0.01 || uv.y > 0.99) discard;
+  if (viewGate(uR * vec3(0.0, 1.0, 0.0), getUp()) < 0.5) discard;
+  ivec2 px = ivec2(uv * uSize);
+  float d = texelFetch(uDepth, px, 0).r;
+  float dist = uAB.y / (d * 2.0 - 1.0 + uAB.x);
+  if (d < 0.9999 && dist < 3.0) discard;
+  oC = vec4(texture(uColor, uv).rgb, 0.18 * max(uLearnK, 1.0));
+}
+)GLSL";
+// v2.4.0 RASTREADOR DO SOL: passe 1x1 (ping-pong). Acha o sol do vanilla (quadrado branco PURO em pixels de ceu), converte pra direcao no mundo
+// (matriz da camera) e guarda o angulo theta no plano do caminho do sol (nascente +X, zenite +Y, giro em torno de Z). Sem o sol na tela o
+// angulo avanca pelo relogio (24000 ticks = 1200 s). So aceita observacoes perto do previsto (rejeita a lua); se o previsto nao bate com um
+// quadrado branco que continua aparecendo, a confianca cai e ele trava de novo.
+static const char* kSunFS = R"GLSL(
+uniform highp sampler2D uColor;
+uniform sampler2D uSky;
+uniform highp sampler2D uSunTex;
+uniform mat3 uR;
+uniform vec2 uProbeOn;
+uniform vec4 uSunT;      // x = dt (s)  y = giro do plano em torno de Y (rad)  z = velocidade (rad/s)
+out vec4 oC;
+float wrapPi(float a){ return mod(a + 3.14159265, 6.2831853) - 3.14159265; }
+void main(){
+  vec4 prev = texelFetch(uSunTex, ivec2(0, 0), 0);
+  float th = mod(prev.r + uSunT.x * uSunT.z, 6.2831853);
+  float conf = prev.g;
+  bool valid = uProbeOn.x > 0.5 && viewGate(uR * vec3(0.0, 1.0, 0.0), getUp()) > 0.5 && getSub() < 0.15;
+  float lum = dot(texelFetch(uSky, ivec2(61, 0), 0).rgb, vec3(0.2125, 0.7154, 0.0721));
+  if (valid && lum > 0.25) {                                  // de dia (a lua tambem e branca; de noite nao procura)
+    vec3 acc = vec3(0.0); float n = 0.0;
+    for (int j = 0; j < 18; j++) {
+      for (int i = 0; i < 32; i++) {
+        vec2 f = (vec2(float(i), float(j)) + 0.5) / vec2(32.0, 18.0);
+        ivec2 px = ivec2(f * uSize);
+        if (texelFetch(uDepth, px, 0).r < 0.9999) continue;   // so ceu
+        vec3 c = texelFetch(uColor, px, 0).rgb;
+        if (min(c.r, min(c.g, c.b)) < 0.93) continue;         // so branco puro (nuvens e halo sao azulados)
+        vec3 vd = normalize(vec3((f.x * 2.0 - 1.0) / uP.x, (f.y * 2.0 - 1.0) / uP.y, -1.0));
+        acc += vd * uR; n += 1.0;                             // direcao no mundo
+      }
+    }
+    if (n > 0.5 && length(acc) > 1e-3) {
+      vec3 d = normalize(acc);
+      float cp = cos(uSunT.y), sp = sin(uSunT.y);
+      vec3 dp = vec3(d.x * cp - d.z * sp, d.y, d.x * sp + d.z * cp);   // Ry(-phi): de volta pro plano do caminho
+      float tobs = atan(dp.y, dp.x);
+      float wr = wrapPi(tobs - th);
+      if (abs(dp.z) < 0.45 && dp.y > -0.1) {
+        if (conf < 0.25) { th = tobs; conf = min(conf + 0.1, 1.0); }          // ainda nao travado: aceita
+        else if (abs(wr) < 0.7) { th = mod(th + wr * 0.12, 6.2831853); conf = min(conf + 0.05, 1.0); }   // perto do previsto: corrige devagar
+        else conf = max(conf - 0.03, 0.0);                                    // quadrado branco longe do previsto: provavelmente travou errado
+      }
+    }
+  }
+  oC = vec4(th, conf, 0.0, 1.0);
+}
+)GLSL";
+static const char* kSkyFS = R"GLSL(
+in vec4 vC;
+out vec4 oC;
+void main(){ oC = vC; }
+)GLSL";
+
+// v1.5.0: pre-passe em MEIA resolucao que tapa os buracos das folhas (alpha test) antes do ray-march.
+// Um pixel e "buraco" se >= FR_LEAF_MIN dos 5 vizinhos (lados e cima) em algum anel estao bem mais perto e perto o
+// bastante (<= FR_LEAF_FRAC do bloco, medido na escala do vizinho). Ai ele recebe cor+distancia do vizinho mais perto.
+// "Baixo" e ignorado de proposito: no chao o vizinho de baixo e sempre mais perto e geraria falso buraco.
+static const char* kFillFS = R"GLSL(
+uniform highp sampler2D uColor;
+uniform vec3 uFillP;   // x=maior buraco (fracao do bloco) y=margem (blocos) z=minimo de vizinhos
+out vec4 oC;
+float distOf(float d){ return d > 0.9999 ? 1000.0 : uAB.y / (d*2.0 - 1.0 + uAB.x); }
+void main(){
+  ivec2 sz = ivec2(uSize);
+  ivec2 base = min(ivec2(gl_FragCoord.xy) * 2 + 1, sz - 1);
+  float z0 = distOf(texelFetch(uDepth, base, 0).r);
+  vec3 c0 = texelFetch(uColor, base, 0).rgb;
+  vec4 outv = vec4(c0, z0);
+  float pxPerBlock = uP.y * uSize.y * 0.5;
+  int need = int(uFillP.z + 0.5);
+  for (int k = 0; k < 4; k++) {
+    float rho = k == 0 ? 4.0 : (k == 1 ? 10.0 : (k == 2 ? 24.0 : 56.0));
+    int cnt = 0; float bestZ = 1e9; vec3 bestC = c0;
+    for (int j = 0; j < 5; j++) {
+      vec2 dir = j == 0 ? vec2(1.0, 0.0) : (j == 1 ? vec2(0.7071, 0.7071) : (j == 2 ? vec2(0.0, 1.0) : (j == 3 ? vec2(-0.7071, 0.7071) : vec2(-1.0, 0.0))));
+      ivec2 q = base + ivec2(round(dir * rho));
+      if (q.x < 0 || q.y < 0 || q.x >= sz.x || q.y >= sz.y) continue;
+      float zc = distOf(texelFetch(uDepth, q, 0).r);
+      if (zc < z0 - uFillP.y && rho <= uFillP.x * pxPerBlock / max(zc, 0.1)) {
+        cnt++;
+        if (zc < bestZ) { bestZ = zc; bestC = texelFetch(uColor, q, 0).rgb; }
+      }
+    }
+    if (cnt >= need) { outv = vec4(bestC, bestZ); break; }
+  }
+  oC = outv;
+}
+)GLSL";
+
+// v2.6.1: preenche a LUT do ceu: para cada bin, copia o bin APRENDIDO (alpha > 0.3) mais proximo (empate: o de indice menor), com o mesmo resultado da busca
+// que o shader principal fazia por pixel. 64 pixels, a cada passe de aprendizado do ceu.
+static const char* kSkyFillFS = R"GLSL(
+uniform highp sampler2D uSky;
+out vec4 oC;
+void main(){
+  int b = int(gl_FragCoord.x);
+  vec4 t0 = texelFetch(uSky, ivec2(b, 0), 0);
+  if (t0.a > 0.3) { oC = t0; return; }
+  for (int i = 1; i < 64; i++) {
+    int bl = b - i; int bh = b + i;
+    if (bl >= 0) { vec4 t = texelFetch(uSky, ivec2(bl, 0), 0); if (t.a > 0.3) { oC = t; return; } }
+    if (bh < 64) { vec4 t = texelFetch(uSky, ivec2(bh, 0), 0); if (t.a > 0.3) { oC = t; return; } }
+  }
+  oC = vec4(0.0);
+}
+)GLSL";
+
+// v2.5.0 CACHE DA CUPULA DE NUVENS. Desenha as nuvens (blocos ou POM, o mesmo codigo de antes) numa textura 256x256 indexada pela direcao do mundo:
+// projecao estereografica do hemisferio de cima (p = dir.xz / (1 + dir.y), disco de raio 1; sem trigonometria na leitura e mais texels perto do horizonte).
+// Saida pre-multiplicada (rgb = cor*alpha*0.5, a = alpha) para o filtro bilinear ficar correto. Atualizado em faixas (1/4 por quadro).
+static const char* kCloudFS = R"GLSL(
+uniform highp sampler2D uSky;
+uniform highp sampler2D uNoise;   // 256x256, canal R = voronoi (16 celulas), REPEAT
+uniform vec4 uCloudA;             // x = passos POM (0 desliga)  y = densidade  z = escala  w = velocidade
+uniform vec4 uCloudB;             // x = brilho  y = tempo (s)  z = opacidade no ceu visivel  w = oitavas maximas
+uniform vec2 uCloudSz;            // tamanho do cache (px)
+out vec4 oC;
+float cHash(float h) { return fract(sin(h) * 43758.5453); }
+float cVor(vec2 pos) { return textureLod(uNoise, pos * (1.0 / 16.0), 0.0).r; }
+float cFbm(vec2 pos, float pDens, float fTime, int nOct) {
+  float sum = 0.0; float sDens = 1.0;
+  pos += fTime * 0.001 * uCloudA.w;
+  for (int i = 0; i < 4; i++) {
+    if (i < nOct) sum += cVor(pos) * sDens * pDens;
+    else          sum += 0.42 * sDens * pDens;
+    sDens *= 0.5; pos *= 2.5; pos += fTime * 0.05 * uCloudA.w;
+  }
+  return clamp(1.0 - sum, 0.0, 1.0);
+}
+vec3 cSatur(vec3 c, float sat) { float lum = dot(c, vec3(0.2125, 0.7154, 0.0721)); return mix(vec3(lum), c, sat); }
+// nuvens POM (parallax occlusion mapping). Retorna (cor, alpha); alpha 0 = sem nuvem.
+vec4 cCloudsPOM(vec3 nPos, float fTime, vec3 horC, vec3 zenC, vec2 fragCoord) {
+  float lodY = nPos.y / 0.06;                                  // menos oitavas perto do horizonte
+  int nOct = int(step(1.0, lodY) + step(1.58, lodY) + step(2.5, lodY) + step(3.95, lodY));
+  nOct = min(nOct, int(uCloudB.w + 0.5));                      // presets leves limitam as oitavas
+  int steps = min(int(uCloudA.x + 0.5), 10);
+  if (nOct <= 0 || steps < 1) return vec4(0.0);
+  vec2 p0 = (nPos.xz / nPos.y) * uCloudA.z;                    // uv na base da camada de nuvens
+  float jit = cHash(fragCoord.x + fragCoord.y * 57.0);
+  float invN = 1.0 / float(steps);
+  const float K = 0.20;                                        // espessura da camada (paralaxe)
+  float tPrev = 0.0, hPrev = 0.0;                              // passo anterior (antes do 1o passo: base vazia)
+  float tHit = -1.0, hHit = 0.0;
+  for (int i = 0; i < 10; i++) {
+    if (i >= steps) break;
+    float t = (float(i) + jit) * invN;                         // 0 = base da camada, 1 = topo
+    float H = cFbm(p0 * (1.0 + K * t), uCloudA.y, fTime, nOct);
+    float d  = H - (1.0 - t);                                  // >= 0: o raio ja esta dentro da nuvem
+    if (d >= 0.0) {
+      float dPrev = hPrev - (1.0 - tPrev);                     // < 0
+      float f = clamp(-dPrev / max(d - dPrev, 1e-4), 0.0, 1.0);// interpolacao linear (POM)
+      tHit = mix(tPrev, t, f); hHit = mix(hPrev, H, f);
+      break;
+    }
+    tPrev = t; hPrev = H;
+  }
+  if (tHit < 0.0) return vec4(0.0);                            // raio atravessou sem tocar nuvem
+  vec3 cloDirC = horC * uCloudB.x;
+  vec3 cloAmbC = cSatur(zenC, 0.7);
+  float thick = smoothstep(0.1, 0.9, hHit);                    // espessura: miolo grosso = barriga escura
+  vec3 cc = mix(cloDirC, cloAmbC, 0.15 + 0.7 * thick);
+  if (steps >= 5) {                                            // auto-sombra: 1 amostra rumo a "luz" (direcao fixa no espaco da nuvem)
+    vec2 uvH = p0 * (1.0 + K * tHit);
+    float Hl = cFbm(uvH + vec2(0.083, 0.059) * uCloudA.z, uCloudA.y, fTime, nOct);
+    float sh = clamp((Hl - (1.0 - tHit - 0.15)) * 4.0, 0.0, 1.0);
+    cc = mix(cc, cloAmbC * 0.8, sh * 0.5);
+  }
+  float a = smoothstep(0.0, 0.3, hHit) * smoothstep(0.0, 0.5, nPos.y);
+  return vec4(cc, a);
+}
+void main(){
+  oC = vec4(0.0);
+  vec2 p = (gl_FragCoord.xy / uCloudSz) * 2.0 - 1.0;           // disco unitario
+  float r2 = dot(p, p);
+  if (r2 >= 0.995) return;                                      // fora do hemisferio
+  float yy = (1.0 - r2) / (1.0 + r2);                           // inversa da estereografica
+  if (yy <= 0.02) return;                                       // abaixo de ~1 grau: sem nuvem (igual ao corte de antes)
+  vec2 xz = p * (2.0 / (1.0 + r2));
+  vec3 dir = vec3(xz.x, yy, xz.y);
+  vec3 horC = texelFetch(uSky, ivec2(2, 0), 0).rgb;             // cor do ceu perto do horizonte (aprendida)
+  vec3 zenC = texelFetch(uSky, ivec2(61, 0), 0).rgb;            // ... e perto do zenite
+  vec4 cl = cCloudsPOM(dir, uCloudB.y, horC, zenC, gl_FragCoord.xy);
+  oC = vec4(clamp(cl.rgb * cl.a * 0.5, 0.0, 1.0), cl.a);
+}
+)GLSL";
+
+// v2.7.0 COMPOSICAO: o reflexo foi calculado num alvo de resolucao reduzida (rgb = cor pre-multiplicada, a = opacidade; 0 = sem reflexo). Aqui, em resolucao cheia,
+// cada pixel mistura os 4 texels vizinhos do alvo com peso BILINEAR x semelhanca de PROFUNDIDADE (o texel pertence a mesma superficie?) x mesma classe (ceu/nao-ceu; agua/nao-agua),
+// e aplica por cima da cor original: cena*(1-a) + rgb. A imagem do jogo fica nitida; so o reflexo tem a resolucao do alvo. Onde os 4 texels estao vazios, descarta (4 leituras).
+static const char* kCompFS = R"GLSL(
+uniform highp sampler2D uColor;    // copia da cena em resolucao cheia
+uniform highp sampler2D uDepth;
+uniform highp sampler2D uRTex;     // alvo do reflexo (resolucao reduzida)
+uniform vec2 uSize;                // resolucao cheia
+uniform vec2 uAB;                  // z de view = -uAB.y / (d*2 - 1 + uAB.x)
+uniform vec2 uRTSize;              // resolucao do alvo
+uniform vec4 uWater;               // x = reflexo da agua  y = transparencia  z = opacidade estimada do azul
+out vec4 oColor;
+float waterness(vec3 c){ return smoothstep(0.06, 0.20, c.b - c.r) * smoothstep(-0.06, 0.0, c.b - c.g); }
+void main(){
+  ivec2 px = ivec2(gl_FragCoord.xy);
+  vec2 t = gl_FragCoord.xy / uSize * uRTSize - 0.5;       // coordenada no espaco dos texels do alvo (centro do texel i = i)
+  vec2 fl = floor(t); vec2 f = t - fl;
+  ivec2 b0 = ivec2(fl); ivec2 rts = ivec2(uRTSize) - ivec2(1);
+  vec4 v[4]; float tot = 0.0;
+  for (int k = 0; k < 4; k++) {
+    v[k] = texelFetch(uRTex, clamp(b0 + ivec2(k & 1, k >> 1), ivec2(0), rts), 0);
+    tot += v[k].a + v[k].r + v[k].g + v[k].b;
+  }
+  if (tot < 0.004) discard;                               // nenhum reflexo por perto: nao toca no pixel
+  vec3 c = texelFetch(uColor, px, 0).rgb;
+  float d = texelFetch(uDepth, px, 0).r;
+  bool sky = d > 0.9999;
+  float z = sky ? 0.0 : uAB.y / (d * 2.0 - 1.0 + uAB.x);
+  bool isW = !sky && uWater.x > 0.0 && waterness(c) > 0.35;
+  vec4 acc = vec4(0.0); float wsum = 0.0; vec4 bestV = vec4(0.0); float bestE = 1.0e9;
+  for (int k = 0; k < 4; k++) {
+    ivec2 q = clamp(b0 + ivec2(k & 1, k >> 1), ivec2(0), rts);
+    ivec2 sp = min(ivec2((vec2(q) + 0.5) / uRTSize * uSize), ivec2(uSize) - ivec2(1));   // pixel da cena que gerou este texel (igual ao do passe principal)
+    float ds = texelFetch(uDepth, sp, 0).r;
+    if ((ds > 0.9999) != sky) continue;                   // ceu so mistura com ceu
+    float rel = 0.0; float wcls = 1.0;
+    if (!sky) {
+      float zs = uAB.y / (ds * 2.0 - 1.0 + uAB.x);
+      rel = abs(zs - z) / max(z, 0.5);
+      if (uWater.x > 0.0) wcls = ((waterness(texelFetch(uColor, sp, 0).rgb) > 0.35) == isW) ? 1.0 : 0.15;
+    }
+    float bw = mix(1.0 - f.x, f.x, float(k & 1)) * mix(1.0 - f.y, f.y, float(k >> 1));
+    float w = bw * wcls * exp(-60.0 * rel * rel);
+    acc += v[k] * w; wsum += w;
+    float e = rel + (wcls < 1.0 ? 10.0 : 0.0);
+    if (e < bestE) { bestE = e; bestV = v[k]; }
+  }
+  vec4 r = vec4(0.0);
+  if (wsum > 0.02) r = acc / wsum;
+  else if (bestE < 0.45) r = bestV;                       // nenhum texel muito parecido: usa o mais proximo em profundidade
+  else discard;                                           // nenhum texel da mesma superficie/classe (ex.: poste de 1 px, ceu cercado de folhas): nao pinta o reflexo do vizinho
+  if (r.a < 0.002 && (r.r + r.g + r.b) < 0.002) discard;
+  vec3 base = c;
+  if (isW && uWater.y > 0.0) {                            // agua transparente (mesma conta do passe principal, agora com a cor em resolucao cheia)
+    float wa = clamp(uWater.z, 0.0, 0.9);
+    vec3 S = (base - wa * vec3(0.25, 0.46, 0.89)) / (1.0 - wa);
+    S = clamp(max(S, base * 0.35), 0.0, 1.0);
+    base = mix(base, S, uWater.y);
+  }
+  oColor = vec4(frSanB(base * (1.0 - r.a) + r.rgb, c), 1.0);
+}
+)GLSL";
+
+// v2.8.0 EVIDENCIA DE DIMENSAO: passe 2x1 (RGBA8). Grade 8x6 sobre a tela, so pixels de ceu (profundidade ~1).
+//  pixel 0: r = n. de amostras de ceu ABAIXO do horizonte (el < -0.10: vazio do End)/48   g = n. de amostras de ceu ACIMA do horizonte (el > 0.05)/48
+//           b = luminancia media do ceu acima do horizonte   a = 1 se o rastreador do sol esta travado E preve sol alto (dia)
+//  pixel 1: rgb = cor media de TODOS os pixels de ceu (fog do Nether)   a = n. de amostras de ceu/48
+static const char* kEvFS = R"GLSL(
+uniform highp sampler2D uColor;
+uniform highp sampler2D uSunTex;
+out vec4 oC;
+void main(){
+  if (getSub() > 0.15) { oC = vec4(0.0); return; }
+  vec3 up = getUp();
+  float nBelow = 0.0, nAbove = 0.0, nSky = 0.0, lumA = 0.0;
+  vec3 colAll = vec3(0.0);
+  for (int k = 0; k < 48; k++) {
+    vec2 f = vec2((float(k % 8) + 0.5) / 8.0, (float(k / 8) + 0.5) / 6.0);
+    ivec2 px = ivec2(f * uSize);
+    if (texelFetch(uDepth, px, 0).r <= 0.9999) continue;
+    vec3 c = clamp(texelFetch(uColor, px, 0).rgb, 0.0, 1.0);
+    vec3 vd = normalize(vec3((f.x * 2.0 - 1.0) / uP.x, (f.y * 2.0 - 1.0) / uP.y, -1.0));
+    float el = dot(vd, up);
+    nSky += 1.0; colAll += c;
+    if (el < -0.10) nBelow += 1.0;
+    else if (el > 0.05) { nAbove += 1.0; lumA += dot(c, vec3(0.2125, 0.7154, 0.0721)); }
+  }
+  vec4 st = texelFetch(uSunTex, ivec2(0, 0), 0);
+  float dayPred = (st.g > 0.3 && sin(st.r) > 0.25) ? 1.0 : 0.0;
+  if (gl_FragCoord.x < 1.0) oC = vec4(nBelow / 48.0, nAbove / 48.0, nAbove > 0.5 ? lumA / nAbove : 0.0, dayPred);
+  else oC = vec4(nSky > 0.5 ? colAll / nSky : vec3(0.0), nSky / 48.0);
+}
+)GLSL";
+
+// v2.11.1 EVIDENCIA DE CHUVA: alvo 24x12 (RGBA8). Cada fragmento sorteia 48 pixels no seu bloco da tela (semente muda a cada rodada). r = acertos (tracos finos) g = amostras validas (ceu)
+static const char* kRnFS = R"GLSL(
+uniform highp sampler2D uColor;
+uniform float uRnSeed;
+out vec4 oC;
+float rh(vec2 p){ p = fract(p * vec2(0.1031, 0.1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }
+float rl(ivec2 q){ return dot(texelFetch(uColor, q, 0).rgb, vec3(0.2125, 0.7154, 0.0721)); }
+bool rsky(ivec2 q){ return texelFetch(uDepth, q, 0).r > 0.9999; }
+// contraste de traco fino: centro difere dos DOIS lados no mesmo sentido (mais escuro ou mais claro)
+float rsc(float c, float a, float b){ return max(min(a, b) - c, c - max(a, b)); }
+float rstreak(vec2 p, vec2 prp){
+  return rsc(rl(ivec2(p + 0.5)), rl(ivec2(p + prp * 3.0 + 0.5)), rl(ivec2(p - prp * 3.0 + 0.5)));
+}
+void main(){
+  if (getSub() > 0.15) { oC = vec4(0.0); return; }
+  vec3 up = getUp();
+  ivec2 sz = ivec2(uSize);
+  vec2 cell = uSize / vec2(24.0, 12.0);
+  vec2 org = floor(gl_FragCoord.xy) * cell;
+  float tested = 0.0; float hits = 0.0;
+  for (int k = 0; k < 48; k++) {
+    vec2 r = vec2(rh(gl_FragCoord.xy + vec2(float(k) * 1.7, uRnSeed)), rh(gl_FragCoord.yx + vec2(float(k) * 2.3 + 5.1, uRnSeed * 1.31)));
+    ivec2 pi = clamp(ivec2(org + r * cell), ivec2(9), sz - ivec2(10));
+    if (!rsky(pi)) continue;
+    vec2 p = vec2(pi);
+    vec2 f = (p + 0.5) / uSize;
+    vec3 vd = normalize(vec3((f.x * 2.0 - 1.0) / uP.x, (f.y * 2.0 - 1.0) / uP.y, -1.0));
+    // direcao do traco na tela = vertical do mundo projetada neste pixel (derivada da projecao ao mover ao longo de 'up')
+    vec2 D = vec2(uP.x * (-up.x * vd.z + vd.x * up.z), uP.y * (-up.y * vd.z + vd.y * up.z)) * (0.5 * uSize);
+    float dl = length(D);
+    if (dl < 1e-6) continue;
+    vec2 dir = D / dl; vec2 prp = vec2(-dir.y, dir.x);
+    if (!rsky(ivec2(p + prp * 3.0 + 0.5)) || !rsky(ivec2(p - prp * 3.0 + 0.5))) continue;   // lados tambem precisam ser ceu (borda de arvore/bloco nao conta)
+    tested += 1.0;
+    const float T = 0.045;
+    if (rstreak(p, prp) < T) continue;
+    float c1 = rstreak(p + dir * 3.0, prp); float c2 = rstreak(p - dir * 3.0, prp);
+    if (c1 < 0.6 * T || c2 < 0.6 * T) continue;                                              // continua dos dois lados ao longo do traco (descarta pontinhos)
+    hits += 1.0;
+  }
+  oC = vec4(hits / 255.0, tested / 255.0, 0.0, 1.0);
+}
+)GLSL";
+
+// v2.11.2 NEBULOSA ASSADA: desenha spaceSky() uma vez numa textura equirretangular (u = azimute, v = elevacao; mesmo mapeamento do spaceNeb() no FS principal)
+static const char* kSpBakeFS = R"GLSL(
+out vec4 oC;
+void main(){
+  vec2 uv = gl_FragCoord.xy / vec2(1024.0, 512.0);
+  float az = (uv.x - 0.5) * 6.2831853; float el = (uv.y - 0.5) * 3.14159265;
+  float ce = cos(el);
+  vec3 d = vec3(sin(az) * ce, sin(el), cos(az) * ce);
+  oC = vec4(clamp(spaceSky(d, 0.0), 0.0, 1.0), 1.0);
+}
+)GLSL";
+
+static GLuint compile(GLenum type, const char* a, const char* b, const char* c) {
+    const char* srcs[3] = { a, b, c };
+    GLuint s = glCreateShader(type);
+    glShaderSource(s, 3, srcs, nullptr);
+    glCompileShader(s);
+    GLint ok = 0; glGetShaderiv(s, GL_COMPILE_STATUS, &ok);
+    if (!ok) { char log[1024]; glGetShaderInfoLog(s, sizeof log, nullptr, log); LOGI("shader falhou: %s", log); glDeleteShader(s); return 0; }
+    return s;
+}
+static GLuint linkProg(GLuint vs, GLuint fs) {
+    if (!vs || !fs) return 0;
+    GLuint p = glCreateProgram(); glAttachShader(p, vs); glAttachShader(p, fs); glLinkProgram(p);
+    GLint ok = 0; glGetProgramiv(p, GL_LINK_STATUS, &ok);
+    if (!ok) { char log[1024]; glGetProgramInfoLog(p, sizeof log, nullptr, log); LOGI("link falhou: %s", log); return 0; }
+    return p;
+}
+static void getLocs(GLuint p, Locs& l) {
+    l.color = glGetUniformLocation(p, "uColor"); l.depth = glGetUniformLocation(p, "uDepth");
+    l.size = glGetUniformLocation(p, "uSize");   l.p = glGetUniformLocation(p, "uP");
+    l.ab = glGetUniformLocation(p, "uAB");       l.params = glGetUniformLocation(p, "uParams");
+    l.params2 = glGetUniformLocation(p, "uParams2"); l.params3 = glGetUniformLocation(p, "uParams3");
+    l.envMode = glGetUniformLocation(p, "uEnvMode"); l.leafT = glGetUniformLocation(p, "uLeafT"); l.fill = glGetUniformLocation(p, "uFill"); l.fillP = glGetUniformLocation(p, "uFillP"); l.fillOn = glGetUniformLocation(p, "uFillOn");
+    l.sky = glGetUniformLocation(p, "uSky"); l.upTex = glGetUniformLocation(p, "uUpTex");
+    l.probe = glGetUniformLocation(p, "uProbe"); l.rot = glGetUniformLocation(p, "uR"); l.probeOn = glGetUniformLocation(p, "uProbeOn"); l.fresPow = glGetUniformLocation(p, "uFresPow"); l.noise = glGetUniformLocation(p, "uNoise"); l.cloudA = glGetUniformLocation(p, "uCloudA"); l.cloudB = glGetUniformLocation(p, "uCloudB"); l.water = glGetUniformLocation(p, "uWater"); l.cloudStyle = glGetUniformLocation(p, "uCloudStyle");
+    l.sun = glGetUniformLocation(p, "uSun"); l.sun2 = glGetUniformLocation(p, "uSun2"); l.subMode = glGetUniformLocation(p, "uSubMode");
+    l.cloudTex = glGetUniformLocation(p, "uCloudTex"); l.cloudTexO = glGetUniformLocation(p, "uCloudTexO"); l.cloudMix = glGetUniformLocation(p, "uCloudMix"); l.cloudSz = glGetUniformLocation(p, "uCloudSz"); l.learnK = glGetUniformLocation(p, "uLearnK");
+    l.skyFill = glGetUniformLocation(p, "uSkyFill"); l.cloudAge = glGetUniformLocation(p, "uCloudAge"); l.cloudW = glGetUniformLocation(p, "uCloudW");
+    l.sunTex = glGetUniformLocation(p, "uSunTex"); l.sunT = glGetUniformLocation(p, "uSunT"); l.sunAxis = glGetUniformLocation(p, "uSunAxis");
+    l.rtMode = glGetUniformLocation(p, "uRT"); l.rtex = glGetUniformLocation(p, "uRTex"); l.rtSize = glGetUniformLocation(p, "uRTSize"); l.maxDist = glGetUniformLocation(p, "uMaxDist"); l.dim = glGetUniformLocation(p, "uDim"); l.bh = glGetUniformLocation(p, "uBH"); l.endU = glGetUniformLocation(p, "uEnd");
+    l.godU = glGetUniformLocation(p, "uGodU"); l.godTex = glGetUniformLocation(p, "uGodTex"); l.spaceTex = glGetUniformLocation(p, "uSpaceTex"); l.rainU = glGetUniformLocation(p, "uRainU"); l.starA = glGetUniformLocation(p, "uStarA"); l.starB = glGetUniformLocation(p, "uStarB"); l.starC = glGetUniformLocation(p, "uStarC"); l.starD = glGetUniformLocation(p, "uStarD");   // v2.10.0
+}
+
+// chamar DEPOIS de saveState (mexe em binds de textura)
+static void ensureGL() {
+    if (g_prog) return;
+    const std::string fsSp = std::string(kSpaceFns) + kFS;   // v2.11.2: funcoes de hash/nebulosa antes do FS principal (o mesmo codigo assa a textura)
+    GLuint p  = linkProg(compile(GL_VERTEX_SHADER, kHdr, kCommon, kVS), compile(GL_FRAGMENT_SHADER, kHdrProbe, kCommon, fsSp.c_str()));
+    g_probeOK = (p != 0);
+    if (!p) {
+        LOGI("probe: shader principal falhou COM o probe; recompilando sem ele");
+        p = linkProg(compile(GL_VERTEX_SHADER, kHdr, kCommon, kVS), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, fsSp.c_str()));
+    }
+    GLuint sp = linkProg(compile(GL_VERTEX_SHADER, kHdr, kCommon, kSkyVS), compile(GL_FRAGMENT_SHADER, kHdr, kSkyFS, ""));
+    GLuint up = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, kUpFS));
+    if (!p || !sp || !up) { g_prog = 0xFFFFFFFF; return; }
+    g_prog = p; g_skyProg = sp; g_upProg = up; g_upTickLoc = glGetUniformLocation(up, "uTick");
+    getLocs(p, L); getLocs(sp, LS); getLocs(up, LU);
+    if (g_probeOK) {
+        g_probeProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, kProbeFS));
+        if (g_probeProg) getLocs(g_probeProg, LP); else { g_probeOK = false; LOGI("probe indisponivel (shader de atualizacao)"); }
+    }
+    if (g_probeOK) {   // v2.4.0: rastreador do sol (precisa de RGBA16F renderavel; se nao der, o sol fica na direcao fixa do menu)
+        g_sunProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, kSunFS));
+        if (g_sunProg) {
+            getLocs(g_sunProg, LT);
+            glGenTextures(2, g_sunTex); glGenFramebuffers(2, g_sunFbo);
+            float z4[4] = { 0.0f, 0.0f, 0.0f, 0.0f }; bool ok = true;
+            for (int k = 0; k < 2; k++) {
+                glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_sunTex[k]);
+                glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA16F, 1, 1);
+                glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, 1, 1, GL_RGBA, GL_FLOAT, z4);
+                glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_sunFbo[k]);
+                glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_sunTex[k], 0);
+                if (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) ok = false;
+            }
+            g_sunTrkOK = ok;
+            LOGI("rastreador do sol: %s", ok ? "ok" : "desligado (FBO RGBA16F incompleto)");
+        } else LOGI("rastreador do sol indisponivel (shader)");
+    }
+    g_fillProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, kFillFS));   // se falhar, so desliga o preenchimento
+    if (g_fillProg) getLocs(g_fillProg, LF); else LOGI("pre-passe de folhas indisponivel (shader)");
+    glGenFramebuffers(1, &g_fillFbo);
+    glGenVertexArrays(1, &g_vao); glGenFramebuffers(1, &g_copyFbo); glGenFramebuffers(1, &g_outFbo); glGenFramebuffers(1, &g_skyFbo);
+    glGenSamplers(1, &g_sampNear); glGenSamplers(1, &g_sampLin);
+    glSamplerParameteri(g_sampNear, GL_TEXTURE_MIN_FILTER, GL_NEAREST); glSamplerParameteri(g_sampNear, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+    glSamplerParameteri(g_sampLin,  GL_TEXTURE_MIN_FILTER, GL_LINEAR);  glSamplerParameteri(g_sampLin,  GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    for (GLuint s : {g_sampNear, g_sampLin}) {
+        glSamplerParameteri(s, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE); glSamplerParameteri(s, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+        glSamplerParameteri(s, GL_TEXTURE_COMPARE_MODE, GL_NONE);
+    }
+    // LUT do céu: começa com um azul padrão e confiança (alpha) 0; vai sendo aprendida dos pixels de céu
+    unsigned char lut[SKY_BINS * 8];
+    for (int i = 0; i < SKY_BINS; i++) {
+        float t = (float)i / (SKY_BINS - 1);
+        lut[i*4+0] = (unsigned char)((0.62f + (0.42f - 0.62f) * t) * 255.f);
+        lut[i*4+1] = (unsigned char)((0.78f + (0.60f - 0.78f) * t) * 255.f);
+        lut[i*4+2] = 255; lut[i*4+3] = 0;
+    }
+    memcpy(lut + SKY_BINS * 4, lut, SKY_BINS * 4);   // linha 1 (ambiente) comeca igual, confianca 0
+    glGenTextures(1, &g_skyTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_skyTex);
+    glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, SKY_BINS, 2);
+    glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, SKY_BINS, 2, GL_RGBA, GL_UNSIGNED_BYTE, lut);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_skyFbo);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_skyTex, 0);
+    // estado do "pra cima": 2 texturas 1x1 (ping-pong), começa em (0,1,0)
+    unsigned char upv[4] = { 255, 128, 0, 0 };   // A = camera submersa (0)
+    glGenTextures(2, g_upTex); glGenFramebuffers(2, g_upFbo);
+    for (int k = 0; k < 2; k++) {
+        glBindTexture(GL_TEXTURE_2D, g_upTex[k]);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, 1, 1);
+        glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, 1, 1, GL_RGBA, GL_UNSIGNED_BYTE, upv);
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_upFbo[k]);
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_upTex[k], 0);
+    }
+    if (g_probeOK) {
+        // probe por direcao (512x128): comeca azul neutro com confianca (alpha) 0; vai sendo aprendido do que a tela mostra acima do horizonte
+        static unsigned char pr[PROBE_W * PROBE_H * 4];
+        for (int i = 0; i < PROBE_W * PROBE_H; i++) { pr[i*4+0] = 150; pr[i*4+1] = 190; pr[i*4+2] = 255; pr[i*4+3] = 0; }
+        glGenTextures(1, &g_probeTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_probeTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, PROBE_W, PROBE_H);
+        glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, PROBE_W, PROBE_H, GL_RGBA, GL_UNSIGNED_BYTE, pr);
+        glGenFramebuffers(1, &g_probeFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_probeFbo);
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_probeTex, 0);
+        if (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) { g_probeOK = false; LOGI("probe desligado: FBO incompleto"); }
+        glGenSamplers(1, &g_sampWrap);
+        glSamplerParameteri(g_sampWrap, GL_TEXTURE_MIN_FILTER, GL_LINEAR); glSamplerParameteri(g_sampWrap, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+        glSamplerParameteri(g_sampWrap, GL_TEXTURE_WRAP_S, GL_REPEAT);     glSamplerParameteri(g_sampWrap, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+    }
+    {
+    // v1.8.2: textura de ruido das nuvens (R8 256x256, REPEAT nos dois eixos)
+    static unsigned char nz[256 * 256];
+    if (b64decode(kCloudNoiseB64, nz, sizeof nz)) {
+        glGenTextures(1, &g_noiseTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_noiseTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_R8, 256, 256);
+        glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
+        glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, 256, 256, GL_RED, GL_UNSIGNED_BYTE, nz);
+        glPixelStorei(GL_UNPACK_ALIGNMENT, 4);                 // devolve o padrao do GL (o jogo pode depender dele)
+        glGenSamplers(1, &g_sampRep);
+        glSamplerParameteri(g_sampRep, GL_TEXTURE_MIN_FILTER, GL_LINEAR); glSamplerParameteri(g_sampRep, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+        glSamplerParameteri(g_sampRep, GL_TEXTURE_WRAP_S, GL_REPEAT);     glSamplerParameteri(g_sampRep, GL_TEXTURE_WRAP_T, GL_REPEAT);
+    } else LOGI("textura de ruido das nuvens: base64 invalido, nuvens desligadas");
+    }
+    {   // v2.5.0: cache da cupula de nuvens
+    {   // v2.6.1: LUT do ceu preenchida (64x1)
+        g_skyFillProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kSkyFillFS, ""));
+        if (g_skyFillProg) {
+            g_skyFillLoc = glGetUniformLocation(g_skyFillProg, "uSky");
+            unsigned char z[SKY_BINS * 4] = {};
+            glGenTextures(1, &g_skyFillTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_skyFillTex);
+            glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, SKY_BINS, 1);
+            glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, SKY_BINS, 1, GL_RGBA, GL_UNSIGNED_BYTE, z);
+            glGenFramebuffers(1, &g_skyFillFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_skyFillFbo);
+            glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_skyFillTex, 0);
+            g_skyFillOK = (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE);
+            if (!g_skyFillOK) LOGI("LUT do ceu preenchida: FBO incompleto (reflexo usa so o bin interpolado)");
+        } else LOGI("LUT do ceu preenchida: shader falhou");
+    }
+    g_cloudProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCloudFS, ""));
+    if (g_cloudProg && g_noiseTex) {
+        getLocs(g_cloudProg, LC);
+        glGenTextures(1, &g_cloudTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_cloudTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, CLOUD_TEX, CLOUD_TEX);
+        glGenFramebuffers(1, &g_cloudFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFbo);
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_cloudTex, 0);
+        g_cloudOK = (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE);
+        if (!g_cloudOK) LOGI("cache de nuvens: FBO incompleto, nuvens desligadas");
+        if (g_cloudOK) {   // v2.8.1: segundo buffer (TRAS). Se falhar, as nuvens ficam desligadas (nao ha como evitar as emendas sem ele)
+            glGenTextures(1, &g_cloudTex2); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_cloudTex2);
+            glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, CLOUD_TEX, CLOUD_TEX);
+            glGenFramebuffers(1, &g_cloudFbo2); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFbo2);
+            glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_cloudTex2, 0);
+            g_cloudOK = (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE);
+            if (!g_cloudOK) LOGI("cache de nuvens: 2o buffer incompleto, nuvens desligadas");
+        }
+        if (g_cloudOK) {   // v2.8.2: 3o buffer (geracao anterior, p/ a mistura suave)
+            glGenTextures(1, &g_cloudTexO); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_cloudTexO);
+            glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, CLOUD_TEX, CLOUD_TEX);
+            glGenFramebuffers(1, &g_cloudFboO); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFboO);
+            glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_cloudTexO, 0);
+            g_cloudOK = (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE);
+            if (!g_cloudOK) LOGI("cache de nuvens: 3o buffer incompleto, nuvens desligadas");
+        }
+        g_cloudDirty = true;
+    } else LOGI("cache de nuvens indisponivel (shader=%u ruido=%u): nuvens desligadas", g_cloudProg, g_noiseTex);
+}
+g_compProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCompFS, ""));   // v2.7.0: se falhar, fica sempre em resolucao cheia
+if (g_compProg) getLocs(g_compProg, LK); else LOGI("composicao do reflexo indisponivel (shader): resolucao cheia");
+{   // v2.8.0: passe de evidencia de dimensao (se falhar, so a deteccao por tela de carregamento continua valendo)
+    g_evProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, kEvFS));
+    if (g_evProg) {
+        getLocs(g_evProg, LE);
+        glGenTextures(1, &g_evTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_evTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, 2, 1);
+        glGenFramebuffers(1, &g_evFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_evFbo);
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_evTex, 0);
+        g_evOK = (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE);
+        if (g_evOK) {
+            GLint oldPack = 0; glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &oldPack);
+            glGenBuffers(1, &g_evPbo); glBindBuffer(GL_PIXEL_PACK_BUFFER, g_evPbo);
+            glBufferData(GL_PIXEL_PACK_BUFFER, 8, nullptr, GL_STREAM_READ);
+            glBindBuffer(GL_PIXEL_PACK_BUFFER, (GLuint)oldPack);
+        } else LOGI("dim: evidencia desligada (FBO 2x1 incompleto)");
+    } else LOGI("dim: evidencia indisponivel (shader); so a deteccao por tela de carregamento");
+}
+{   // v2.11.1: evidencia de chuva
+    g_rnProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kCommon, kRnFS));
+    if (g_rnProg) {
+        getLocs(g_rnProg, LR); g_rnSeedLoc = glGetUniformLocation(g_rnProg, "uRnSeed");
+        glGenTextures(1, &g_rnTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_rnTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, RN_W, RN_H);
+        glGenFramebuffers(1, &g_rnFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_rnFbo);
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_rnTex, 0);
+        g_rnOK = (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE);
+        if (g_rnOK) {
+            GLint oldPack = 0; glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &oldPack);
+            glGenBuffers(1, &g_rnPbo); glBindBuffer(GL_PIXEL_PACK_BUFFER, g_rnPbo);
+            glBufferData(GL_PIXEL_PACK_BUFFER, RN_W * RN_H * 4, nullptr, GL_STREAM_READ);
+            glBindBuffer(GL_PIXEL_PACK_BUFFER, (GLuint)oldPack);
+        } else LOGI("chuva: evidencia desligada (FBO %dx%d incompleto)", RN_W, RN_H);
+    } else LOGI("chuva: evidencia indisponivel (shader); use rain_splash = 2 para forcar");
+}
+LOGI("programa de reflexo pronto (v2.8.12) probe=%d cache_nuvens=%d meia_res=%d evidencia_dim=%d", (int)g_probeOK, (int)g_cloudOK, (int)(g_compProg != 0), (int)g_evOK);
+}
+
+static void setEnabled(GLenum cap, GLboolean on) { if (on) glEnable(cap); else glDisable(cap); }
+
+static const int FR_SAVE_UNITS = 16;   // v2.12.4: as unidades 11 (nebulosa) e 12 (god rays) ficavam FORA do save/restore e vazavam o bind/sampler pro jogo (terreno preto)
+struct Saved { GLint prog, vao, drawFbo, readFbo, vp[4], scb[4], act, tb[FR_SAVE_UNITS], sb[FR_SAVE_UNITS], bf[4], be[2]; GLboolean cm[4], blend, dt, cull, sc, st; };
+static void saveState(Saved& s) {
+    s.blend = glIsEnabled(GL_BLEND); s.dt = glIsEnabled(GL_DEPTH_TEST); s.cull = glIsEnabled(GL_CULL_FACE);
+    s.sc = glIsEnabled(GL_SCISSOR_TEST); s.st = glIsEnabled(GL_STENCIL_TEST);
+    glGetIntegerv(GL_CURRENT_PROGRAM, &s.prog); glGetIntegerv(GL_VERTEX_ARRAY_BINDING, &s.vao);
+    glGetIntegerv(GL_DRAW_FRAMEBUFFER_BINDING, &s.drawFbo); glGetIntegerv(GL_READ_FRAMEBUFFER_BINDING, &s.readFbo);
+    glGetIntegerv(GL_VIEWPORT, s.vp); glGetIntegerv(GL_ACTIVE_TEXTURE, &s.act); glGetBooleanv(GL_COLOR_WRITEMASK, s.cm);
+    glGetIntegerv(GL_BLEND_SRC_RGB, &s.bf[0]); glGetIntegerv(GL_BLEND_DST_RGB, &s.bf[1]);
+    glGetIntegerv(GL_BLEND_SRC_ALPHA, &s.bf[2]); glGetIntegerv(GL_BLEND_DST_ALPHA, &s.bf[3]);
+    glGetIntegerv(GL_BLEND_EQUATION_RGB, &s.be[0]); glGetIntegerv(GL_BLEND_EQUATION_ALPHA, &s.be[1]);
+    glGetIntegerv(GL_SCISSOR_BOX, s.scb);   // v2.12.4: spaceBakeStep muda o glScissor
+    for (int u = 0; u < FR_SAVE_UNITS; u++) {
+        glActiveTexture(GL_TEXTURE0 + u);
+        glGetIntegerv(GL_TEXTURE_BINDING_2D, &s.tb[u]); glGetIntegerv(GL_SAMPLER_BINDING, &s.sb[u]);
+    }
+}
+static void restoreState(const Saved& s) {
+    for (int u = FR_SAVE_UNITS - 1; u >= 0; u--) {
+        glActiveTexture(GL_TEXTURE0 + u); glBindTexture(GL_TEXTURE_2D, s.tb[u]); glBindSampler(u, s.sb[u]);
+    }
+    glActiveTexture(s.act);
+    glScissor(s.scb[0], s.scb[1], s.scb[2], s.scb[3]);
+    glBindFramebuffer(GL_READ_FRAMEBUFFER, s.readFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, s.drawFbo);
+    glUseProgram(s.prog); glBindVertexArray(s.vao); glViewport(s.vp[0], s.vp[1], s.vp[2], s.vp[3]);
+    glColorMask(s.cm[0], s.cm[1], s.cm[2], s.cm[3]);
+    glBlendFuncSeparate(s.bf[0], s.bf[1], s.bf[2], s.bf[3]); glBlendEquationSeparate(s.be[0], s.be[1]);
+    setEnabled(GL_BLEND, s.blend); setEnabled(GL_DEPTH_TEST, s.dt); setEnabled(GL_CULL_FACE, s.cull);
+    setEnabled(GL_SCISSOR_TEST, s.sc); setEnabled(GL_STENCIL_TEST, s.st);
+}
+
+static void ensureColorCopy(GLint w, GLint h, GLint fmt) {
+    if (g_copyTex && g_copyW == w && g_copyH == h && g_copyFmt == fmt) return;
+    if (g_copyTex) glDeleteTextures(1, &g_copyTex);
+    glGenTextures(1, &g_copyTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_copyTex);
+    glTexStorage2D(GL_TEXTURE_2D, 1, fmt, w, h);
+    g_copyW = w; g_copyH = h; g_copyFmt = fmt;
+}
+
+static void setCommonUniforms(const Locs& l, GLint w, GLint h) {
+    float P0 = g_haveProj ? g_P0 : 1.0f / std::tan(FR_FALLBACK_FOV * 0.5f * 3.14159265f / 180.0f) / ((float)w / (float)h);
+    float P1 = g_haveProj ? g_P1 : 1.0f / std::tan(FR_FALLBACK_FOV * 0.5f * 3.14159265f / 180.0f);
+    float A  = g_haveProj ? g_A : -(FR_FAR + FR_NEAR) / (FR_FAR - FR_NEAR);
+    float B  = g_haveProj ? g_B : -2.0f * FR_FAR * FR_NEAR / (FR_FAR - FR_NEAR);
+    glUniform1i(l.color, 0); glUniform1i(l.depth, 1);
+    glUniform2f(l.size, (float)w, (float)h); glUniform2f(l.p, P0, P1); glUniform2f(l.ab, A, B);
+}
+static void bindInputs(GLuint depthTex) {
+    glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_copyTex); glBindSampler(0, g_sampLin);
+    glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, depthTex);  glBindSampler(1, g_sampNear);
+    glActiveTexture(GL_TEXTURE2); glBindTexture(GL_TEXTURE_2D, g_skyTex);  glBindSampler(2, g_sampLin);
+    glActiveTexture(GL_TEXTURE3); glBindTexture(GL_TEXTURE_2D, g_upTex[g_upIdx]); glBindSampler(3, g_sampNear);
+}
+
+// estima o "pra cima" deste frame (lê o estado anterior, escreve o novo, e troca)
+static void updateUp(GLint w, GLint h, GLuint depthTex) {
+    glUseProgram(g_upProg); glBindVertexArray(g_vao);
+    bindInputs(depthTex);
+    setCommonUniforms(LU, w, h);
+    glUniform1i(LU.upTex, 3);
+    if (LU.rot >= 0) glUniformMatrix3fv(LU.rot, 1, GL_TRUE, g_R);
+    if (LU.probeOn >= 0) glUniform2f(LU.probeOn, g_haveView ? 1.0f : 0.0f, 0.0f);
+    if (LU.subMode >= 0) glUniform1f(LU.subMode, (float)FR_SUB_MODE);
+    if (LU.sky >= 0) glUniform1i(LU.sky, 2);
+    if (g_upTickLoc >= 0) glUniform1i(g_upTickLoc, g_frame);
+    int cur = 1 - g_upIdx;
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_upFbo[cur]);
+    glViewport(0, 0, 1, 1);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+    g_upIdx = cur;
+}
+
+// aprende a cor do céu por elevação a partir dos pixels de céu visíveis neste frame
+static void updateSky(GLint w, GLint h, GLuint depthTex, float learnK) {
+    glUseProgram(g_skyProg); glBindVertexArray(g_vao);
+    if (LS.learnK >= 0) glUniform1f(LS.learnK, learnK);
+    bindInputs(depthTex);
+    setCommonUniforms(LS, w, h); glUniform1i(LS.upTex, 3);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_skyFbo);
+    glViewport(0, 0, SKY_BINS, 2);
+    glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glEnable(GL_BLEND);
+    glBlendFuncSeparate(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
+    glBlendEquation(GL_FUNC_ADD);
+    glUniform1f(LS.envMode, 0.0f); glDrawArrays(GL_POINTS, 0, SKY_GX * SKY_GY);   // linha 0: ceu
+    glUniform1f(LS.envMode, 1.0f); glDrawArrays(GL_POINTS, 0, SKY_GX * SKY_GY);   // linha 1: ambiente
+    glDisable(GL_BLEND);
+}
+
+// v2.6.1: refaz a LUT preenchida a partir da LUT aprendida (so o ceu, linha 0)
+static void updateSkyFill() {
+    if (!g_skyFillOK || !g_skyFillProg) return;
+    glUseProgram(g_skyFillProg); glBindVertexArray(g_vao);
+    glActiveTexture(GL_TEXTURE2); glBindTexture(GL_TEXTURE_2D, g_skyTex); glBindSampler(2, g_sampNear);
+    if (g_skyFillLoc >= 0) glUniform1i(g_skyFillLoc, 2);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_skyFillFbo);
+    glViewport(0, 0, SKY_BINS, 1);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+}
+
+// v1.8.0: aprende o ambiente por DIRECAO do mundo (precisa da rotacao da camera)
+static void updateProbe(GLint w, GLint h, GLuint depthTex, float learnK) {
+    if (!g_probeOK || !g_probeProg || !g_haveView || FR_PROBE_MIX <= 0.0f) return;
+    glUseProgram(g_probeProg); glBindVertexArray(g_vao);
+    if (LP.learnK >= 0) glUniform1f(LP.learnK, learnK);
+    bindInputs(depthTex);
+    setCommonUniforms(LP, w, h); glUniform1i(LP.upTex, 3);
+    if (LP.rot >= 0) glUniformMatrix3fv(LP.rot, 1, GL_TRUE, g_R);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_probeFbo);
+    glViewport(0, 0, PROBE_W, PROBE_H);
+    glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glEnable(GL_BLEND);
+    glBlendFuncSeparate(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
+    glBlendEquation(GL_FUNC_ADD);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+    glDisable(GL_BLEND);
+}
+
+// v2.4.0: atualiza o rastreador do sol (le o estado anterior, escreve o novo, troca)
+static void updateSunTrack(GLint w, GLint h, GLuint depthTex) {
+    if (!g_sunTrkOK || !g_sunProg || !g_haveView || !FR_SUN_FOLLOW || FR_SUN_BRIGHT <= 0.0f) return;
+    timespec tn; clock_gettime(CLOCK_MONOTONIC, &tn);
+    double now = tn.tv_sec + tn.tv_nsec * 1e-9;
+    float dt = g_sunLast < 0.0 ? 0.0f : (float)std::min(now - g_sunLast, g_sunCatchUp ? 900.0 : 0.5);   // v2.8.0: depois de um carregamento o relogio do mundo continuou rodando
+    g_sunCatchUp = false;
+    g_sunLast = now;
+    glUseProgram(g_sunProg); glBindVertexArray(g_vao);
+    bindInputs(depthTex);
+    setCommonUniforms(LT, w, h);
+    glUniform1i(LT.upTex, 3); glUniform1i(LT.sky, 2);
+    if (LT.rot >= 0) glUniformMatrix3fv(LT.rot, 1, GL_TRUE, g_R);
+    if (LT.probeOn >= 0) glUniform2f(LT.probeOn, 1.0f, 0.0f);
+    glActiveTexture(GL_TEXTURE7); glBindTexture(GL_TEXTURE_2D, g_sunTex[g_sunIdx]); glBindSampler(7, g_sampNear);
+    if (LT.sunTex >= 0) glUniform1i(LT.sunTex, 7);
+    if (LT.sunT >= 0) glUniform4f(LT.sunT, dt, FR_SUN_AXIS, 6.2831853f / 1200.0f, 0.0f);
+    int cur = 1 - g_sunIdx;
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_sunFbo[cur]);
+    glViewport(0, 0, 1, 1);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+    g_sunIdx = cur;
+}
+
+// pre-passe de preenchimento de folhas (meia resolucao, RGBA16F: rgb=cor, a=distancia). Retorna false se indisponivel.
+static bool updateFill(GLint w, GLint h, GLuint depthTex) {
+    if (FR_WATER_ONLY || !FR_LEAF_FILL || !g_fillProg || g_fillState < 0) return false;   // v2.14.0: so agua = sem pre-passe de folhas
+    GLint W = (w + 1) / 2, H = (h + 1) / 2;
+    if (!g_fillTex || g_fillW != W || g_fillH != H) {
+        if (g_fillTex) glDeleteTextures(1, &g_fillTex);
+        glGenTextures(1, &g_fillTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_fillTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA16F, W, H);
+        g_fillW = W; g_fillH = H;
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_fillFbo);
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_fillTex, 0);
+        GLenum st = glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER);
+        if (st != GL_FRAMEBUFFER_COMPLETE) { LOGI("pre-passe de folhas desligado: FBO RGBA16F incompleto (0x%x)", st); g_fillState = -1; return false; }
+        g_fillState = 1; LOGI("pre-passe de folhas ok (%dx%d)", W, H);
+    }
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_fillFbo);
+    glUseProgram(g_fillProg); glBindVertexArray(g_vao);
+    bindInputs(depthTex);
+    setCommonUniforms(LF, w, h);
+    glUniform3f(LF.fillP, FR_LEAF_FRAC, FR_LEAF_MARGIN, (float)FR_LEAF_MIN);
+    glViewport(0, 0, W, H);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+    return true;
+}
+
+// v2.5.0: atualiza o cache da cupula de nuvens em FAIXAS (1/4 da textura por quadro; tudo de uma vez quando o menu muda algo).
+// O viewport da faixa recorta o triangulo grande exatamente na faixa e gl_FragCoord continua em coordenadas da textura inteira.
+static float cloudTimeSec() {
+    timespec tn; clock_gettime(CLOCK_MONOTONIC, &tn);
+    double now = tn.tv_sec + tn.tv_nsec * 1e-9;
+    if (g_t0 < 0.0) g_t0 = now;
+    return (float)(now - g_t0);
+}
+// v2.6.0/2.6.1 CULLING + AGENDAMENTO do cache de nuvens (cache 1024x1024 = 8x8 ladrilhos de 128x128):
+//  1. Cada ladrilho guarda o instante do ultimo desenho. So e' refeito quando "vence": 2 s nos blocos (o vento e' compensado na leitura, ver cloudAt) e
+//     0,14 s no POM (ele evolui por oitava, nao da pra compensar). Quadros sem ladrilho vencido NAO trocam de FBO.
+//  2. CULLING (2 eixos): dos vencidos, so os que caem dentro do campo de visao da camera (com folga) ou do campo refletido no plano horizontal
+//     (agua/chao) sao refeitos. Os outros ficam parados (nunca em branco: o 1o desenho e' completo) e sao refeitos assim que entram na folga.
+//     Ladrilho com mais de 4 s e' refeito sempre.
+//  3. Teto de ladrilhos por quadro (6 nos blocos, 2 no POM = o mesmo numero de pixels por quadro que a v2.5.x gastava a 512). Sem camera valida nao corta nada.
+static const int CB_S = 9, CB_SAMP = CB_S * CB_S;
+static float g_tileDir[CLOUD_NT][CB_SAMP][3]; static int g_tileN[CLOUD_NT]; static bool g_tileDirInit = false;
+static void initTileDirs() {   // direcoes (mundo) de uma grade de amostras em cada ladrilho; mesma projecao estereografica do kCloudFS
+    for (int ty = 0; ty < CLOUD_TS; ty++) for (int tx = 0; tx < CLOUD_TS; tx++) {
+        int k = ty * CLOUD_TS + tx, n = 0;
+        for (int sy = 0; sy < CB_S; sy++) for (int sx = 0; sx < CB_S; sx++) {
+            float px = -1.0f + 2.0f * ((float)tx + (float)sx / (float)(CB_S - 1)) / (float)CLOUD_TS;
+            float py = -1.0f + 2.0f * ((float)ty + (float)sy / (float)(CB_S - 1)) / (float)CLOUD_TS;
+            float r2 = px * px + py * py;
+            if (r2 >= 0.995f) continue;
+            float yy = (1.0f - r2) / (1.0f + r2);
+            if (yy <= 0.02f) continue;
+            float s = 2.0f / (1.0f + r2);
+            g_tileDir[k][n][0] = px * s; g_tileDir[k][n][1] = yy; g_tileDir[k][n][2] = py * s; n++;
+        }
+        g_tileN[k] = n;
+    }
+    g_tileDirInit = true;
+}
+static bool dirInFrustum(float dx, float dy, float dz, float tx, float ty) {   // g_R: d_view = R * d_mundo (row-major); a camera olha para -Z
+    float vx = g_R[0] * dx + g_R[1] * dy + g_R[2] * dz;
+    float vy = g_R[3] * dx + g_R[4] * dy + g_R[5] * dz;
+    float vz = g_R[6] * dx + g_R[7] * dy + g_R[8] * dz;
+    if (vz >= 0.0f) return false;
+    return std::fabs(vx) <= tx * (-vz) && std::fabs(vy) <= ty * (-vz);
+}
+struct CloudCull { bool all; float txD, tyD, txM, tyM; };
+static CloudCull makeCloudCull() {
+    CloudCull c{ true, 0, 0, 0, 0 };
+    if (!FR_CLOUD_CULL || !g_haveView || !g_haveProj || g_P0 <= 0.01f || g_P1 <= 0.01f) return c;
+    float hx = std::atan(1.0f / g_P0), hy = std::atan(1.0f / g_P1);
+    const float mD = 0.35f, mM = 0.50f;      // folga angular (rad): ~20 graus no campo direto, ~29 no refletido (chao com normal inclinada)
+    if (hx + mM >= 1.45f || hy + mM >= 1.45f) return c;   // FOV enorme: tudo visivel
+    c.all = false; c.txD = std::tan(hx + mD); c.tyD = std::tan(hy + mD); c.txM = std::tan(hx + mM); c.tyM = std::tan(hy + mM);
+    return c;
+}
+static bool tileNeeded(int k, const CloudCull& c) {
+    if (c.all) return true;
+    for (int i = 0; i < g_tileN[k]; i++) {
+        const float* d = g_tileDir[k][i];
+        if (dirInFrustum(d[0], d[1], d[2], c.txD, c.tyD)) return true;      // ceu visto direto
+        if (dirInFrustum(d[0], -d[1], d[2], c.txM, c.tyM)) return true;     // ceu refletido em agua/chao horizontal
+    }
+    return false;
+}
+// v2.8.1: GERACOES. Antes cada ladrilho era refeito num instante proprio (ate varios segundos de diferenca entre vizinhos) e o vento/evolucao das oitavas
+// dependem do tempo: na emenda entre ladrilhos as nuvens nao batiam e apareciam QUADRADOS de bordas retas no reflexo (pior olhando pra agua/chao, onde
+// muitos ladrilhos sao necessarios ao mesmo tempo). Agora: (1) uma geracao tem UM tempo (g_genT); (2) os ladrilhos visiveis (campo de visao + espelho)
+// sao desenhados no buffer de TRAS, FR_CLOUD_PER_FRAME por quadro; (3) so quando todos terminam (e passou FR_CLOUD_GEN_MIN) os buffers trocam e uma nova
+// geracao comeca. O que o jogador ve (buffer da FRENTE) sempre e' coerente. Ladrilhos fora da vista ficam como estao (ate 4 s; depois entram na geracao).
+static const int   FR_CLOUD_PER_FRAME = 2;      // ladrilhos 128x128 desenhados por quadro (mesmo custo por quadro da v2.8.0). Suba p/ 3~4 se as nuvens parecerem lentas
+static const float FR_CLOUD_GEN_MIN   = 0.35f;  // periodo minimo (s) entre trocas de geracao; o real e' max(isto, tempo p/ desenhar os ladrilhos visiveis)
+static void updateCloudCache() {
+    if (!g_cloudOK || !g_cloudProg || !g_noiseTex || FR_CLOUD_LAYERS <= 0 || !g_cloudFbo2 || !g_cloudFboO) return;
+    if (!g_tileDirInit) initTileDirs();
+    const float now = cloudTimeSec();
+    int todo[CLOUD_NT]; int nTodo = 0; bool full = false;
+    if (g_cloudDirty) {                       // inicio / menu mudou: tudo de uma vez nos DOIS buffers, com o mesmo tempo
+        g_cloudDirty = false; full = true;
+        g_genT = now; g_genStart = now; g_swapT = now; g_swapPeriod = 0.6f;
+        for (int k = 0; k < CLOUD_NT; k++) { g_genDone[k] = true; g_tileT[k] = now; g_tileOK[k] = true; }
+    } else {
+        CloudCull cc = makeCloudCull();
+        int pending = 0;
+        for (int k = 0; k < CLOUD_NT; k++) {
+            if (g_tileN[k] == 0 || g_genDone[k]) continue;     // fora do disco do ceu / ja desenhado nesta geracao
+            bool stale = g_tileOK[k] ? (g_genT - g_tileT[k] >= 4.0f) : true;
+            if (!stale && !tileNeeded(k, cc)) continue;        // fora da vista e recente: deixa como esta
+            pending++;
+            if (nTodo < FR_CLOUD_PER_FRAME) todo[nTodo++] = k;
+        }
+        if (pending == 0) {
+            if (now - g_genStart < FR_CLOUD_GEN_MIN) return;   // geracao pronta, mas ainda e' cedo pra trocar
+            // v2.8.2: rotacao de 3 buffers: anterior <- frente, frente <- geracao pronta, tras <- o mais velho (sera sobrescrito)
+            std::swap(g_cloudTex, g_cloudTex2); std::swap(g_cloudFbo, g_cloudFbo2);
+            std::swap(g_cloudTex2, g_cloudTexO); std::swap(g_cloudFbo2, g_cloudFboO);
+            g_swapPeriod = std::clamp(now - g_swapT, 0.25f, 3.0f); g_swapT = now;
+            g_genT = now; g_genStart = now;
+            for (int k = 0; k < CLOUD_NT; k++) g_genDone[k] = false;
+            return;                                            // a geracao nova comeca a ser desenhada no proximo quadro
+        }
+    }
+    glUseProgram(g_cloudProg); glBindVertexArray(g_vao);
+    glActiveTexture(GL_TEXTURE2); glBindTexture(GL_TEXTURE_2D, g_skyTex);   glBindSampler(2, g_sampLin);
+    glActiveTexture(GL_TEXTURE6); glBindTexture(GL_TEXTURE_2D, g_noiseTex); glBindSampler(6, g_sampRep);
+    if (LC.sky >= 0)        glUniform1i(LC.sky, 2);
+    if (LC.noise >= 0)      glUniform1i(LC.noise, 6);
+    if (LC.cloudA >= 0)     glUniform4f(LC.cloudA, (float)FR_CLOUD_LAYERS, FR_CLOUD_DENS, FR_CLOUD_SCALE, FR_CLOUD_SPEED);
+    if (LC.cloudB >= 0)     glUniform4f(LC.cloudB, FR_CLOUD_BRIGHT, g_genT, FR_CLOUD_SKY, (float)FR_CLOUD_OCT);   // v2.8.1: tempo da GERACAO, igual p/ todos os ladrilhos
+    if (LC.cloudSz >= 0)    glUniform2f(LC.cloudSz, (float)CLOUD_TEX, (float)CLOUD_TEX);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    const GLint ts = CLOUD_TEX / CLOUD_TS;
+    if (full) {
+        glViewport(0, 0, CLOUD_TEX, CLOUD_TEX);
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFbo2); glDrawArrays(GL_TRIANGLES, 0, 3);
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFbo);  glDrawArrays(GL_TRIANGLES, 0, 3);
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFboO); glDrawArrays(GL_TRIANGLES, 0, 3);
+    } else {
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_cloudFbo2);   // TRAS
+        for (int i = 0; i < nTodo; i++) {     // o viewport recorta o triangulo grande no ladrilho; gl_FragCoord continua em coordenadas da textura inteira
+            int k = todo[i];
+            glViewport((k % CLOUD_TS) * ts, (k / CLOUD_TS) * ts, ts, ts);
+            glDrawArrays(GL_TRIANGLES, 0, 3);
+            g_tileT[k] = g_genT; g_tileOK[k] = true; g_genDone[k] = true;
+        }
+    }
+}
+
+// roda o passe fullscreen no framebuffer de desenho atual, lendo g_copyTex (cor) e depthTex
+// ---------- v2.10.0: estrelas cadentes do End (estado na CPU; o shader so desenha) ----------
+#define FR_STAR_MAX 10
+struct StarSlot { bool on = false; float t = 0.0f, dur = 1.5f, wait = 0.0f, sweep = 0.9f; float S[3] = {0, 1, 0}, T[3] = {1, 0, 0}; };
+static StarSlot g_star[FR_STAR_MAX];
+static float g_starA[FR_STAR_MAX * 4], g_starB[FR_STAR_MAX * 4], g_starC[FR_STAR_MAX * 4], g_starD[FR_STAR_MAX * 4];
+static bool g_starInit = false;
+static unsigned int g_starRng = 0x9e3779b9u;
+static float starRand() { g_starRng = g_starRng * 1664525u + 1013904223u; return (float)(g_starRng >> 8) * (1.0f / 16777216.0f); }
+static void starsEnsureInit() {
+    if (g_starInit) return;
+    g_starInit = true;
+    for (int i = 0; i < FR_STAR_MAX; i++) {
+        for (int k = 0; k < 3; k++) { g_starA[i*4+k] = g_starB[i*4+k] = g_starC[i*4+k] = g_starD[i*4+k] = 0.0f; }
+        g_starA[i*4+3] = 2.0f; g_starB[i*4+3] = 0.0f; g_starC[i*4+3] = 0.1f; g_starD[i*4+3] = 0.0f;   // cos minimo 2 = nunca desenha
+        g_star[i].on = false; g_star[i].wait = starRand() * 3.0f;
+    }
+}
+// nasce uma estrela: ponto de partida preferencialmente na frente da camera (75%), arco em circulo maximo descendo na diagonal
+static void starSpawn(StarSlot& s) {
+    bool haveF = g_probeOK && g_haveView;
+    float fx = 0.0f, fy = 0.0f, fz = 1.0f;
+    if (haveF) { fx = -g_R[6]; fy = -g_R[7]; fz = -g_R[8]; }   // frente da camera no mundo = -(linha 2 de R)
+    float azf = std::atan2(fx, fz), elf = std::asin(std::clamp(fy, -1.0f, 1.0f));
+    float az, el;
+    if (haveF && starRand() < 0.75f) { az = azf + (starRand() - 0.5f) * 2.4f; el = elf * 0.6f + 0.35f + (starRand() - 0.5f) * 0.8f; }
+    else { az = starRand() * 6.2831853f; el = 0.15f + starRand() * 1.0f; }
+    el = std::clamp(el, 0.12f, 1.25f);
+    float ce = std::cos(el);
+    float S0 = std::sin(az) * ce, S1 = std::sin(el), S2 = std::cos(az) * ce;
+    float ex = S2, ez = -S0, el2 = std::sqrt(ex * ex + ez * ez); if (el2 < 1e-4f) { ex = 1.0f; ez = 0.0f; el2 = 1.0f; }
+    ex /= el2; ez /= el2;                                      // E = normalize(cross(Y, S)) (horizontal)
+    float nx = S1 * ez, ny = S2 * ex - S0 * ez, nz = -S1 * ex; // N = cross(S, E) (aponta pra cima)
+    float fl = starRand() < 0.5f ? -1.0f : 1.0f;
+    float psi = -(0.30f + 0.9f * starRand());                  // sempre descendo, diagonal (como na imagem de referencia)
+    float cp = std::cos(psi) * fl, sp = std::sin(psi);
+    s.S[0] = S0; s.S[1] = S1; s.S[2] = S2;
+    s.T[0] = ex * cp + nx * sp; s.T[1] = ny * sp; s.T[2] = ez * cp + nz * sp;
+    s.sweep = 0.7f + 0.6f * starRand(); s.dur = 1.1f + 0.9f * starRand();
+}
+static void starsStep(float dt) {
+    starsEnsureInit();
+    int n = std::clamp(FR_STAR_N, 0, FR_STAR_MAX);
+    auto sm = [](float a, float b, float x) { float t = std::clamp((x - a) / (b - a), 0.0f, 1.0f); return t * t * (3.0f - 2.0f * t); };
+    for (int i = 0; i < FR_STAR_MAX; i++) {
+        StarSlot& s = g_star[i]; float* A = g_starA + i * 4; float* B = g_starB + i * 4; float* C = g_starC + i * 4; float* D = g_starD + i * 4;
+        if (i >= n || g_spaceVis <= 0.002f) { s.on = false; s.wait = starRand() * 3.0f; A[3] = 2.0f; continue; }
+        if (!s.on) {
+            s.wait -= dt;
+            if (s.wait > 0.0f) { A[3] = 2.0f; continue; }
+            starSpawn(s); s.on = true; s.t = 0.0f;
+        } else {
+            s.t += dt;
+            if (s.t >= s.dur) { s.on = false; s.wait = 0.4f + starRand() * 3.5f; A[3] = 2.0f; continue; }
+        }
+        float p = s.t / s.dur, th = s.sweep * p;
+        float L = 0.10f + 0.22f * sm(0.0f, 0.30f, p);
+        float fade = sm(0.0f, 0.12f, p) * (1.0f - sm(0.65f, 1.0f, p));
+        float c = std::cos(th), sn = std::sin(th);
+        A[0] = s.S[0] * c + s.T[0] * sn; A[1] = s.S[1] * c + s.T[1] * sn; A[2] = s.S[2] * c + s.T[2] * sn; A[3] = std::cos(L + 0.03f);
+        B[0] = s.S[0]; B[1] = s.S[1]; B[2] = s.S[2]; B[3] = th;
+        C[0] = s.T[0]; C[1] = s.T[1]; C[2] = s.T[2]; C[3] = L;
+        D[0] = s.S[1] * s.T[2] - s.S[2] * s.T[1]; D[1] = s.S[2] * s.T[0] - s.S[0] * s.T[2]; D[2] = s.S[0] * s.T[1] - s.S[1] * s.T[0]; D[3] = fade;
+    }
+}
+
+static void runPass(GLint w, GLint h, GLuint depthTex, bool fillOK, GLint rtW = 0, GLint rtH = 0, int ovl = 0) {   // v2.10.0: ovl 4/5 = god rays (geracao/composicao), ovl 3 = respingos de chuva, 1 = passe so do buraco negro, 2 = passe do ceu espacial + estrelas cadentes (resolucao cheia, blend dst*T + R)   // v2.7.0: rtW > 0 = desenha no alvo de resolucao reduzida
+    glUseProgram(g_prog); glBindVertexArray(g_vao);
+    bindInputs(depthTex);
+    glActiveTexture(GL_TEXTURE4); glBindTexture(GL_TEXTURE_2D, fillOK ? g_fillTex : 0); glBindSampler(4, g_sampLin);
+    glUniform1i(L.fill, 4); glUniform2f(L.fillOn, fillOK ? 1.0f : 0.0f, 0.0f);
+    setCommonUniforms(L, w, h);
+    glUniform1i(L.sky, 2); glUniform1i(L.upTex, 3);
+    glUniform4f(L.params, FR_STRENGTH, FR_STEP_LEN, FR_THICKNESS, FR_FLOOR_COS);
+    glUniform3f(L.params2, (float)FR_STEPS, FR_DEBUG_TINT, (float)FR_DEBUG_MODE);
+    glUniform3f(L.params3, FR_F0, FR_SKY_STRENGTH, (float)FR_PLANAR_PX);
+    bool probeActive = g_probeOK && g_haveView && FR_PROBE_MIX > 0.0f;
+    glUniform4f(L.leafT, FR_LEAF_TOL, FR_LEAF_HOLE, FR_ENV_MIX, probeActive ? 0.0f : FR_EDGE_MIX);   // a borda estica listras; o probe a substitui
+    if (L.fresPow >= 0) glUniform1f(L.fresPow, FR_FRES_POW);
+    if (L.rtMode >= 0) glUniform3f(L.rtMode, rtW > 0 ? 1.0f : 0.0f, (float)rtW, (float)rtH);
+    if (L.maxDist >= 0) glUniform1f(L.maxDist, FR_MAX_DIST);
+    if (L.dim >= 0) glUniform4f(L.dim, g_dimVis, std::fmod(cloudTimeSec(), 3600.0f), g_endVis, (float)ovl);   // v2.8.0: sol/nuvens por dimensao
+    if (L.water >= 0) glUniform4f(L.water, FR_WATER, FR_WATER_CLEAR, FR_WATER_TINT, FR_WATER_FRES);
+    if (L.sun >= 0)  glUniform4f(L.sun, FR_SUN_BRIGHT, FR_SUN_SIZE, FR_SUN_AZ, FR_SUN_EL);
+    if (L.sun2 >= 0) glUniform4f(L.sun2, FR_SUN_WATER, FR_SUN_GROUND, (float)FR_SUN_NIGHT, (g_sunTrkOK && FR_SUN_FOLLOW) ? 1.0f : 0.0f);
+    if (L.sunAxis >= 0) glUniform1f(L.sunAxis, FR_SUN_AXIS);
+    if (L.bh >= 0) glUniform4f(L.bh, FR_BH_BRIGHT, FR_BH_SIZE, FR_BH_AZ, FR_BH_EL);   // v2.9.0
+    if (L.endU >= 0) glUniform4f(L.endU, FR_BH_REFL, (g_spBaked ? FR_SPACE_STR : 0.0f) * g_spaceVis, (float)std::clamp(FR_STAR_N, 0, 10), FR_STAR_BRIGHT * g_spaceVis);   // v2.10.0
+    if (L.godU >= 0) glUniform4f(L.godU, FR_GOD_STR, (float)std::clamp(FR_GOD_TAPS, 4, 48), 0.92f, 0.95f);   // v2.12.0 (alcance 92% do caminho ate o sol, decaimento 0,95 por passo)
+    if (ovl == 5 && g_grTex && L.godTex >= 0) {   // v2.12.0: alvo dos god rays (unidade 12, amostrador bilinear)
+        glActiveTexture(GL_TEXTURE12); glBindTexture(GL_TEXTURE_2D, g_grTex); glBindSampler(12, g_sampLin);
+        glUniform1i(L.godTex, 12);
+    }
+    if (L.rainU >= 0) glUniform4f(L.rainU, FR_RAIN_MODE > 0 ? FR_RAIN_STR : 0.0f, (float)FR_RAIN_MODE, g_rainVis, 0.0f);   // v2.11.0
+    if (ovl == 2 && g_spBaked && L.spaceTex >= 0) {   // v2.11.2: nebulosa assada (unidade 11, sem sampler de objeto: usa os parametros da propria textura)
+        glActiveTexture(GL_TEXTURE11); glBindTexture(GL_TEXTURE_2D, g_spTex); glBindSampler(11, 0);
+        glUniform1i(L.spaceTex, 11);
+    }
+    if (ovl == 2) {   // v2.10.0: arcos das estrelas cadentes (a CPU os atualiza em dimStep)
+        starsEnsureInit();
+        if (L.starA >= 0) glUniform4fv(L.starA, FR_STAR_MAX, g_starA);
+        if (L.starB >= 0) glUniform4fv(L.starB, FR_STAR_MAX, g_starB);
+        if (L.starC >= 0) glUniform4fv(L.starC, FR_STAR_MAX, g_starC);
+        if (L.starD >= 0) glUniform4fv(L.starD, FR_STAR_MAX, g_starD);
+    }
+    glActiveTexture(GL_TEXTURE8); glBindTexture(GL_TEXTURE_2D, g_skyFillOK ? g_skyFillTex : g_skyTex); glBindSampler(8, g_sampNear);   // v2.6.1
+    if (L.skyFill >= 0) glUniform1i(L.skyFill, 8);
+    glActiveTexture(GL_TEXTURE7); glBindTexture(GL_TEXTURE_2D, g_sunTrkOK ? g_sunTex[g_sunIdx] : 0); glBindSampler(7, g_sampNear);
+    if (L.sunTex >= 0) glUniform1i(L.sunTex, 7);
+    if (g_probeOK) {
+        glActiveTexture(GL_TEXTURE5); glBindTexture(GL_TEXTURE_2D, g_probeTex); glBindSampler(5, g_sampWrap);
+        if (L.probe >= 0) glUniform1i(L.probe, 5);
+        if (L.rot >= 0) glUniformMatrix3fv(L.rot, 1, GL_TRUE, g_R);
+        if (L.probeOn >= 0) glUniform2f(L.probeOn, (g_haveView && FR_PROBE_MIX > 0.0f) ? 1.0f : 0.0f, FR_PROBE_MIX);
+    }
+    if (L.cloudA >= 0) {                                    // nuvens (v2.5.0: o passe principal so le o cache da cupula; as contas estao no kCloudFS)
+        bool cl = g_cloudOK && g_noiseTex && FR_CLOUD_LAYERS > 0;
+        static bool logged = false;
+        if (!logged) { logged = true; LOGI("nuvens (cache %dx%d): passos=%d ruido=%u cache_ok=%d probe_ativo=%d", CLOUD_TEX, CLOUD_TEX, FR_CLOUD_LAYERS, g_noiseTex, (int)g_cloudOK, (int)probeActive); }
+        glActiveTexture(GL_TEXTURE6); glBindTexture(GL_TEXTURE_2D, cl ? g_cloudTex : 0); glBindSampler(6, g_sampLin);
+        if (L.cloudTex >= 0) glUniform1i(L.cloudTex, 6);
+        glActiveTexture(GL_TEXTURE9); glBindTexture(GL_TEXTURE_2D, cl ? g_cloudTexO : 0); glBindSampler(9, g_sampLin);   // v2.8.2: geracao anterior
+        if (L.cloudTexO >= 0) glUniform1i(L.cloudTexO, 9);
+        if (L.cloudMix >= 0) glUniform1f(L.cloudMix, std::clamp((cloudTimeSec() - g_swapT) / g_swapPeriod, 0.0f, 1.0f));   // rampa 0->1 ate a proxima troca
+        glUniform4f(L.cloudA, cl ? (float)FR_CLOUD_LAYERS : 0.0f, FR_CLOUD_DENS, FR_CLOUD_SCALE, FR_CLOUD_SPEED);
+        if (L.cloudB >= 0) glUniform4f(L.cloudB, FR_CLOUD_BRIGHT, 0.0f, FR_CLOUD_SKY, (float)FR_CLOUD_OCT);
+    }
+    if (rtW > 0) glViewport(0, 0, rtW, rtH); else glViewport(0, 0, w, h);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    if (ovl) { glEnable(GL_BLEND); glBlendEquation(GL_FUNC_ADD); glBlendFuncSeparate(GL_ONE, GL_SRC_ALPHA, GL_ZERO, GL_ONE); }   // v2.9.1: dst*T + R
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+    if (ovl) glDisable(GL_BLEND);
+}
+
+// ---------- v2.7.0: reflexo em resolucao reduzida ----------
+// alvo (RGBA8, ou RGBA16F se a cena for HDR): rgb = cor do reflexo pre-multiplicada, a = opacidade. Se nao der pra criar, volta pro caminho de resolucao cheia.
+static bool ensureRT(GLint rw, GLint rh, GLint fmt) {
+    if (g_rtState < 0) return false;
+    if (g_rtTex && g_rtW == rw && g_rtH == rh && g_rtFmt == fmt) return true;
+    if (g_rtTex) { glDeleteTextures(1, &g_rtTex); g_rtTex = 0; }
+    if (!g_rtFbo) glGenFramebuffers(1, &g_rtFbo);
+    glGenTextures(1, &g_rtTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_rtTex);
+    glTexStorage2D(GL_TEXTURE_2D, 1, fmt, rw, rh);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_rtFbo);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_rtTex, 0);
+    GLenum st = glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER);
+    if (st != GL_FRAMEBUFFER_COMPLETE) { LOGI("reflexo em resolucao reduzida desligado: FBO %dx%d fmt=0x%x incompleto (0x%x)", rw, rh, fmt, st); g_rtState = -1; return false; }
+    g_rtW = rw; g_rtH = rh; g_rtFmt = fmt; g_rtState = 1;
+    LOGI("reflexo em resolucao reduzida: alvo %dx%d (escala %.2f) fmt=0x%x", rw, rh, FR_RES_SCALE, fmt);
+    return true;
+}
+// composicao em resolucao cheia: lê a copia da cena, a profundidade e o alvo do reflexo; escreve so onde ha reflexo (o resto fica como esta)
+static void runComposite(GLint w, GLint h, GLuint depthTex, GLint rw, GLint rh) {
+    glUseProgram(g_compProg); glBindVertexArray(g_vao);
+    glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_copyTex); glBindSampler(0, g_sampNear);
+    glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, depthTex);  glBindSampler(1, g_sampNear);
+    glActiveTexture(GL_TEXTURE4); glBindTexture(GL_TEXTURE_2D, g_rtTex);   glBindSampler(4, g_sampNear);
+    setCommonUniforms(LK, w, h);
+    if (LK.rtex >= 0)   glUniform1i(LK.rtex, 4);
+    if (LK.rtSize >= 0) glUniform2f(LK.rtSize, (float)rw, (float)rh);
+    if (LK.water >= 0)  glUniform4f(LK.water, FR_WATER, FR_WATER_CLEAR, FR_WATER_TINT, FR_WATER_FRES);
+    glViewport(0, 0, w, h);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+}
+
+// ---------- v2.8.0: sol e nuvens por dimensao (Overworld x Nether/End) ----------
+static double nowSec() { timespec tn; clock_gettime(CLOCK_MONOTONIC, &tn); return tn.tv_sec + tn.tv_nsec * 1e-9; }
+static const char* dimStateName(int st) { return st == DS_OVERWORLD ? "Overworld(confirmado)" : (st == DS_OTHER ? "Nether/End" : "Overworld(assumido)"); }
+static void dimSetState(int ns, const char* why, bool end = false) {
+    if (ns != DS_OTHER) g_dimEnd = false; else if (end) g_dimEnd = true;   // v2.9.0: lembra se o estado Nether/End veio de evidencia de End
+    if (ns == g_dimState) return;
+    LOGI("dim: %s -> %s  motivo: %s", dimStateName(g_dimState), dimStateName(ns), why);
+    g_dimState = ns;
+}
+// volta a LUT do ceu (azul padrao, confianca 0) e a LUT preenchida: o que foi aprendido na dimensao anterior nao vale na nova
+static void resetSkyLut() {
+    if (!g_skyTex) return;
+    unsigned char lut[SKY_BINS * 8];
+    for (int i = 0; i < SKY_BINS; i++) {
+        float t = (float)i / (SKY_BINS - 1);
+        lut[i*4+0] = (unsigned char)((0.62f + (0.42f - 0.62f) * t) * 255.f);
+        lut[i*4+1] = (unsigned char)((0.78f + (0.60f - 0.78f) * t) * 255.f);
+        lut[i*4+2] = 255; lut[i*4+3] = 0;
+    }
+    memcpy(lut + SKY_BINS * 4, lut, SKY_BINS * 4);
+    glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_skyTex);
+    glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, SKY_BINS, 2, GL_RGBA, GL_UNSIGNED_BYTE, lut);
+    if (g_skyFillTex) {
+        unsigned char z[SKY_BINS * 4] = {};
+        glBindTexture(GL_TEXTURE_2D, g_skyFillTex);
+        glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, SKY_BINS, 1, GL_RGBA, GL_UNSIGNED_BYTE, z);
+    }
+}
+static void resetProbe() {
+    if (!g_probeOK || !g_probeTex) return;
+    static unsigned char pr[PROBE_W * PROBE_H * 4];
+    for (int i = 0; i < PROBE_W * PROBE_H; i++) { pr[i*4+0] = 150; pr[i*4+1] = 190; pr[i*4+2] = 255; pr[i*4+3] = 0; }
+    glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_probeTex);
+    glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, PROBE_W, PROBE_H, GL_RGBA, GL_UNSIGNED_BYTE, pr);
+}
+static void resetSunTracker() {
+    if (!g_sunTrkOK) return;
+    float z4[4] = { 0.0f, 0.0f, 0.0f, 0.0f };
+    for (int k = 0; k < 2; k++) {
+        glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_sunTex[k]);
+        glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, 1, 1, GL_RGBA, GL_FLOAT, z4);
+    }
+    g_sunLast = -1.0;
+}
+// a cena 3D voltou depois de uma tela de carregamento (gap = segundos sem cena; 1e9 = primeira da sessao)
+static void onWorldLoad(double gap) {
+    bool known = g_lastSceneT >= 0.0;
+    bool memOk = known && g_dimMem != 0 && gap < FR_DIM_MEM_SEC;
+    const char* rule;
+    if (memOk && g_dimMem == 2)      { rule = "dimensao anterior era Nether/End -> agora Overworld (fade rapido)"; g_dimFadeIn = 1.0f; }
+    else if (memOk && g_dimMem == 1) { rule = "estava mostrando ha < 5 min -> retoma, com fade lento"; g_dimFadeIn = 3.5f; }
+    else                             { rule = known ? "memoria expirada -> assume Overworld, fade lento" : "primeira cena da sessao -> assume Overworld, fade lento"; g_dimFadeIn = 3.5f; }
+    LOGI("dim: tela de carregamento detectada (%.1f s sem cena; memoria=%d). Regra: %s. Reset do ceu aprendido/probe.", known ? gap : -1.0, g_dimMem, rule);
+    g_dimState = DS_ASSUMED; g_dimVis = 0.0f; g_dimLastT = -1.0; g_dimEnd = false; g_endVis = 0.0f; g_spaceVis = 0.0f; g_rainScore = 0.0f; g_rainOn = false; g_rainVis = 0.0f;
+    g_brightN = g_voidN = g_netherN = g_dayContraN = 0;
+    resetSkyLut(); resetProbe(); g_cloudDirty = true;
+    if (memOk) g_sunCatchUp = true; else resetSunTracker();   // relogio do mundo continua rodando durante o carregamento; sessao nova = sol precisa travar de novo
+    g_evPending = false;
+}
+static void runEvidence(GLint w, GLint h, GLuint depthTex) {
+    glUseProgram(g_evProg); glBindVertexArray(g_vao);
+    bindInputs(depthTex);
+    setCommonUniforms(LE, w, h); glUniform1i(LE.upTex, 3);
+    glActiveTexture(GL_TEXTURE7); glBindTexture(GL_TEXTURE_2D, g_sunTrkOK ? g_sunTex[g_sunIdx] : 0); glBindSampler(7, g_sampNear);
+    if (LE.sunTex >= 0) glUniform1i(LE.sunTex, 7);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_evFbo);
+    glViewport(0, 0, 2, 1);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+}
+// leitura ASSINCRONA (PBO): pede agora, le alguns quadros depois (sem esperar a GPU)
+static void issueEvidenceRead() {
+    GLint oldPack = 0; glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &oldPack);
+    glBindFramebuffer(GL_READ_FRAMEBUFFER, g_evFbo);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, g_evPbo);
+    glReadPixels(0, 0, 2, 1, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, (GLuint)oldPack);
+}
+static bool readEvidence(unsigned char* out) {
+    GLint oldPack = 0; glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &oldPack);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, g_evPbo);
+    const void* mp = glMapBufferRange(GL_PIXEL_PACK_BUFFER, 0, 8, GL_MAP_READ_BIT);
+    bool ok = (mp != nullptr);
+    if (ok) { memcpy(out, mp, 8); glUnmapBuffer(GL_PIXEL_PACK_BUFFER); }
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, (GLuint)oldPack);
+    return ok;
+}
+// v2.11.2: assa a nebulosa em 4 faixas (1 faixa por chamada) - chamar de dimStep quando o skybox esta ligado
+static void spaceBakeStep() {
+    if (g_spBaked || g_spFail) return;
+    if (!g_spProg) {
+        g_spProg = linkProg(compile(GL_VERTEX_SHADER, kHdr, kUpVS, ""), compile(GL_FRAGMENT_SHADER, kHdr, kSpaceFns, kSpBakeFS));
+        if (g_spProg) {
+            glGenTextures(1, &g_spTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_spTex);
+            glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, 1024, 512);
+            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR); glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+            glGenFramebuffers(1, &g_spFbo); glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_spFbo);
+            glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_spTex, 0);
+            if (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) g_spProg = 0;
+        }
+        if (!g_spProg) { g_spFail = true; LOGI("skybox: nebulosa assada indisponivel (shader/FBO); skybox desligado (estrelas e cadentes continuam)"); return; }
+    }
+    glUseProgram(g_spProg); glBindVertexArray(g_vao);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_spFbo);
+    glViewport(0, 0, 1024, 512);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glEnable(GL_SCISSOR_TEST); glScissor(0, g_spBand * 128, 1024, 128);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+    glDisable(GL_SCISSOR_TEST);
+    if (++g_spBand >= 4) { g_spBaked = true; LOGI("skybox: nebulosa assada (1024x512)"); }
+}
+// ---------- v2.11.1: evidencia de chuva (tracos finos no ceu) ----------
+static void runRainEvidence(GLint w, GLint h, GLuint depthTex) {
+    glUseProgram(g_rnProg); glBindVertexArray(g_vao);
+    bindInputs(depthTex);
+    setCommonUniforms(LR, w, h); glUniform1i(LR.upTex, 3);
+    if (g_rnSeedLoc >= 0) glUniform1f(g_rnSeedLoc, (float)(g_evTick % 997));
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_rnFbo);
+    glViewport(0, 0, RN_W, RN_H);
+    glDisable(GL_BLEND); glDisable(GL_DEPTH_TEST); glDisable(GL_CULL_FACE); glDisable(GL_SCISSOR_TEST); glDisable(GL_STENCIL_TEST);
+    glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    glDrawArrays(GL_TRIANGLES, 0, 3);
+}
+static void issueRainRead() {
+    GLint oldPack = 0; glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &oldPack);
+    glBindFramebuffer(GL_READ_FRAMEBUFFER, g_rnFbo);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, g_rnPbo);
+    glReadPixels(0, 0, RN_W, RN_H, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, (GLuint)oldPack);
+}
+static void rainEvidence() {   // le o alvo e atualiza placar/estado
+    GLint oldPack = 0; glGetIntegerv(GL_PIXEL_PACK_BUFFER_BINDING, &oldPack);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, g_rnPbo);
+    const unsigned char* mp = (const unsigned char*)glMapBufferRange(GL_PIXEL_PACK_BUFFER, 0, RN_W * RN_H * 4, GL_MAP_READ_BIT);
+    int hits = 0, tested = 0;
+    if (mp) { for (int i = 0; i < RN_W * RN_H; i++) { hits += mp[i * 4]; tested += mp[i * 4 + 1]; } glUnmapBuffer(GL_PIXEL_PACK_BUFFER); }
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, (GLuint)oldPack);
+    if (!mp) return;
+    float thrOn = 12.0f * 50.0f / (float)std::clamp(FR_RAIN_SENS, 1, 100), thrOff = 0.4f * thrOn;
+    if (tested >= 800) {                                       // ceu visivel o bastante; senao mantem o estado (olhando pro chao)
+        g_rainScore = g_rainScore * 0.9f + (float)hits;
+        if (!g_rainOn && g_rainScore >= thrOn) g_rainOn = true;
+        else if (g_rainOn && g_rainScore <= thrOff) g_rainOn = false;
+    }
+    if ((g_rnLogN++ % 40) == 0) LOGI("chuva: amostras de ceu=%d tracos=%d placar=%.1f (liga>=%.1f desliga<=%.1f) estado=%d fade=%.2f", tested, hits, g_rainScore, thrOn, thrOff, (int)g_rainOn, g_rainVis);
+}
+static void dimEvidence(const unsigned char* b) {
+    g_skyFrac = b[7] / 255.0f;   // v2.11.2: pixel 1, alfa = amostras de ceu / 48
+    float nBelow = b[0] * (48.0f / 255.0f), nAbove = b[1] * (48.0f / 255.0f), lumA = b[2] / 255.0f;
+    bool dayPred = b[3] > 127;
+    float cr = b[4] / 255.0f, cg = b[5] / 255.0f, cb = b[6] / 255.0f, nSky = b[7] * (48.0f / 255.0f);
+    float lumAll = 0.2125f * cr + 0.7154f * cg + 0.0721f * cb;
+    bool haveAbove = nAbove >= 2.5f;                                      // >= 3 amostras de ceu acima do horizonte
+    bool bright    = haveAbove && lumA > 0.25f;                           // ceu claro: so existe no Overworld (de dia)
+    bool voidSeen  = nBelow >= 2.5f;                                      // ceu/vazio bem abaixo do horizonte: End (ou borda do mundo vista de muito alto)
+    bool redFog    = nSky >= 1.5f && lumAll < 0.25f && cr > 2.0f * cb && cr > 1.8f * cg && cr > 0.04f;   // fog vermelho do Nether (v2.8.7: mais exigente: o ceu avermelhado e escuro do por do sol passava como Nether)
+    bool dayDark   = dayPred && haveAbove && lumA < 0.10f;                // o relogio diz que e' dia e o ceu esta escuro: nao e' Overworld
+    if (bright) g_brightN = std::min(g_brightN + 1, 12); else if (haveAbove && lumA < 0.15f) g_brightN = 0;
+    g_voidN   = voidSeen ? std::min(g_voidN + 1, 12)   : std::max(g_voidN - 1, 0);
+    g_netherN = redFog   ? std::min(g_netherN + 1, 12) : std::max(g_netherN - 1, 0);
+    if (dayDark) g_dayContraN = std::min(g_dayContraN + 1, 12); else if (bright) g_dayContraN = 0;
+    if ((g_evLogN++ % 40) == 0)
+        LOGI("dim: estado=%s vis=%.2f  abaixo=%.0f acima=%.0f lumAcima=%.2f lumTodos=%.2f rgb=(%.2f,%.2f,%.2f) diaPrevisto=%d | claro=%d vazio=%d fogRed=%d diaEscuro=%d",
+             dimStateName(g_dimState), g_dimVis, nBelow, nAbove, lumA, lumAll, cr, cg, cb, (int)dayPred, g_brightN, g_voidN, g_netherN, g_dayContraN);
+    if (g_brightN >= 3) {                                                 // ceu claro: Overworld confirmado (valido ate o proximo carregamento)
+        g_voidN = g_netherN = g_dayContraN = 0;
+        dimSetState(DS_OVERWORLD, "ceu claro visto");
+    } else if (g_dimState != DS_OVERWORLD) {                              // assumido (ou ja Nether/End): evidencia normal
+        if (g_voidN >= 2)           dimSetState(DS_OTHER, "ceu/vazio abaixo do horizonte (End)", true);
+        else if (g_netherN >= 5)    dimSetState(DS_OTHER, "fog avermelhado (Nether)");
+        else if (g_dayContraN >= 3) dimSetState(DS_OTHER, "ceu escuro com sol previsto no alto");
+    } else {                                                              // confirmado: so cai com evidencia forte e duradoura (travessia sem tela de carregamento detectada)
+        if (g_dayContraN >= 6)                    dimSetState(DS_OTHER, "forte: ceu escuro com sol previsto no alto");
+        else if (g_netherN >= 12)                 dimSetState(DS_OTHER, "forte: fog avermelhado (Nether)");
+        else if (g_voidN >= 8 && g_brightN == 0)  dimSetState(DS_OTHER, "forte: vazio abaixo do horizonte sem ceu claro (End)", true);
+    }
+}
+// roda a cada cena: evidencia (async) + fade de g_dimVis
+static void dimStep(GLint w, GLint h, GLuint dtex, double now) {
+    float dt = g_dimLastT < 0.0 ? 0.0f : (float)std::min(now - g_dimLastT, 0.25);
+    g_dimLastT = now;
+    ++g_evTick;
+    if (g_evOK) {
+        if (g_evPending && g_evTick - g_evIssued >= 3) {
+            unsigned char b[8];
+            if (readEvidence(b)) dimEvidence(b);
+            g_evPending = false;
+        }
+        if (!g_evPending && (g_evTick % FR_EV_EVERY) == 0) {
+            runEvidence(w, h, dtex); issueEvidenceRead();
+            g_evPending = true; g_evIssued = g_evTick;
+        }
+    }
+    if (g_rnOK && FR_RAIN_MODE == 1) {   // v2.11.1: evidencia de chuva (mesma cadencia, quadros diferentes da evidencia de dimensao)
+        if (g_rnPending && g_evTick - g_rnIssued >= 3) { rainEvidence(); g_rnPending = false; }
+        if (!g_rnPending && (g_evTick % FR_EV_EVERY) == 3) {
+            runRainEvidence(w, h, dtex); issueRainRead();
+            g_rnPending = true; g_rnIssued = g_evTick;
+        }
+    }
+    g_dimMem = (g_dimState == DS_OTHER) ? 2 : 1;
+    {   // v2.9.0/2.10.0: fade do buraco negro e do ceu espacial (End; 2 s entrando, 0.8 s saindo). dim_mode 1 (sol sempre ligado) os desliga, a menos que bh_mode = 2 (teste)
+        bool endCond = (FR_BH_MODE == 2) || (FR_DIM_MODE != 1 && g_dimState == DS_OTHER && (FR_BH_MODE == 1 || g_dimEnd));
+        float tgtE = (endCond && FR_BH_BRIGHT > 0.0f) ? 1.0f : 0.0f;
+        float tgtF = (endCond && (FR_SPACE_STR > 0.0f || FR_STAR_N > 0)) ? 1.0f : 0.0f;
+        float sUp = 0.5f * dt, sDn = dt / 0.8f;
+        float dE = tgtE - g_endVis, sE = dE > 0.0f ? sUp : sDn;
+        g_endVis = std::fabs(dE) <= sE ? tgtE : g_endVis + (dE > 0.0f ? sE : -sE);
+        float dF = tgtF - g_spaceVis, sF = dF > 0.0f ? sUp : sDn;
+        g_spaceVis = std::fabs(dF) <= sF ? tgtF : g_spaceVis + (dF > 0.0f ? sF : -sF);
+        if (FR_SPACE_STR > 0.0f && g_spaceVis > 0.002f) spaceBakeStep();   // v2.11.2
+        starsStep(dt);   // v2.10.0
+        {   // v2.11.1: fade da chuva detectada (1 s subindo, 3 s descendo); fora do Overworld zera
+            float tgtR = (g_rainOn && FR_RAIN_MODE == 1 && g_dimState != DS_OTHER) ? 1.0f : 0.0f;
+            float dR = tgtR - g_rainVis, sR = dR > 0.0f ? dt : dt / 3.0f;
+            g_rainVis = std::fabs(dR) <= sR ? tgtR : g_rainVis + (dR > 0.0f ? sR : -sR);
+        }
+    }
+    if (FR_DIM_MODE == 1) { g_dimVis = 1.0f; return; }
+    if (FR_DIM_MODE == 2) { g_dimVis = 0.0f; return; }
+    float target = (g_dimState == DS_OTHER) ? 0.0f : 1.0f;
+    float rate = target > g_dimVis ? 1.0f / std::max(g_dimFadeIn, 0.1f) : 1.0f / 0.8f;
+    float d = target - g_dimVis, stp = rate * dt;
+    g_dimVis = std::fabs(d) <= stp ? target : g_dimVis + (d > 0.0f ? stp : -stp);
+}
+
+// ---------- reflexo genérico em qualquer framebuffer (0, textura ou renderbuffer) ----------
+struct Att { GLint type = 0, name = 0, w = 0, h = 0, fmt = 0; };
+
+// lê um anexo do GL_READ_FRAMEBUFFER atual (fb != 0)
+static bool queryAtt(GLenum att, Att& a) {
+    GLint type = 0, name = 0;
+    glGetFramebufferAttachmentParameteriv(GL_READ_FRAMEBUFFER, att, GL_FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE, &type);
+    if (type == GL_NONE) return false;
+    glGetFramebufferAttachmentParameteriv(GL_READ_FRAMEBUFFER, att, GL_FRAMEBUFFER_ATTACHMENT_OBJECT_NAME, &name);
+    a.type = type; a.name = name;
+    if (type == GL_TEXTURE) {
+        GLint level = 0;
+        glGetFramebufferAttachmentParameteriv(GL_READ_FRAMEBUFFER, att, GL_FRAMEBUFFER_ATTACHMENT_TEXTURE_LEVEL, &level);
+        if (level != 0) return false;
+        glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, name);
+        glGetTexLevelParameteriv(GL_TEXTURE_2D, 0, GL_TEXTURE_WIDTH, &a.w);
+        glGetTexLevelParameteriv(GL_TEXTURE_2D, 0, GL_TEXTURE_HEIGHT, &a.h);
+        glGetTexLevelParameteriv(GL_TEXTURE_2D, 0, GL_TEXTURE_INTERNAL_FORMAT, &a.fmt);
+    } else if (type == GL_RENDERBUFFER) {
+        GLint old = 0; glGetIntegerv(GL_RENDERBUFFER_BINDING, &old);
+        glBindRenderbuffer(GL_RENDERBUFFER, name);
+        glGetRenderbufferParameteriv(GL_RENDERBUFFER, GL_RENDERBUFFER_WIDTH, &a.w);
+        glGetRenderbufferParameteriv(GL_RENDERBUFFER, GL_RENDERBUFFER_HEIGHT, &a.h);
+        glGetRenderbufferParameteriv(GL_RENDERBUFFER, GL_RENDERBUFFER_INTERNAL_FORMAT, &a.fmt);
+        glBindRenderbuffer(GL_RENDERBUFFER, old);
+    } else return false;
+    return a.w > 0 && a.h > 0;
+}
+
+static GLenum normDepthFmt(GLint f, bool& combined) {
+    combined = false;
+    switch (f) {
+        case GL_DEPTH24_STENCIL8: case GL_DEPTH32F_STENCIL8: combined = true; return (GLenum)f;
+        case GL_DEPTH_STENCIL: combined = true; return GL_DEPTH24_STENCIL8;
+        case GL_DEPTH_COMPONENT16: case GL_DEPTH_COMPONENT24: case GL_DEPTH_COMPONENT32F: return (GLenum)f;
+        case GL_DEPTH_COMPONENT: return GL_DEPTH_COMPONENT24;
+    }
+    return 0;
+}
+
+static GLuint g_depthTex; static GLint g_dW, g_dH; static GLenum g_dFmt;
+static int g_rfLogs = 0;
+
+
+// v2.12.0: god rays = geracao (alvo pequeno, limpo) + composicao aditiva no FBO de saida que ja esta ligado
+static bool ensureGodRT(int gw, int gh) {
+    if (g_grTex && g_grW == gw && g_grH == gh) return true;
+    if (!g_grFbo) glGenFramebuffers(1, &g_grFbo);
+    if (g_grTex) { glDeleteTextures(1, &g_grTex); g_grTex = 0; }
+    glGenTextures(1, &g_grTex); glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, g_grTex);
+    glTexStorage2D(GL_TEXTURE_2D, 1, GL_RGBA8, gw, gh);
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_grFbo);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_grTex, 0);
+    bool ok = glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) == GL_FRAMEBUFFER_COMPLETE;
+    g_grW = gw; g_grH = gh;
+    if (!ok) { g_grFail = true; LOGI("god rays: FBO %dx%d incompleto; desligado", gw, gh); }
+    else LOGI("god rays: alvo %dx%d", gw, gh);
+    return ok;
+}
+static void runGodRays(GLint w, GLint h, GLuint depthTex, bool fillOK) {
+    const float sc = std::clamp(FR_GOD_RES, 0.10f, 0.50f);
+    const int gw = std::max(32, (int)std::ceil((float)w * sc)), gh = std::max(18, (int)std::ceil((float)h * sc));
+    GLint prevFb = 0; glGetIntegerv(GL_DRAW_FRAMEBUFFER_BINDING, &prevFb);
+    if (!ensureGodRT(gw, gh)) { glBindFramebuffer(GL_DRAW_FRAMEBUFFER, (GLuint)prevFb); return; }
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_grFbo);
+    glDisable(GL_SCISSOR_TEST); glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+    static const GLfloat kZ[4] = { 0.0f, 0.0f, 0.0f, 0.0f };
+    glClearBufferfv(GL_COLOR, 0, kZ);
+    runPass(w, h, depthTex, fillOK, gw, gh, 4);                 // geracao
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, (GLuint)prevFb);
+    runPass(w, h, depthTex, fillOK, 0, 0, 5);                   // composicao (resolucao cheia, aditiva)
+}
+static bool reflectInner(GLuint fb, GLint sw, GLint sh, const char* why) {
+    {   // v2.8.0: a cena 3D voltou depois de uma pausa longa (tela de carregamento = troca de mundo/dimensao)?
+        const double tnow = nowSec();
+        if (!g_gapHandled && (g_lastSceneT < 0.0 || tnow - g_lastSceneT > (double)FR_DIM_GAP)) {
+            g_gapHandled = true;
+            onWorldLoad(g_lastSceneT < 0.0 ? 1.0e9 : tnow - g_lastSceneT);
+        }
+    }
+    glBindFramebuffer(GL_READ_FRAMEBUFFER, fb);
+    Att col, dep; GLint w = 0, h = 0; GLenum dfmt = 0; bool combined = false; GLuint depthSrc = 0;
+    if (fb == 0) {
+        GLint ds = 0, ss = 0;
+        glGetFramebufferAttachmentParameteriv(GL_READ_FRAMEBUFFER, GL_DEPTH, GL_FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE, &ds);
+        glGetFramebufferAttachmentParameteriv(GL_READ_FRAMEBUFFER, GL_STENCIL, GL_FRAMEBUFFER_ATTACHMENT_STENCIL_SIZE, &ss);
+        if (ds <= 0) { if (g_rfLogs++ < 12) LOGI("[%s] FBO 0 sem profundidade (ds=%d ss=%d)", why, ds, ss); return false; }
+        w = sw; h = sh; col.fmt = GL_RGBA8;
+        if (ds >= 24 && ss > 0) { dfmt = GL_DEPTH24_STENCIL8; combined = true; }
+        else if (ds >= 32) dfmt = GL_DEPTH_COMPONENT32F;
+        else if (ds >= 24) dfmt = GL_DEPTH_COMPONENT24;
+        else dfmt = GL_DEPTH_COMPONENT16;
+    } else {
+        bool hc = queryAtt(GL_COLOR_ATTACHMENT0, col);
+        bool hd = queryAtt(GL_DEPTH_ATTACHMENT, dep) || queryAtt(GL_DEPTH_STENCIL_ATTACHMENT, dep);
+        if (!hc || !hd) { if (g_rfLogs++ < 12) LOGI("[%s] fbo %u ignorado: cor=%d prof=%d", why, fb, (int)hc, (int)hd); return false; }
+        w = col.w; h = col.h;
+        if (dep.w != w || dep.h != h) { if (g_rfLogs++ < 12) LOGI("[%s] fbo %u tamanhos diferentes cor=%dx%d prof=%dx%d", why, fb, w, h, dep.w, dep.h); return false; }
+        if (w * 2 < sw) return false;   // passe pequeno demais (sombra, minimapa...), não é a cena principal
+        dfmt = normDepthFmt(dep.fmt, combined);
+        if (!dfmt) { if (g_rfLogs++ < 12) LOGI("[%s] formato de profundidade 0x%x nao suportado", why, dep.fmt); return false; }
+        if (dep.type == GL_TEXTURE) depthSrc = (GLuint)dep.name;
+    }
+    GLint cf = GL_RGBA8;
+    if (col.fmt == GL_RGBA16F || col.fmt == GL_R11F_G11F_B10F || col.fmt == GL_RGB16F || col.fmt == GL_RGBA32F || col.fmt == GL_RGB32F) cf = GL_RGBA16F;
+    ensureColorCopy(w, h, cf);
+
+    if (!depthSrc && (!g_depthTex || g_dW != w || g_dH != h || g_dFmt != dfmt)) {
+        if (g_depthTex) glDeleteTextures(1, &g_depthTex);
+        glGenTextures(1, &g_depthTex); glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, g_depthTex);
+        glTexStorage2D(GL_TEXTURE_2D, 1, dfmt, w, h);
+        g_dW = w; g_dH = h; g_dFmt = dfmt;
+    }
+    // copia cor (+ profundidade, quando ela não é uma textura que já dá pra amostrar direto)
+    glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_copyFbo);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, g_copyTex, 0);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_DEPTH_ATTACHMENT, GL_TEXTURE_2D, 0, 0);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_STENCIL_ATTACHMENT, GL_TEXTURE_2D, 0, 0);
+    glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_DEPTH_STENCIL_ATTACHMENT, GL_TEXTURE_2D, 0, 0);
+    GLbitfield mask = GL_COLOR_BUFFER_BIT;
+    if (!depthSrc) {
+        glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, combined ? GL_DEPTH_STENCIL_ATTACHMENT : GL_DEPTH_ATTACHMENT, GL_TEXTURE_2D, g_depthTex, 0);
+        mask |= GL_DEPTH_BUFFER_BIT;
+    }
+    glDisable(GL_SCISSOR_TEST);
+    while (glGetError() != GL_NO_ERROR) {}
+    glBlitFramebuffer(0, 0, w, h, 0, 0, w, h, mask, GL_NEAREST);
+    GLenum err = glGetError();
+    GLenum st = glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER);
+    bool good = (err == GL_NO_ERROR && st == GL_FRAMEBUFFER_COMPLETE);
+    if (g_rfLogs++ < 12)
+        LOGI("[%s] fb=%u %dx%d (tela %dx%d) corFmt=0x%x profFmt=0x%x profTex=%u blitErr=0x%x fboSt=0x%x draws=%d",
+             why, fb, w, h, sw, sh, col.fmt, dfmt, depthSrc, err, st, g_cur->draws);
+    if (!good) return false;
+
+    updateUp(w, h, depthSrc ? depthSrc : g_depthTex);
+    dimStep(w, h, depthSrc ? depthSrc : g_depthTex, nowSec());   // v2.8.0
+    {   // v2.7.0: aprendizado ALTERNADO (cada passe roda na mesma taxa de antes, mas em quadros diferentes: sem pico de frame time)
+        const GLuint dtex = depthSrc ? depthSrc : g_depthTex;
+        const int lt = g_learnTick++;
+        if ((lt & 1) == 0) { updateSky(w, h, dtex, (float)FR_LEARN_EVERY); updateSkyFill(); }   // quadros pares: ceu (LUT) + LUT preenchida
+        else               { updateProbe(w, h, dtex, (float)FR_LEARN_EVERY); }                    // quadros impares: probe por direcao
+        if ((lt & 3) == 3) updateSunTrack(w, h, dtex);                                            // 1 a cada 4 quadros, no quadro do probe
+    }
+    bool fillOK = updateFill(w, h, depthSrc ? depthSrc : g_depthTex);
+    updateCloudCache();
+
+    // v2.7.0: reflexo em resolucao reduzida. 1o o passe principal no alvo (limpo em vez de carregado), depois a composicao em resolucao cheia (mais abaixo).
+    bool half = false; GLint rw = 0, rh = 0;
+    if (FR_DEBUG_MODE == 0 && FR_RES_SCALE < 0.97f && g_compProg && g_rtState >= 0) {
+        rw = std::max(1, (int)std::ceil((float)w * FR_RES_SCALE)); rh = std::max(1, (int)std::ceil((float)h * FR_RES_SCALE));
+        half = ensureRT(rw, rh, cf);
+        if (half) {
+            glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_rtFbo);
+            glDisable(GL_SCISSOR_TEST); glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+            static const GLfloat kZero4[4] = { 0.0f, 0.0f, 0.0f, 0.0f };
+            glClearBufferfv(GL_COLOR, 0, kZero4);
+            runPass(w, h, depthSrc ? depthSrc : g_depthTex, fillOK, rw, rh);
+        }
+    }
+
+    // saída
+    if (fb == 0) {
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, 0);
+    } else {
+        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, g_outFbo);
+        if (col.type == GL_TEXTURE) glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, (GLuint)col.name, 0);
+        else glFramebufferRenderbuffer(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_RENDERBUFFER, (GLuint)col.name);
+        if (glCheckFramebufferStatus(GL_DRAW_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) {
+            if (g_rfLogs++ < 12) LOGI("[%s] FBO de saída incompleto", why);
+            return false;
+        }
+    }
+    if (half) runComposite(w, h, depthSrc ? depthSrc : g_depthTex, rw, rh);
+    else runPass(w, h, depthSrc ? depthSrc : g_depthTex, fillOK);
+    if (FR_GOD_STR > 0.0f && !g_grFail && FR_SUN_BRIGHT > 0.0f && g_dimVis > 0.01f && g_skyFrac > 0.0f && g_probeOK && g_haveView)   // v2.12.0: god rays
+        runGodRays(w, h, depthSrc ? depthSrc : g_depthTex, fillOK);
+    if ((FR_SPACE_STR > 0.0f || FR_STAR_N > 0) && g_spaceVis > 0.002f && g_skyFrac > 0.0f && g_probeOK && g_haveView)   // v2.10.0: skybox de espaco + estrelas cadentes do End (resolucao cheia)
+        runPass(w, h, depthSrc ? depthSrc : g_depthTex, fillOK, 0, 0, 2);
+    if (FR_RAIN_MODE > 0 && FR_RAIN_STR > 0.0f && (FR_RAIN_MODE == 2 || g_rainVis > 0.01f) && g_dimVis > 0.01f && g_skyFrac < 0.98f && g_probeOK && g_haveView)   // v2.11.0: respingos de chuva no chao (Overworld)
+        runPass(w, h, depthSrc ? depthSrc : g_depthTex, fillOK, 0, 0, 3);
+    if (FR_BH_BRIGHT > 0.0f && g_endVis > 0.002f && g_probeOK && g_haveView)   // buraco negro SEMPRE no passe proprio (resolucao cheia; fica por cima da neblina)
+        runPass(w, h, depthSrc ? depthSrc : g_depthTex, fillOK, 0, 0, 1);
+    if (fb != 0) {
+        if (col.type == GL_TEXTURE) glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, 0, 0);
+        else glFramebufferRenderbuffer(GL_DRAW_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_RENDERBUFFER, 0);
+    }
+    return true;
+}
+
+// chamar sempre com g_inside = true
+static bool reflectFb(GLuint fb, const char* why) {
+    if (!g_enabled) return false;
+    EGLDisplay dpy = eglGetCurrentDisplay(); EGLSurface sf = eglGetCurrentSurface(EGL_DRAW);
+    EGLint sw = 0, sh = 0;
+    if (!dpy || !sf || !eglQuerySurface(dpy, sf, EGL_WIDTH, &sw) || !eglQuerySurface(dpy, sf, EGL_HEIGHT, &sh) || sw <= 0 || sh <= 0) return false;
+    pickProj(); pickView();
+    Saved sv; saveState(sv);
+    ensureGL();
+    bool ok = (g_prog != 0 && g_prog != 0xFFFFFFFF) && reflectInner(fb, sw, sh, why);
+    if (ok) { g_lastSceneFbo = fb; g_lastSceneT = nowSec(); g_gapHandled = false; }   // v2.8.0: marca a ultima cena desenhada
+    if (ok && (++g_diagN % 300) == 0) {      // v2.0.2: diagnostico (1 leitura 1x1 a cada 300 frames)
+        unsigned char px[4] = {0,0,0,0};
+        glBindFramebuffer(GL_READ_FRAMEBUFFER, g_upFbo[g_upIdx]);
+        glReadPixels(0, 0, 1, 1, GL_RGBA, GL_UNSIGNED_BYTE, px);
+        LOGI("estado up: y=%.2f z=%.2f confianca_matriz=%.2f view=%d submerso=%.2f", px[0]/255.f*2.f-1.f, px[1]/255.f*2.f-1.f, px[2]/255.f, (int)g_haveView, px[3]/255.f);
+        if (g_sunTrkOK) {
+            float sv[4] = {0,0,0,0};
+            glBindFramebuffer(GL_READ_FRAMEBUFFER, g_sunFbo[g_sunIdx]);
+            glReadPixels(0, 0, 1, 1, GL_RGBA, GL_FLOAT, sv);
+            LOGI("sol: angulo=%.1f graus (0=nascente, 90=zenite) confianca=%.2f%s", sv[0] * 57.29578f, sv[1], sv[1] > 0.3f ? "" : "  (nao travou: precisa ver o sol do vanilla, de dia)");
+        }
+    }
+    restoreState(sv);
+    while (glGetError() != GL_NO_ERROR) {}
+    return ok;
+}
+
+// ---------------- v2.12.1: guarda anti-contagem-dupla (hooks substitutos) ----------------
+// Um hook substituto (ex.: glBindFramebufferOES) pode cair, la dentro do driver, no hook normal (glBindFramebuffer).
+// Cada FAMILIA tem um contador por thread: a 1a entrada faz a logica do mod, as aninhadas so repassam pra funcao original.
+enum Fam { F_DRAW, F_BIND, F_FBTEX, F_FBRB, F_DEL, F_INVAL, F_CLEAR, F_ENABLE, F_DISABLE, F_UNIF, F_SWAP, F_N };
+static thread_local int g_fam[F_N];
+static inline bool famBusy(int f) { return g_fam[f] > 0; }
+struct FamScope { int f; explicit FamScope(int f_) : f(f_) { g_fam[f]++; } ~FamScope() { g_fam[f]--; } };
+
+// ---------------- v2.12.2: CORRECAO PARA GPUs ARM MALI / IMMORTALIS ----------------
+// Fonte: Arm "GPU Errata for Application Developers" (SDEN-3735689 v5.0), erratum 4312758 (Categoria A, OpenGL ES, drivers r35p0 em diante, SEM correcao no driver):
+//   "Incorrect rendering when glInvalidateFramebuffer() used in a render pass with no draw calls". Quando dois FBOs dividem a mesma textura de cor (o mod anexa a textura de cor
+//   do jogo no FBO de saida) e um FBO faz glInvalidateFramebuffer num passe SEM nenhum draw, uma leitura posterior da textura pode pegar a superficie fisica errada (imagem corrompida/velha).
+//   Contorno documentado pela Arm: nao usar glInvalidateFramebuffer em passes sem draws. Como invalidar e so uma dica de desempenho (nunca muda o resultado), o hook simplesmente
+//   NAO repassa a chamada ao driver quando o passe atual nao tem draws. So em GPU Mali/Immortalis (em Adreno/outros a chamada segue normal).
+// A Mali-G615 (Dimensity 7300 etc.) esta na serie Immortalis-G715 do documento.
+static const bool FR_MALI_FIX = true;
+static bool g_optMaliFix  = true;   // menu "mali_fix"  (liga/desliga em tempo real)
+static bool g_optAltHooks = true;   // menu "alt_hooks" (liga/desliga em tempo real)
+static int g_maliState = -1;   // -1 ainda nao consultado | 0 nao e Mali | 1 Mali/Immortalis
+static int g_maliDdk = 0;      // versao do driver Arm (rNNpM -> NN); 0 = nao identificada
+static bool isMali() {
+    if (g_maliState >= 0) return g_maliState == 1;
+    const char* ren = (const char*)glGetString(GL_RENDERER);
+    if (!ren) return false;    // sem contexto GL nesta thread agora: tenta de novo na proxima chamada
+    const char* ven = (const char*)glGetString(GL_VENDOR);
+    const char* ver = (const char*)glGetString(GL_VERSION);
+    bool m = strstr(ren, "Mali") || strstr(ren, "Immortalis") || (ven && strstr(ven, "ARM"));
+    if (m && ver) { const char* q = strstr(ver, ".r"); if (q && q[2] >= '0' && q[2] <= '9') g_maliDdk = atoi(q + 2); }
+    g_maliState = m ? 1 : 0;
+    LOGI("gpu: renderer='%s' vendor='%s' versao='%s' mali=%d driver=r%d", ren, ven ? ven : "?", ver ? ver : "?", (int)m, g_maliDdk);
+    return m;
+}
+// true = NAO repassar o invalidate/discard ao driver
+static bool maliSkipInvalidate(const char* who, GLenum target) {
+    if (!FR_MALI_FIX || !g_optMaliFix || g_inside) return false;
+    if (target != GL_FRAMEBUFFER && target != GL_DRAW_FRAMEBUFFER) return false;
+    if (g_cur == &g_fbo0 || g_passDraws > 0) return false;      // FBO 0 nao tem textura compartilhada; passe com draws nao sofre do erratum
+    if (!isMali() || (g_maliDdk != 0 && g_maliDdk < 35)) return false;
+    static int logs = 0;
+    if (logs++ < 10) LOGI("mali: %s ignorado (passe sem draws, fbo=%u) - erratum Arm 4312758", who, g_cur->fbo);
+    return true;
+}
+
+// ---------------- detours ----------------
+// Corpos compartilhados entre o hook normal e os substitutos (recebem a 'original' de quem chamou).
+static void bindImpl(void (*orig)(GLenum, GLuint), GLenum target, GLuint fb) {
+    if (g_inside) { orig(target, fb); return; }
+    bool draw = (target == GL_FRAMEBUFFER || target == GL_DRAW_FRAMEBUFFER);
+    if (draw && fb == 0 && !g_done && !clearPreferred()) {
+        // a cena foi desenhada num FBO do jogo e agora vai pro framebuffer 0: tenta os FBOs com mais draws
+        FboInfo* cand[16]; int n = 0;
+        for (auto& kv : g_fbo) if (sceneReady(&kv.second) && n < 16) cand[n++] = &kv.second;
+        for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) if (cand[j]->ddraws > cand[i]->ddraws) std::swap(cand[i], cand[j]);
+        for (int i = 0; i < n && !g_done; i++) {
+            g_inside = true; bool ok = reflectFb(cand[i]->fbo, "bind0"); g_inside = false;
+            if (ok) { g_done = true; g_trigC++; }
+        }
+    }
+    orig(target, fb);
+    if (draw) {
+        g_passDraws = 0;
+        if (fb == 0) g_cur = &g_fbo0;
+        else { FboInfo& f = g_fbo[fb]; f.fbo = fb; g_cur = &f; }
+    }
+}
+static void d_bind(GLenum target, GLuint fb) {
+    if (famBusy(F_BIND)) { o_bind(target, fb); return; }
+    FamScope sc(F_BIND); bindImpl(o_bind, target, fb);
+}
+static void fbTex2DTrack(GLenum target, GLenum att, GLenum textarget, GLuint tex, GLint level) {
+    if (g_inside || g_cur == &g_fbo0 || (target != GL_FRAMEBUFFER && target != GL_DRAW_FRAMEBUFFER)) return;
+    bool t2d = (textarget == GL_TEXTURE_2D && level == 0);
+    if (att == GL_COLOR_ATTACHMENT0) g_cur->color = t2d ? tex : 0;
+    else if (att == GL_DEPTH_ATTACHMENT || att == GL_DEPTH_STENCIL_ATTACHMENT) g_cur->depth = t2d ? tex : 0;
+}
+static void d_fbTex2D(GLenum target, GLenum att, GLenum textarget, GLuint tex, GLint level) {
+    if (famBusy(F_FBTEX)) { o_fbTex2D(target, att, textarget, tex, level); return; }
+    FamScope sc(F_FBTEX); o_fbTex2D(target, att, textarget, tex, level); fbTex2DTrack(target, att, textarget, tex, level);
+}
+static void fbRbTrack(GLenum target, GLenum att, GLenum rbt, GLuint rb) {
+    (void)rbt; (void)rb;
+    if (g_inside || g_cur == &g_fbo0 || (target != GL_FRAMEBUFFER && target != GL_DRAW_FRAMEBUFFER)) return;
+    if (att == GL_COLOR_ATTACHMENT0) g_cur->color = 0;
+    else if (att == GL_DEPTH_ATTACHMENT || att == GL_DEPTH_STENCIL_ATTACHMENT) g_cur->depth = 0;
+}
+static void d_fbRb(GLenum target, GLenum att, GLenum rbt, GLuint rb) {
+    if (famBusy(F_FBRB)) { o_fbRb(target, att, rbt, rb); return; }
+    FamScope sc(F_FBRB); o_fbRb(target, att, rbt, rb); fbRbTrack(target, att, rbt, rb);
+}
+static void delFboPre(GLsizei n, const GLuint* ids) {
+    if (g_inside || !ids) return;
+    for (GLsizei i = 0; i < n; i++) {
+        auto it = g_fbo.find(ids[i]);
+        if (it != g_fbo.end()) { if (g_cur == &it->second) g_cur = &g_fbo0; g_fbo.erase(it); }
+    }
+}
+static void d_delFbo(GLsizei n, const GLuint* ids) {
+    if (famBusy(F_DEL)) { o_delFbo(n, ids); return; }
+    FamScope sc(F_DEL); delFboPre(n, ids); o_delFbo(n, ids);
+}
+static inline void countDraw() {
+    if (g_dtOn < 0) g_dtOn = glIsEnabled(GL_DEPTH_TEST) ? 1 : 0;
+    g_cur->draws++; if (g_dtOn) g_cur->ddraws++;
+    g_passDraws++;
+}
+static void enablePre(GLenum cap) { if (!g_inside && cap == GL_DEPTH_TEST) g_dtOn = 1; }
+static void d_enable(GLenum cap) { if (famBusy(F_ENABLE)) { o_enable(cap); return; } FamScope sc(F_ENABLE); enablePre(cap); o_enable(cap); }
+static void d_drawElems(GLenum m, GLsizei c, GLenum t, const void* i) { if (famBusy(F_DRAW)) { o_drawElems(m, c, t, i); return; } FamScope sc(F_DRAW); if (!g_inside) countDraw(); o_drawElems(m, c, t, i); }
+static void d_drawArrays(GLenum m, GLint f, GLsizei c) { if (famBusy(F_DRAW)) { o_drawArrays(m, f, c); return; } FamScope sc(F_DRAW); if (!g_inside) countDraw(); o_drawArrays(m, f, c); }
+
+static void d_drawElemsInst(GLenum m, GLsizei c, GLenum t, const void* i, GLsizei n) { if (famBusy(F_DRAW)) { o_drawElemsInst(m, c, t, i, n); return; } FamScope sc(F_DRAW); if (!g_inside) countDraw(); o_drawElemsInst(m, c, t, i, n); }
+static void d_drawArraysInst(GLenum m, GLint f, GLsizei c, GLsizei n) { if (famBusy(F_DRAW)) { o_drawArraysInst(m, f, c, n); return; } FamScope sc(F_DRAW); if (!g_inside) countDraw(); o_drawArraysInst(m, f, c, n); }
+
+// Gatilho A: o jogo descarta/invalida a profundidade do FBO 0 -> a cena 3D acabou de ser desenhada
+static void onInvalidate(const char* who, GLenum target, GLsizei n, const GLenum* a) {
+    if (g_inside || !a) return;
+    bool depth = false;
+    for (GLsizei i = 0; i < n; i++)
+        if (a[i] == GL_DEPTH || a[i] == GL_DEPTH_ATTACHMENT || a[i] == GL_DEPTH_STENCIL_ATTACHMENT) depth = true;
+    bool tgt = (target == GL_FRAMEBUFFER || target == GL_DRAW_FRAMEBUFFER);
+    if (g_evtLogs++ < 40)
+        LOGI("evento %s frame=%d target=0x%x n=%d a0=0x%x depth=%d fbo=%u draws=%d", who, g_frame, target, n, n ? a[0] : 0, (int)depth, g_cur == &g_fbo0 ? 0u : g_cur->fbo, g_cur->draws);
+    if (depth && tgt && !g_done && !clearPreferred() && sceneReady(g_cur)) {
+        g_inside = true; bool ok = reflectFb(g_cur == &g_fbo0 ? 0u : g_cur->fbo, who); g_inside = false;
+        if (ok) { g_done = true; g_trigA++; }
+    }
+}
+// Gatilho principal (v1.3): o jogo limpa a profundidade (p/ desenhar a mão) -> o mundo está completo agora
+static void onDepthClear(const char* who) {
+    if (g_inside) return;
+    static int logs = 0;
+    if (logs++ < 40) LOGI("clear de profundidade via %s frame=%d fbo=%u draws=%d feito=%d", who, g_frame, g_cur == &g_fbo0 ? 0u : g_cur->fbo, g_cur->draws, (int)g_done);
+    if (sceneReady(g_cur)) g_lastClearFrame = g_frame;     // v2.2.1: lembra que o jogo faz o clear (preferido)
+    if (g_done || !sceneReady(g_cur)) return;
+    g_inside = true; bool ok = reflectFb(g_cur == &g_fbo0 ? 0u : g_cur->fbo, who); g_inside = false;
+    if (ok) { g_done = true; g_trigD++; }
+}
+static void d_clear(GLbitfield m) { if (famBusy(F_CLEAR)) { o_clear(m); return; } FamScope sc(F_CLEAR); if (m & GL_DEPTH_BUFFER_BIT) onDepthClear("glClear"); o_clear(m); }
+static void d_clearFi(GLenum b, GLint i, GLfloat d, GLint st) { if (famBusy(F_CLEAR)) { o_clearFi(b, i, d, st); return; } FamScope sc(F_CLEAR); if (b == GL_DEPTH_STENCIL) onDepthClear("glClearBufferfi"); o_clearFi(b, i, d, st); }
+static void d_clearFv(GLenum b, GLint i, const GLfloat* v) { if (famBusy(F_CLEAR)) { o_clearFv(b, i, v); return; } FamScope sc(F_CLEAR); if (b == GL_DEPTH) onDepthClear("glClearBufferfv"); o_clearFv(b, i, v); }
+
+static void d_invalidate(GLenum t, GLsizei n, const GLenum* a) { if (famBusy(F_INVAL)) { o_invalidate(t, n, a); return; } FamScope sc(F_INVAL); onInvalidate("glInvalidateFramebuffer", t, n, a); if (maliSkipInvalidate("glInvalidateFramebuffer", t)) return; o_invalidate(t, n, a); }
+
+static int g_dtOffDraws = -1;   // draws no 1º glDisable(GL_DEPTH_TEST) do frame (início provável do UI)
+static void disablePre(GLenum cap) {
+    if (!g_inside && cap == GL_DEPTH_TEST) {
+        g_dtOn = 0;
+        if (g_cur == &g_fbo0 && g_dtOffDraws < 0 && g_fbo0.draws >= 10) g_dtOffDraws = g_fbo0.draws;
+        // gatilho "antes da UI": o jogo desliga o teste de profundidade pra desenhar a UI -> o mundo está pronto
+        if (FR_UI_TRIGGER && !g_done && !clearPreferred() && sceneReady(g_cur)) {
+            g_inside = true; bool ok = reflectFb(g_cur == &g_fbo0 ? 0u : g_cur->fbo, "depthOff"); g_inside = false;
+            if (ok) { g_done = true; g_trigE++; }
+        }
+    }
+}
+static void d_disable(GLenum cap) {
+    if (famBusy(F_DISABLE)) { o_disable(cap); return; }
+    FamScope sc(F_DISABLE); disablePre(cap); o_disable(cap);
+}
+
+static void captureProj(const GLfloat* m) {
+    float p0, p1, A, B; bool rm = false;
+    if (m[11] == -1.0f && m[15] == 0.0f)      { p0 = m[0]; p1 = m[5]; A = m[10]; B = m[14]; }   // coluna-major
+    else if (m[14] == -1.0f && m[15] == 0.0f) { p0 = m[0]; p1 = m[5]; A = m[10]; B = m[11]; rm = true; }   // transposta
+    else return;
+    if (!(p0 > 0.2f && p0 < 12.0f && p1 > 0.2f && p1 < 12.0f)) return;
+    g_projRowMajor = rm;
+    for (int i = 0; i < g_pcN; i++)
+        if (std::fabs(g_pc[i].p0 - p0) < 1e-4f && std::fabs(g_pc[i].p1 - p1) < 1e-4f) { g_pc[i].n++; return; }
+    if (g_pcN < 6) g_pc[g_pcN++] = {p0, p1, A, B, 1};
+}
+
+// v1.8.0: procura, entre as matrizes 4x4 que o jogo envia, a da CAMERA. Duas hipoteses por matriz M:
+//  (0) M ja e' uma view/modelview rigida;  (1) M e' viewProj => V = P^-1 * M (P conhecida da captura de projecao).
+// Vale se a ultima linha for (0,0,0,1) e as colunas 3x3 forem ortonormais; descarta identidade (modelos so com translacao).
+static inline float matE(const float* m, int r, int c) { return g_projRowMajor ? m[r * 4 + c] : m[c * 4 + r]; }
+static void captureView(const float* m) {
+    if (!g_haveProj) return;
+    for (int mode = 0; mode < 2; mode++) {
+        float V[4][4];
+        if (mode == 0) {
+            for (int r = 0; r < 4; r++) for (int c = 0; c < 4; c++) V[r][c] = matE(m, r, c);
+        } else {
+            if (std::fabs(g_B) < 1e-6f) continue;
+            for (int c = 0; c < 4; c++) {
+                V[0][c] = matE(m, 0, c) / g_P0;
+                V[1][c] = matE(m, 1, c) / g_P1;
+                V[2][c] = -matE(m, 3, c);
+                V[3][c] = (matE(m, 2, c) + g_A * matE(m, 3, c)) / g_B;
+            }
+        }
+        if (std::fabs(V[3][0]) > 2e-3f || std::fabs(V[3][1]) > 2e-3f || std::fabs(V[3][2]) > 2e-3f || std::fabs(V[3][3] - 1.0f) > 2e-3f) continue;
+        bool ok = true;
+        for (int a = 0; a < 3 && ok; a++) {
+            float n2 = 0; for (int r = 0; r < 3; r++) n2 += V[r][a] * V[r][a];
+            if (std::fabs(n2 - 1.0f) > 0.02f) ok = false;
+            for (int b = a + 1; b < 3 && ok; b++) {
+                float d = 0; for (int r = 0; r < 3; r++) d += V[r][a] * V[r][b];
+                if (std::fabs(d) > 0.02f) ok = false;
+            }
+        }
+        if (!ok) continue;
+        float di = 0; for (int r = 0; r < 3; r++) for (int c = 0; c < 3; c++) di += std::fabs(V[r][c] - (r == c ? 1.0f : 0.0f));
+        if (di < 0.05f) continue;
+        g_vcSeen++;
+        float rr[9]; for (int r = 0; r < 3; r++) for (int c = 0; c < 3; c++) rr[r * 3 + c] = V[r][c];
+        for (int i = 0; i < g_vcN; i++) {
+            float md = 0; for (int k = 0; k < 9; k++) md = std::max(md, std::fabs(g_vc[i].r[k] - rr[k]));
+            if (md < 2e-3f) { g_vc[i].n++; return; }
+        }
+        if (g_vcN < 8) { memcpy(g_vc[g_vcN].r, rr, sizeof rr); g_vc[g_vcN].n = 1; g_vcN++; }
+        return;
+    }
+}
+// v2.0.1: escolha com CONTINUIDADE (antes: voto simples por frame, que alternava entre a matriz da camera e outras matrizes rigidas
+// - sombra, entidades, mao - e as nuvens/probe "pulavam" ou sumiam). Tambem roda NA HORA do reflexo (so com o mundo ja desenhado,
+// antes da mao), em vez de usar a matriz do frame anterior (1 frame de atraso => desacordo com o "pra cima" ao girar a camera).
+static void pickProj() {
+    int ti = -1, tn = 0;
+    for (int i = 0; i < g_pcN; i++) if (g_pc[i].n > tn) { tn = g_pc[i].n; ti = i; }
+    if (ti < 0) return;
+    int bi = ti;
+    if (g_haveProj) {
+        int ci = -1, cn = 0;
+        for (int i = 0; i < g_pcN; i++)
+            if (std::fabs(g_pc[i].p0 - g_P0) < 0.04f * g_P0 && std::fabs(g_pc[i].p1 - g_P1) < 0.04f * g_P1 && g_pc[i].n > cn) { cn = g_pc[i].n; ci = i; }
+        if (ci >= 0 && cn * 5 >= tn * 2) bi = ci;      // continuidade vale se tiver >= 40% dos votos do mais votado
+    }
+    g_P0 = g_pc[bi].p0; g_P1 = g_pc[bi].p1; g_A = g_pc[bi].A; g_B = g_pc[bi].B; g_haveProj = true;
+}
+static void pickView() {
+    int ti = -1, tn = 0;
+    for (int i = 0; i < g_vcN; i++) if (g_vc[i].n > tn) { tn = g_vc[i].n; ti = i; }
+    if (ti < 0 || tn < 2) return;                      // sem candidata confiavel: mantem a ultima
+    int bi = ti;
+    if (g_haveView) {
+        int ci = -1; float cd = 1e9f;
+        for (int i = 0; i < g_vcN; i++) {
+            if (g_vc[i].n < 2 || g_vc[i].n * 5 < tn * 2) continue;
+            float md = 0, sd = 0;
+            for (int k = 0; k < 9; k++) { float d = std::fabs(g_vc[i].r[k] - g_R[k]); md = std::max(md, d); sd += d; }
+            if (md < 0.6f && sd < cd) { cd = sd; ci = i; }   // a mais proxima da anterior (a camera gira aos poucos)
+        }
+        if (ci >= 0) bi = ci;
+    }
+    memcpy(g_R, g_vc[bi].r, sizeof g_R); g_haveView = true; g_lastVbn = g_vc[bi].n;
+}
+static void uniPre(GLsizei cnt, const GLfloat* v) { if (!g_inside && cnt >= 1 && v) { captureProj(v); captureView(v); } }
+static void d_uniMat4(GLint loc, GLsizei cnt, GLboolean tr, const GLfloat* v) {
+    if (famBusy(F_UNIF)) { o_uniMat4(loc, cnt, tr, v); return; }
+    FamScope sc(F_UNIF); uniPre(cnt, v); o_uniMat4(loc, cnt, tr, v);
+}
+
+static void swapPre() {
+    // Gatilho B (fallback): nenhum gatilho disparou neste frame
+    if (FR_SWAP_FALLBACK && !g_done && !g_inside && sceneReady(&g_fbo0)) {
+        g_inside = true; bool ok = reflectFb(0, "swap"); g_inside = false;
+        if (ok) { g_done = true; g_trigB++; }
+    }
+    pickProj(); pickView();            // fallback p/ o proximo frame (o reflexo reescolhe com as matrizes do proprio frame)
+    g_pcN = 0; g_vcN = 0;
+    if (!g_done) g_missFrames++;
+    if (g_frame % 300 == 299) {
+        LOGI("view: ok=%d topN=%d rigidas_no_frame=%d  cima_no_view=(%.2f,%.2f,%.2f)  rowmajor=%d", (int)g_haveView, g_lastVbn, g_vcSeen, g_R[1], g_R[4], g_R[7], (int)g_projRowMajor);
+    }
+    g_vcSeen = 0;
+    if (++g_frame % 300 == 0) {
+        LOGI("sem_reflexo=%d (frames) ult_fbo=%u", g_missFrames, g_lastSceneFbo);
+        LOGI("frame %d: refletiu=%d gatilhoA=%d gatilhoB=%d bind0=%d clear=%d depthOff=%d fbo0draws=%d dtOff1=%d fbos=%zu proj=%d P=(%.3f,%.3f) AB=(%.4f,%.4f)",
+             g_frame, (int)g_done, g_trigA, g_trigB, g_trigC, g_trigD, g_trigE, g_fbo0.draws, g_dtOffDraws, g_fbo.size(), (int)g_haveProj, g_P0, g_P1, g_A, g_B);
+    }
+    for (auto& kv : g_fbo) { kv.second.draws = 0; kv.second.ddraws = 0; }
+    g_fbo0.draws = 0; g_fbo0.ddraws = 0; g_done = false; g_dtOffDraws = -1; g_dtOn = -1; g_passDraws = 0;
+}
+static EGLBoolean d_swap(EGLDisplay d, EGLSurface s) {
+    if (famBusy(F_SWAP)) return o_swap(d, s);
+    FamScope sc(F_SWAP); swapPre();
+    return o_swap(d, s);
+}
+
+// ---------------- instalação ----------------
+// v2.12.1: enderecos ja hookados (evita hookar duas vezes a mesma funcao quando OES/EXT/ANGLE/... apontam pro mesmo codigo)
+static void* g_hooked[96]; static int g_hookedN = 0;
+static bool alreadyHooked(void* t) { for (int i = 0; i < g_hookedN; i++) if (g_hooked[i] == t) return true; return false; }
+static void markHooked(void* t) { if (g_hookedN < 96) g_hooked[g_hookedN++] = t; }
+
+template <class F> static void hookProc(const char* name, F detour, F* orig) {
+    void* t = (void*)eglGetProcAddress(name);
+    if (!t) { LOGI("sem %s", name); return; }
+    markHooked(t);
+    LOGI("hook: %s @%p ...", name, t);          // v2.12.5: logado ANTES do hook (se crashar, o ultimo nome do arquivo e o culpado)
+    int r = pl::memory::hook(t, (void*)detour, (void**)orig, pl::memory::HookPriority::Normal);
+    LOGI("hook: %s ret=%d", name, r);
+}
+
+// ---------------- HOOKS SUBSTITUTOS (v2.12.1; reescritos na v2.12.3) ----------------
+// Aparelhos/drivers que nao usam as funcoes GL/EGL hookadas acima chamam as variantes de extensao (GL_OES_framebuffer_object, EXT_multisampled_render_to_texture,
+// ANGLE/EXT/NV_draw_instanced, EXT_base_instance, EXT/OES_draw_elements_base_vertex, EXT_separate_shader_objects, EGL_KHR/EXT_swap_buffers_with_damage...).
+// Sem hook nelas o mod nao acompanha os FBOs, nao conta draws e/ou nunca ve o fim do quadro. Cada substituto roda a MESMA logica do hook normal.
+// v2.12.3: na v2.12.1 o mod perguntava por ~85 nomes ao eglGetProcAddress ja no carregamento e hookava (inline) o endereco de cada um. No Android a libEGL entrega, para extensoes, "forwarders"
+//   de uma tabela de tamanho FIXO (gExtensionForwarders), consumida a cada nome pedido, e esses stubs sao minusculos (um hook inline pode atingir o vizinho). Agora o mod NAO pergunta nada:
+//   ele intercepta o proprio eglGetProcAddress e, quando o JOGO pede uma dessas funcoes, devolve um detour (sem remendar codigo) que chama a funcao real. So o que o jogo realmente usa consome slot.
+//   Os dois eglSwapBuffersWithDamage* (funcoes reais da libEGL, mapa estatico) continuam com hook inline. Cada alvo tem detour/original proprios; uma guarda por familia/thread evita contar duas vezes.
+// Menu: "alt_hooks" liga/desliga tudo em tempo real (desligado = so repassa).
+static const int FR_SLOTS = 6;     // alvos distintos por assinatura
+
+template <class Impl, int Fam, class Sig, int N> struct Slot;
+template <class Impl, int Fam, class R, class... A, int N>
+struct Slot<Impl, Fam, R(A...), N> {
+    static inline R (*orig)(A...) = nullptr;
+    static R detour(A... a) {
+        if (!g_optAltHooks || famBusy(Fam)) return orig(a...);
+        FamScope sc(Fam);
+        return Impl::run(orig, a...);
+    }
+};
+
+// logica de cada familia (igual a dos hooks normais)
+struct ImplDraw    { template <class F, class... A> static void run(F o, A... a) { if (!g_inside) countDraw(); o(a...); } };
+struct ImplBind    { static void run(void (*o)(GLenum, GLuint), GLenum t, GLuint fb) { bindImpl(o, t, fb); } };
+struct ImplFbTex   { template <class F, class... X> static void run(F o, GLenum t, GLenum att, GLenum tt, GLuint tex, GLint lv, X... x) { o(t, att, tt, tex, lv, x...); fbTex2DTrack(t, att, tt, tex, lv); } };   // X = samples (MSAA render-to-texture)
+struct ImplFbRb    { static void run(void (*o)(GLenum, GLenum, GLenum, GLuint), GLenum t, GLenum att, GLenum rbt, GLuint rb) { o(t, att, rbt, rb); fbRbTrack(t, att, rbt, rb); } };
+struct ImplDelFbo  { static void run(void (*o)(GLsizei, const GLuint*), GLsizei n, const GLuint* ids) { delFboPre(n, ids); o(n, ids); } };
+struct ImplProgUni { static void run(void (*o)(GLuint, GLint, GLsizei, GLboolean, const GLfloat*), GLuint p, GLint l, GLsizei c, GLboolean t, const GLfloat* v) { uniPre(c, v); o(p, l, c, t, v); } };   // glProgramUniformMatrix4fv[EXT]
+struct ImplDiscard { static void run(void (*o)(GLenum, GLsizei, const GLenum*), GLenum t, GLsizei n, const GLenum* a) { onInvalidate("glDiscardFramebufferEXT", t, n, a); if (maliSkipInvalidate("glDiscardFramebufferEXT", t)) return; o(t, n, a); } };   // v2.12.5: substitui o hook inline antigo
+struct ImplSwap    { template <class F, class... X> static EGLBoolean run(F o, EGLDisplay d, EGLSurface s, X... x) { swapPre(); return o(d, s, x...); } };   // X = (rects, n) do WithDamage
+
+template <class Impl, int Fam, class Sig, int... I>
+static auto slotTable(std::integer_sequence<int, I...>) {
+    using SP = std::pair<Sig*, Sig**>;
+    return std::array<SP, sizeof...(I)>{ SP{ &Slot<Impl, Fam, Sig, I>::detour, &Slot<Impl, Fam, Sig, I>::orig }... };
+}
+
+// (1) interceptacao: devolve um detour no lugar do ponteiro real (sem tocar no codigo do driver)
+template <class Impl, int Fam, class Sig>
+static void* makeAlt(void* real) {
+    static const auto tbl = slotTable<Impl, Fam, Sig>(std::make_integer_sequence<int, FR_SLOTS>{});
+    static int used = 0;
+    if (used >= FR_SLOTS) return real;
+    auto sp = tbl[used++];
+    *sp.second = (Sig*)real;
+    return (void*)sp.first;
+}
+struct AltDef { const char* name; void* (*make)(void*); };
+#define FR_ALT(NAME, IMPL, FAM, SIG) { NAME, &makeAlt<IMPL, FAM, SIG> }
+static const AltDef kAlt[] = {
+    // FBOs (OES_framebuffer_object / EXT_framebuffer_object, ES2 sem ES3)
+    FR_ALT("glBindFramebufferOES",            ImplBind,   F_BIND,  void(GLenum, GLuint)),
+    FR_ALT("glBindFramebufferEXT",            ImplBind,   F_BIND,  void(GLenum, GLuint)),
+    FR_ALT("glFramebufferTexture2DOES",       ImplFbTex,  F_FBTEX, void(GLenum, GLenum, GLenum, GLuint, GLint)),
+    FR_ALT("glFramebufferTexture2DEXT",       ImplFbTex,  F_FBTEX, void(GLenum, GLenum, GLenum, GLuint, GLint)),
+    // EXT_multisampled_render_to_texture: anexa cor/profundidade com MSAA sem passar por glFramebufferTexture2D
+    FR_ALT("glFramebufferTexture2DMultisampleEXT", ImplFbTex, F_FBTEX, void(GLenum, GLenum, GLenum, GLuint, GLint, GLsizei)),
+    FR_ALT("glFramebufferTexture2DMultisampleIMG", ImplFbTex, F_FBTEX, void(GLenum, GLenum, GLenum, GLuint, GLint, GLsizei)),
+    FR_ALT("glFramebufferRenderbufferOES",    ImplFbRb,   F_FBRB,  void(GLenum, GLenum, GLenum, GLuint)),
+    FR_ALT("glFramebufferRenderbufferEXT",    ImplFbRb,   F_FBRB,  void(GLenum, GLenum, GLenum, GLuint)),
+    FR_ALT("glDeleteFramebuffersOES",         ImplDelFbo, F_DEL,   void(GLsizei, const GLuint*)),
+    FR_ALT("glDeleteFramebuffersEXT",         ImplDelFbo, F_DEL,   void(GLsizei, const GLuint*)),
+    // contagem de draws
+    FR_ALT("glDrawArraysInstancedEXT",        ImplDraw, F_DRAW, void(GLenum, GLint, GLsizei, GLsizei)),
+    FR_ALT("glDrawArraysInstancedANGLE",      ImplDraw, F_DRAW, void(GLenum, GLint, GLsizei, GLsizei)),
+    FR_ALT("glDrawArraysInstancedNV",         ImplDraw, F_DRAW, void(GLenum, GLint, GLsizei, GLsizei)),
+    FR_ALT("glDrawElementsInstancedEXT",      ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei)),
+    FR_ALT("glDrawElementsInstancedANGLE",    ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei)),
+    FR_ALT("glDrawElementsInstancedNV",       ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei)),
+    FR_ALT("glDrawRangeElements",             ImplDraw, F_DRAW, void(GLenum, GLuint, GLuint, GLsizei, GLenum, const void*)),
+    FR_ALT("glDrawRangeElementsEXT",          ImplDraw, F_DRAW, void(GLenum, GLuint, GLuint, GLsizei, GLenum, const void*)),
+    FR_ALT("glDrawElementsBaseVertex",        ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLint)),
+    FR_ALT("glDrawElementsBaseVertexEXT",     ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLint)),
+    FR_ALT("glDrawElementsBaseVertexOES",     ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLint)),
+    FR_ALT("glDrawElementsInstancedBaseVertex",    ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei, GLint)),
+    FR_ALT("glDrawElementsInstancedBaseVertexEXT", ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei, GLint)),
+    FR_ALT("glDrawElementsInstancedBaseVertexOES", ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei, GLint)),
+    FR_ALT("glDrawRangeElementsBaseVertex",        ImplDraw, F_DRAW, void(GLenum, GLuint, GLuint, GLsizei, GLenum, const void*, GLint)),
+    FR_ALT("glDrawRangeElementsBaseVertexEXT",     ImplDraw, F_DRAW, void(GLenum, GLuint, GLuint, GLsizei, GLenum, const void*, GLint)),
+    FR_ALT("glDrawRangeElementsBaseVertexOES",     ImplDraw, F_DRAW, void(GLenum, GLuint, GLuint, GLsizei, GLenum, const void*, GLint)),
+    FR_ALT("glDrawArraysInstancedBaseInstanceEXT", ImplDraw, F_DRAW, void(GLenum, GLint, GLsizei, GLsizei, GLuint)),
+    FR_ALT("glDrawElementsInstancedBaseInstanceEXT",           ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei, GLuint)),
+    FR_ALT("glDrawElementsInstancedBaseVertexBaseInstanceEXT", ImplDraw, F_DRAW, void(GLenum, GLsizei, GLenum, const void*, GLsizei, GLint, GLuint)),
+    FR_ALT("glDrawArraysIndirect",            ImplDraw, F_DRAW, void(GLenum, const void*)),
+    FR_ALT("glDrawElementsIndirect",          ImplDraw, F_DRAW, void(GLenum, GLenum, const void*)),
+    FR_ALT("glMultiDrawArraysEXT",            ImplDraw, F_DRAW, void(GLenum, const GLint*, const GLsizei*, GLsizei)),
+    FR_ALT("glMultiDrawElementsEXT",          ImplDraw, F_DRAW, void(GLenum, const GLsizei*, GLenum, const void* const*, GLsizei)),
+    // matrizes de camera (projecao/view) em drivers que usam program pipelines
+    FR_ALT("glDiscardFramebufferEXT",         ImplDiscard, F_INVAL, void(GLenum, GLsizei, const GLenum*)),
+    FR_ALT("glProgramUniformMatrix4fv",       ImplProgUni, F_UNIF, void(GLuint, GLint, GLsizei, GLboolean, const GLfloat*)),
+    FR_ALT("glProgramUniformMatrix4fvEXT",    ImplProgUni, F_UNIF, void(GLuint, GLint, GLsizei, GLboolean, const GLfloat*)),
+};
+#undef FR_ALT
+
+typedef void (*GlProc)();
+static GlProc (*o_getProc)(const char*) = nullptr;
+static std::mutex g_altMx;
+static std::unordered_map<void*, void*> g_altByReal;     // ponteiro real -> detour (o mesmo nome pedido varias vezes nao gasta outro slot)
+static GlProc d_getProc(const char* name) {
+    GlProc real = o_getProc(name);
+    if (!real || !name || !g_optAltHooks || name[0] != 'g' || name[1] != 'l') return real;
+    for (const AltDef& a : kAlt) {
+        if (strcmp(a.name, name) != 0) continue;
+        std::lock_guard<std::mutex> lk(g_altMx);
+        auto it = g_altByReal.find((void*)real);
+        if (it != g_altByReal.end()) return (GlProc)it->second;
+        void* det = a.make((void*)real);
+        g_altByReal[(void*)real] = det;
+        LOGI("alt: %s interceptado%s", name, det == (void*)real ? " (sem slot livre)" : "");
+        return (GlProc)det;
+    }
+    return real;
+}
+
+// (2) hook inline (so funcoes REAIS da libEGL: eglSwapBuffersWithDamageKHR/EXT)
+template <class Impl, int Fam, class Sig>
+static void inlineAlt(const char* name) {
+    void* t = (void*)eglGetProcAddress(name);
+    if (!t) return;                                  // aparelho sem essa extensao EGL
+    if (alreadyHooked(t)) { LOGI("alt: %s ja coberto (mesmo endereco)", name); return; }
+    static const auto tbl = slotTable<Impl, Fam, Sig>(std::make_integer_sequence<int, FR_SLOTS>{});
+    static int used = 0;
+    if (used >= FR_SLOTS) return;
+    auto sp = tbl[used++];
+    markHooked(t);
+    LOGI("alt: hookando %s @%p ...", name, t);
+    int r = pl::memory::hook(t, (void*)sp.first, (void**)sp.second, pl::memory::HookPriority::Normal);
+    LOGI("alt: %s hookado (inline, ret=%d)", name, r);
+}
+
+static void installAltHooks() {
+    inlineAlt<ImplSwap, F_SWAP, EGLBoolean(EGLDisplay, EGLSurface, EGLint*, EGLint)>("eglSwapBuffersWithDamageKHR");
+    inlineAlt<ImplSwap, F_SWAP, EGLBoolean(EGLDisplay, EGLSurface, EGLint*, EGLint)>("eglSwapBuffersWithDamageEXT");
+    // por ultimo: intercepta o eglGetProcAddress (a partir daqui o que o jogo pedir da tabela kAlt volta como detour)
+    void* h = dlopen("libEGL.so", RTLD_NOW | RTLD_NOLOAD); if (!h) h = dlopen("libEGL.so", RTLD_NOW);
+    void* gp = h ? dlsym(h, "eglGetProcAddress") : nullptr;
+    if (!gp) { LOGI("alt: eglGetProcAddress nao encontrado, so os hooks de swap"); return; }
+    markHooked(gp);
+    LOGI("alt: hookando eglGetProcAddress @%p ...", gp);
+    int r = pl::memory::hook(gp, (void*)d_getProc, (void**)&o_getProc, pl::memory::HookPriority::Normal);
+    LOGI("alt: eglGetProcAddress interceptado (ret=%d), %d funcoes na tabela", r, (int)(sizeof kAlt / sizeof kAlt[0]));
+}
+
+static void install() {
+    if (g_installed) return;
+    g_installed = true;
+    hookProc("glBindFramebuffer", d_bind, &o_bind);
+    hookProc("glFramebufferTexture2D", d_fbTex2D, &o_fbTex2D);
+    hookProc("glFramebufferRenderbuffer", d_fbRb, &o_fbRb);
+    hookProc("glDeleteFramebuffers", d_delFbo, &o_delFbo);
+    hookProc("glDrawElements", d_drawElems, &o_drawElems);
+    hookProc("glDrawArrays", d_drawArrays, &o_drawArrays);
+    hookProc("glDrawElementsInstanced", d_drawElemsInst, &o_drawElemsInst);
+    hookProc("glDrawArraysInstanced", d_drawArraysInst, &o_drawArraysInst);
+    hookProc("glInvalidateFramebuffer", d_invalidate, &o_invalidate);
+    // v2.12.5: glDiscardFramebufferEXT NAO e mais hookado inline (e um stub de extensao da libEGL; risco de crash). Em ES3 o jogo usa glInvalidateFramebuffer;
+    //   se algum aparelho ainda chamar a extensao, ela entra pela interceptacao do eglGetProcAddress (tabela kAlt).
+    hookProc("glClear", d_clear, &o_clear);
+    hookProc("glClearBufferfi", d_clearFi, &o_clearFi);
+    hookProc("glClearBufferfv", d_clearFv, &o_clearFv);
+    hookProc("glDisable", d_disable, &o_disable);
+    hookProc("glEnable", d_enable, &o_enable);
+    hookProc("glUniformMatrix4fv", d_uniMat4, &o_uniMat4);
+    hookProc("eglSwapBuffers", d_swap, &o_swap);
+    installAltHooks();   // v2.12.1: variantes OES/EXT/ANGLE/NV/IMG/KHR p/ aparelhos sem os hooks normais
+    LOGI("FloorReflect 2.14.0 instalado (so reflexo da agua)");
+}
+
+// ---------------- menu (pl::modmenu) ----------------
+// Presets controlam só os parâmetros de QUALIDADE/DESEMPENHO (passos, tamanho do passo, espessura,
+// preenchimento de folhas, teste de planaridade). Os de APARÊNCIA (força, refletividade, céu) valem em todos.
+struct Preset { int steps; float stepLen; float thickness; int leaf; int planar; int res; };   // res: resolucao do reflexo (%); -1 = usa o ajuste do menu
+static const Preset kPresets[3] = {
+    /* 0 Desempenho */ { 12, 0.45f, 1.20f, 0, 0, 25 },
+    /* 1 Balanceado */ { 24, 0.18f, 0.90f, 0, 4, -1 },
+    /* 2 Qualidade  */ { 40, 0.08f, 0.80f, 0, 4, -1 },
+};
+// v1.9.0: presets de nuvens. Cobertura calibrada (simulando o algoritmo com a textura) para todos parecerem com o Ultra (=valores originais
+// do pacote Bicubic: 10 camadas, densidade 1.8), variando so o custo: camadas x oitavas = leituras de textura por pixel de ceu.
+struct CloudPreset { int layers; float dens, scale, speed, bright; int oct; };
+static const CloudPreset kCloudPresets[5] = {
+    /* 0 Desligado  */ { 0,  1.12f, 0.7f, 1.0f, 1.5f, 1 },
+    /* 1 Leve       */ { 3,  1.03f, 0.7f, 1.0f, 1.5f, 2 },   //  ~3-6 leituras/pixel (POM)
+    /* 2 Balanceado */ { 5,  1.10f, 0.7f, 1.0f, 1.5f, 3 },   // ~5-15
+    /* 3 Qualidade  */ { 7,  1.12f, 0.7f, 1.0f, 1.5f, 4 },   // ~7-28 (+auto-sombra)
+    /* 4 Ultra      */ { 10, 1.12f, 0.7f, 1.0f, 1.5f, 4 },   // ~10-40 (+auto-sombra)
+};
+struct Settings {
+    int preset = 1; bool custom = false;
+    int strength = 100, refl = 33, sky = 100;                 // aparência (%)
+    int steps = 24; float stepLen = 0.18f; float thickness = 0.9f; bool leaf = false; int planar = 4;   // manual
+    int fres = 50;                                            // v1.8.1: expoente do Fresnel (x0.1)
+    int probe = 80;                                           // v1.8.0: probe por direcao (%)
+    int cloud = 4, cloudCover = 82, cloudScale = 7, cloudSpeed = 10, cloudBright = 15;   // nuvens MANUAIS (camadas; cobertura %; x0.1 nos demais)
+    int cloudPreset = 2; bool cloudCustom = false; int cloudSky = 100; int cloudOct = 4;   // v1.9.0: preset de nuvens, manual, opacidade no ceu visivel (%), oitavas
+    int cloudStyle = 1; int water = 100; int waterClear = 100; int waterTint = 50; int waterFres = 0;                      // v2.1.0: estilo das nuvens (0 POM, 1 blocos); agua Skywater (%)
+    int sun = 100, sunSize = 15, sunAz = 35, sunEl = 42, sunWater = 100, sunGround = 60; bool sunNight = true; int waterSub = 1; bool sunFollow = true; int sunAxis = 0;   // v2.3.0: sol proprio (brilho %, raio x0.01, graus) e deteccao de submersao
+    int edge = 0;                                             // v1.7.0: reflexo da borda de cima (%)
+    int env = 70;                                             // v1.6.3: ambiente aprendido quando o raio sai da tela (%)
+    int leafTol = 25;                                         // v1.6.1: tolerancia de folhas (x0.1 bloco), vale em todos os presets
+    int dimMode = 0, dimGap = 20;                             // v2.8.0: sol/nuvens por dimensao (0 auto | 1 sempre ligado | 2 sempre desligado) e tela de carregamento minima (x0.1 s)
+    int bh = 100, bhSize = 120, bhAz = 200, bhEl = 35, bhMode = 0;   // v2.9.0: buraco negro no End (brilho %, raio x0.01, graus, modo 0 End | 1 sem sol | 2 sempre)
+    int bhSizePerf = 45, bhRefl = 60;   // v2.9.2: tamanho do buraco negro no preset Desempenho, reflexo (%)
+    int godStr = 60, godTaps = 20, godRes = 25;   // v2.12.0: god rays (forca %, passos, resolucao % da tela por eixo)
+    int rainSens = 50;   // v2.11.1: sensibilidade da deteccao de chuva (1..100)
+    int rainMode = 1, rainStr = 100;   // v2.11.0: respingos de chuva (0 desliga | 1 auto | 2 sempre; forca %)
+    int skyBox = 100, stars = 6, starsBright = 100;   // v2.10.0: skybox de espaco no End (%), estrelas cadentes (quantidade 0..10, brilho %)
+    int resScale = 50, maxDist = 0;                           // v2.7.0: resolucao do reflexo (% da tela; 100 = cheia) e distancia maxima (blocos; 0 = sem limite)
+};
+static Settings g_set;
+static Settings g_snap;                          // v2.12.6: ajustes de quando o jogo abriu (botao Undo)
+static bool g_snapMali = true, g_snapAlt = true;
+static const char* kBtnUndo  = "floorreflect.undo";
+static const char* kBtnReset = "floorreflect.reset";
+static bool g_buttonsRegistered = false;
+static const char* kModuleId = "floorreflect.main";
+static bool g_menuRegistered = false;
+
+static void applySettings() {
+    Preset p;
+    if (g_set.custom) p = { g_set.steps, g_set.stepLen, g_set.thickness, g_set.leaf ? 1 : 0, g_set.planar, -1 };
+    else p = kPresets[std::clamp(g_set.preset, 0, 2)];
+    FR_STEPS = p.steps; FR_STEP_LEN = p.stepLen; FR_THICKNESS = p.thickness; FR_LEAF_FILL = p.leaf;
+    FR_STRENGTH = g_set.strength / 100.0f; FR_F0 = g_set.refl / 100.0f * 0.60f; FR_SKY_STRENGTH = g_set.sky / 100.0f;
+    FR_ENV_MIX = g_set.env / 100.0f; FR_EDGE_MIX = g_set.edge / 100.0f; FR_PROBE_MIX = g_set.probe / 100.0f; FR_FRES_POW = g_set.fres / 10.0f;
+    FR_SUN_BRIGHT = std::clamp(g_set.sun, 0, 200) / 100.0f; FR_SUN_SIZE = std::clamp(g_set.sunSize, 6, 60) / 100.0f;
+    FR_SUN_AZ = (float)g_set.sunAz * 3.14159265f / 180.0f; FR_SUN_EL = (float)std::clamp(g_set.sunEl, 5, 85) * 3.14159265f / 180.0f;
+    FR_SUN_WATER = std::clamp(g_set.sunWater, 0, 100) / 100.0f; FR_SUN_GROUND = std::clamp(g_set.sunGround, 0, 100) / 100.0f;
+    FR_SUN_NIGHT = g_set.sunNight ? 1 : 0; FR_SUB_MODE = std::clamp(g_set.waterSub, 0, 1);
+    FR_SUN_FOLLOW = g_set.sunFollow ? 1 : 0; FR_SUN_AXIS = (float)g_set.sunAxis * 3.14159265f / 180.0f;
+    FR_BH_BRIGHT = std::clamp(g_set.bh, 0, 200) / 100.0f; FR_BH_SIZE = std::clamp((!g_set.custom && g_set.preset == 0) ? g_set.bhSizePerf : g_set.bhSize, 10, 120) / 100.0f;   // v2.9.0 (v2.9.2: no preset Desempenho usa bh_size_perf)
+    FR_BH_REFL = std::clamp(g_set.bhRefl, 0, 100) / 100.0f; FR_SPACE_STR = std::clamp(g_set.skyBox, 0, 100) / 100.0f; FR_STAR_N = std::clamp(g_set.stars, 0, 10); FR_STAR_BRIGHT = std::clamp(g_set.starsBright, 0, 200) / 100.0f;   // v2.10.0
+    FR_RAIN_MODE = std::clamp(g_set.rainMode, 0, 2); FR_RAIN_STR = std::clamp(g_set.rainStr, 0, 200) / 100.0f; FR_RAIN_SENS = std::clamp(g_set.rainSens, 1, 100);   // v2.11.0/2.11.1
+    FR_GOD_STR = std::clamp(g_set.godStr, 0, 100) / 100.0f; FR_GOD_TAPS = std::clamp(g_set.godTaps, 8, 48); FR_GOD_RES = std::clamp(g_set.godRes, 15, 50) / 100.0f;   // v2.12.0
+    FR_BH_AZ = (float)g_set.bhAz * 3.14159265f / 180.0f; FR_BH_EL = (float)std::clamp(g_set.bhEl, 5, 85) * 3.14159265f / 180.0f; FR_BH_MODE = std::clamp(g_set.bhMode, 0, 2);
+    FR_RES_SCALE = std::clamp(p.res >= 0 ? p.res : g_set.resScale, 25, 100) / 100.0f; FR_MAX_DIST = (float)std::clamp(g_set.maxDist, 0, 512);   // v2.7.0
+    FR_DIM_MODE = std::clamp(g_set.dimMode, 0, 2); FR_DIM_GAP = std::clamp(g_set.dimGap, 10, 100) / 10.0f;   // v2.8.0
+    g_cloudDirty = true;   // v2.5.0: qualquer ajuste refaz o cache das nuvens de uma vez
+    {   // nuvens: preset (ou manual)
+        CloudPreset c = g_set.cloudCustom
+            ? CloudPreset{ g_set.cloud, 2.6f - g_set.cloudCover * 0.0187f, g_set.cloudScale / 10.0f, g_set.cloudSpeed / 10.0f, g_set.cloudBright / 10.0f, g_set.cloudOct }
+            : kCloudPresets[std::clamp(g_set.cloudPreset, 0, 4)];
+        FR_CLOUD_LAYERS = c.layers; FR_CLOUD_DENS = c.dens; FR_CLOUD_SCALE = c.scale; FR_CLOUD_SPEED = c.speed; FR_CLOUD_BRIGHT = c.bright;
+        FR_CLOUD_OCT = std::clamp(c.oct, 1, 4); FR_CLOUD_SKY = g_set.cloudSky / 100.0f;
+        FR_WATER = std::clamp(g_set.water, 0, 100) / 100.0f; FR_WATER_CLEAR = std::clamp(g_set.waterClear, 0, 100) / 100.0f; FR_WATER_TINT = std::clamp(g_set.waterTint, 0, 90) / 100.0f; FR_WATER_FRES = std::clamp(g_set.waterFres, 0, 100) / 100.0f;
+    }
+}
+
+// pasta do mod = pasta onde está este .so (o nome da pasta é o id do mod)
+static std::string modDir() {
+    Dl_info di;
+    if (!dladdr((void*)&modDir, &di) || !di.dli_fname) return {};
+    std::string p = di.dli_fname; size_t sl = p.find_last_of('/');
+    return sl == std::string::npos ? std::string() : p.substr(0, sl);
+}
+static std::string modIdFromDir() {
+    std::string d = modDir(); size_t sl = d.find_last_of('/');
+    return sl == std::string::npos ? d : d.substr(sl + 1);
+}
+static std::string settingsPath() {
+    std::string d = modDir(); if (d.empty()) return {};
+    d += "/config"; mkdir(d.c_str(), 0755);
+    return d + "/settings.txt";
+}
+static bool parseBool(std::string_view v) {
+    std::string t(v); for (auto& c : t) c = (char)std::tolower((unsigned char)c);
+    return t == "1" || t == "true" || t == "on" || t == "yes";
+}
+static bool parseInt(std::string_view v, int lo, int hi, int& out) {
+    std::string t(v); char* e = nullptr; long x = std::strtol(t.c_str(), &e, 10);
+    if (e == t.c_str()) return false;
+    out = (int)std::clamp<long>(x, lo, hi);
+    return true;
+}
+static bool parseFloat(std::string_view v, float lo, float hi, float& out) {
+    std::string t(v); char* e = nullptr; float x = std::strtof(t.c_str(), &e);
+    if (e == t.c_str()) return false;
+    out = std::clamp(x, lo, hi);
+    return true;
+}
+// aplica uma chave do menu / do arquivo em g_set; devolve true se a chave existe
+static bool setKey(std::string_view k, std::string_view v) {
+    if (k == "preset")        { int x; if (parseInt(v, 0, 2, x)) g_set.preset = x; return true; }
+    if (k == "custom")        { g_set.custom = parseBool(v); return true; }
+    if (k == "strength")      { int x; if (parseInt(v, 0, 100, x)) g_set.strength = x; return true; }
+    if (k == "reflectivity")  { int x; if (parseInt(v, 0, 100, x)) g_set.refl = x; return true; }
+    if (k == "sky")           { int x; if (parseInt(v, 0, 100, x)) g_set.sky = x; return true; }
+    if (k == "steps")         { int x; if (parseInt(v, 8, 48, x)) g_set.steps = x; return true; }
+    if (k == "step_len")      { float x; if (parseFloat(v, 0.04f, 0.60f, x)) g_set.stepLen = x; return true; }
+    if (k == "thickness")     { float x; if (parseFloat(v, 0.30f, 2.00f, x)) g_set.thickness = x; return true; }
+    if (k == "leaf_fill")     { g_set.leaf = parseBool(v); return true; }
+    if (k == "fres")          { int x; if (parseInt(v, 10, 60, x)) g_set.fres = x; return true; }
+    if (k == "probe")         { int x; if (parseInt(v, 0, 100, x)) g_set.probe = x; return true; }
+    if (k == "cloud")         { int x; if (parseInt(v, 1, 10, x)) g_set.cloud = x; return true; }
+    if (k == "cloud_preset")  { int x; if (parseInt(v, 0, 4, x)) g_set.cloudPreset = x; return true; }
+    if (k == "cloud_custom")  { g_set.cloudCustom = parseBool(v); return true; }
+    if (k == "cloud_sky")     { int x; if (parseInt(v, 0, 100, x)) g_set.cloudSky = x; return true; }
+    if (k == "cloud_oct")     { int x; if (parseInt(v, 1, 4, x)) g_set.cloudOct = x; return true; }
+    if (k == "cloud_cover")   { int x; if (parseInt(v, 0, 100, x)) g_set.cloudCover = x; return true; }
+    if (k == "cloud_scale")   { int x; if (parseInt(v, 2, 30, x)) g_set.cloudScale = x; return true; }
+    if (k == "cloud_speed")   { int x; if (parseInt(v, 0, 50, x)) g_set.cloudSpeed = x; return true; }
+    if (k == "cloud_bright")  { int x; if (parseInt(v, 5, 30, x)) g_set.cloudBright = x; return true; }
+    if (k == "cloud_style")   { int x; if (parseInt(v, 0, 1, x)) g_set.cloudStyle = x; return true; }
+    if (k == "water_clarity") { int x; if (parseInt(v, 0, 100, x)) g_set.waterClear = x; return true; }   // chave nova (a antiga "water_clear" salva valia 60)
+    if (k == "water_tint")    { int x; if (parseInt(v, 0, 90, x)) g_set.waterTint = x; return true; }
+    if (k == "water_fres")    { int x; if (parseInt(v, 0, 100, x)) g_set.waterFres = x; return true; }
+    if (k == "water")         { int x; if (parseInt(v, 0, 100, x)) g_set.water = x; return true; }
+    if (k == "sun")           { int x; if (parseInt(v, 0, 200, x)) g_set.sun = x; return true; }
+    if (k == "sun_size")      { int x; if (parseInt(v, 6, 60, x)) g_set.sunSize = x; return true; }
+    if (k == "sun_azim")      { int x; if (parseInt(v, 0, 359, x)) g_set.sunAz = x; return true; }
+    if (k == "sun_elev")      { int x; if (parseInt(v, 5, 85, x)) g_set.sunEl = x; return true; }
+    if (k == "sun_water")     { int x; if (parseInt(v, 0, 100, x)) g_set.sunWater = x; return true; }
+    if (k == "sun_ground")    { int x; if (parseInt(v, 0, 100, x)) g_set.sunGround = x; return true; }
+    if (k == "sun_night")     { g_set.sunNight = parseBool(v); return true; }
+    if (k == "sun_follow")    { g_set.sunFollow = parseBool(v); return true; }
+    if (k == "sun_axis")      { int x; if (parseInt(v, 0, 359, x)) g_set.sunAxis = x; return true; }
+    if (k == "bh")            { int x; if (parseInt(v, 0, 200, x)) g_set.bh = x; return true; }
+    if (k == "bh_size")       { int x; if (parseInt(v, 10, 120, x)) g_set.bhSize = x; return true; }
+    if (k == "bh_azim")       { int x; if (parseInt(v, 0, 359, x)) g_set.bhAz = x; return true; }
+    if (k == "bh_elev")       { int x; if (parseInt(v, 5, 85, x)) g_set.bhEl = x; return true; }
+    if (k == "bh_mode")       { int x; if (parseInt(v, 0, 2, x)) g_set.bhMode = x; return true; }
+    if (k == "bh_size_perf")  { int x; if (parseInt(v, 10, 120, x)) g_set.bhSizePerf = x; return true; }
+    if (k == "bh_refl")       { int x; if (parseInt(v, 0, 100, x)) g_set.bhRefl = x; return true; }
+    if (k == "end_fog" || k == "end_fog_dens") return true;   // v2.10.0: neblina removida; chaves antigas (settings salvos) sao ignoradas
+    if (k == "rain_splash")     { int x; if (parseInt(v, 0, 2, x)) g_set.rainMode = x; return true; }
+    if (k == "godrays")         { int x; if (parseInt(v, 0, 100, x)) g_set.godStr = x; return true; }
+    if (k == "godrays_samples") { int x; if (parseInt(v, 8, 48, x)) g_set.godTaps = x; return true; }
+    if (k == "godrays_res")     { int x; if (parseInt(v, 15, 50, x)) g_set.godRes = x; return true; }
+    if (k == "rain_sens")       { int x; if (parseInt(v, 1, 100, x)) g_set.rainSens = x; return true; }
+    if (k == "rain_splash_str") { int x; if (parseInt(v, 0, 200, x)) g_set.rainStr = x; return true; }
+    if (k == "end_sky")       { int x; if (parseInt(v, 0, 100, x)) g_set.skyBox = x; return true; }
+    if (k == "end_shooting")  { int x; if (parseInt(v, 0, 10, x)) g_set.stars = x; return true; }
+    if (k == "end_shooting_bright") { int x; if (parseInt(v, 0, 200, x)) g_set.starsBright = x; return true; }
+    if (k == "water_sub")     { int x; if (parseInt(v, 0, 1, x)) g_set.waterSub = x; return true; }
+    if (k == "edge")          { int x; if (parseInt(v, 0, 100, x)) g_set.edge = x; return true; }
+    if (k == "env")           { int x; if (parseInt(v, 0, 100, x)) g_set.env = x; return true; }
+    if (k == "leaf_tol")      { int x; if (parseInt(v, 0, 50, x)) g_set.leafTol = x; return true; }
+    if (k == "planar")        { int x; if (parseInt(v, 0, 8, x)) g_set.planar = x; return true; }
+    if (k == "res_scale")     { int x; if (parseInt(v, 25, 100, x)) g_set.resScale = x; return true; }
+    if (k == "max_dist")      { int x; if (parseInt(v, 0, 512, x)) g_set.maxDist = x; return true; }
+    if (k == "wall")          return true;   // v2.14.0: removido (aceita arquivos de config antigos)
+    if (k == "dim_mode")      { int x; if (parseInt(v, 0, 2, x)) g_set.dimMode = x; return true; }
+    if (k == "dim_gap")       { int x; if (parseInt(v, 10, 100, x)) g_set.dimGap = x; return true; }
+    if (k == "mali_fix")      { g_optMaliFix = parseBool(v); return true; }
+    if (k == "alt_hooks")     { g_optAltHooks = parseBool(v); return true; }
+    return false;
+}
+static void loadSettings() {
+    std::string path = settingsPath(); if (path.empty()) return;
+    FILE* f = fopen(path.c_str(), "r"); if (!f) return;
+    char line[256];
+    while (fgets(line, sizeof line, f)) {
+        std::string l = line; while (!l.empty() && (l.back() == '\n' || l.back() == '\r')) l.pop_back();
+        size_t eq = l.find('='); if (eq == std::string::npos) continue;
+        setKey(std::string_view(l).substr(0, eq), std::string_view(l).substr(eq + 1));
+    }
+    fclose(f);
+}
+static void saveSettings() {
+    std::string path = settingsPath(); if (path.empty()) return;
+    FILE* f = fopen(path.c_str(), "w"); if (!f) { LOGI("nao consegui salvar %s", path.c_str()); return; }
+    fprintf(f, "preset=%d\ncustom=%d\nstrength=%d\nreflectivity=%d\nsky=%d\nsteps=%d\nstep_len=%.3f\nthickness=%.3f\nleaf_fill=%d\nplanar=%d\nleaf_tol=%d\nenv=%d\nedge=%d\nprobe=%d\nfres=%d\ncloud=%d\ncloud_cover=%d\ncloud_scale=%d\ncloud_speed=%d\ncloud_bright=%d\ncloud_preset=%d\ncloud_custom=%d\ncloud_sky=%d\ncloud_oct=%d\ncloud_style=%d\nwater=%d\nwater_clarity=%d\nwater_tint=%d\nwater_fres=%d\nsun=%d\nsun_size=%d\nsun_azim=%d\nsun_elev=%d\nsun_water=%d\nsun_ground=%d\nsun_night=%d\nwater_sub=%d\nsun_follow=%d\nsun_axis=%d\nres_scale=%d\nmax_dist=%d\ndim_mode=%d\ndim_gap=%d\nbh=%d\nbh_size=%d\nbh_azim=%d\nbh_elev=%d\nbh_mode=%d\nbh_size_perf=%d\nbh_refl=%d\nend_sky=%d\nend_shooting=%d\nend_shooting_bright=%d\nrain_splash=%d\nrain_splash_str=%d\nrain_sens=%d\ngodrays=%d\ngodrays_samples=%d\ngodrays_res=%d\n",
+            g_set.preset, (int)g_set.custom, g_set.strength, g_set.refl, g_set.sky, g_set.steps, g_set.stepLen, g_set.thickness, (int)g_set.leaf, g_set.planar, g_set.leafTol, g_set.env, g_set.edge, g_set.probe, g_set.fres, g_set.cloud, g_set.cloudCover, g_set.cloudScale, g_set.cloudSpeed, g_set.cloudBright, g_set.cloudPreset, (int)g_set.cloudCustom, g_set.cloudSky, g_set.cloudOct, g_set.cloudStyle, g_set.water, g_set.waterClear, g_set.waterTint, g_set.waterFres, g_set.sun, g_set.sunSize, g_set.sunAz, g_set.sunEl, g_set.sunWater, g_set.sunGround, (int)g_set.sunNight, g_set.waterSub, (int)g_set.sunFollow, g_set.sunAxis, g_set.resScale, g_set.maxDist, g_set.dimMode, g_set.dimGap, g_set.bh, g_set.bhSize, g_set.bhAz, g_set.bhEl, g_set.bhMode, g_set.bhSizePerf, g_set.bhRefl, g_set.skyBox, g_set.stars, g_set.starsBright, g_set.rainMode, g_set.rainStr, g_set.rainSens, g_set.godStr, g_set.godTaps, g_set.godRes);
+    fprintf(f, "mali_fix=%d\nalt_hooks=%d\n", (int)g_optMaliFix, (int)g_optAltHooks);
+    fclose(f);
+}
+
+static void onMenuConfig(std::string_view /*moduleId*/, std::string_view key, std::string_view value) {
+    bool known = setKey(key, value);
+    LOGI("menu: %.*s = %.*s%s", (int)key.size(), key.data(), (int)value.size(), value.data(), known ? "" : "  (chave desconhecida)");
+    if (!known) return;
+    applySettings(); saveSettings();
+    LOGI("aplicado: passos=%d passo=%.2f espessura=%.2f folhas(fill)=%d folhas(tol)=%.1f ambiente=%.2f borda=%.2f probe=%.2f fresnel=%.1f planar=%d forca=%.2f F0=%.2f ceu=%.2f",
+         FR_STEPS, FR_STEP_LEN, FR_THICKNESS, FR_LEAF_FILL, FR_LEAF_TOL, FR_ENV_MIX, FR_EDGE_MIX, FR_PROBE_MIX, FR_FRES_POW, FR_PLANAR_PX, FR_STRENGTH, FR_F0, FR_SKY_STRENGTH);
+}
+// v2.12.6: callbacks dos botoes flutuantes. Rodam na thread de UI; so mexem em g_set/FR_* como o onMenuConfig ja faz.
+static void onUndoButton(std::string_view, pl::modmenu::ButtonEvent, float) {
+    g_set = g_snap; g_optMaliFix = g_snapMali; g_optAltHooks = g_snapAlt;
+    applySettings(); saveSettings();
+    LOGI("botao Undo: ajustes restaurados para o estado de quando o jogo abriu");
+}
+static void onResetButton(std::string_view, pl::modmenu::ButtonEvent, float) {
+    g_set = Settings{}; g_optMaliFix = true; g_optAltHooks = true;
+    applySettings(); saveSettings();
+    LOGI("botao Reset: ajustes voltaram ao padrao de fabrica");
+}
+static void onMenuToggle(std::string_view /*moduleId*/, bool enabled) {
+    g_enabled = enabled;
+    LOGI("menu: modulo %s", enabled ? "ligado" : "desligado");
+}
+
+static std::string fmtF(float v) { char b[32]; snprintf(b, sizeof b, "%.2f", v); return b; }
+
+static bool registerMenu() {
+    if (g_menuRegistered) return true;
+    loadSettings(); applySettings();
+    g_snap = g_set; g_snapMali = g_optMaliFix; g_snapAlt = g_optAltHooks;   // v2.12.6: ponto de retorno do Undo
+    using pl::modmenu::ConfigType;
+    std::string id = modIdFromDir();
+    bool ok = pl::modmenu::ModuleBuilder(kModuleId, "FloorReflect - Reflective Floor")
+        .modId(id)
+        .description("Screen-space floor reflections. Preset: 0 Performance, 1 Balanced, 2 Quality.")
+        .defaultEnabled(true)
+        .onToggle(onMenuToggle)
+        .onConfigChanged(onMenuConfig)
+        .config("preset", "Preset (0 Performance | 1 Balanced | 2 Quality)", ConfigType::SliderInt, std::to_string(g_set.preset), "0", "2")
+        .config("custom", "Manual settings (ignores the preset)", ConfigType::Toggle, g_set.custom ? "true" : "false")
+        .config("strength", "Reflection strength (%)", ConfigType::SliderInt, std::to_string(g_set.strength), "0", "100")
+        .config("reflectivity", "Floor reflectivity (%)", ConfigType::SliderInt, std::to_string(g_set.refl), "0", "100")
+        .config("sky", "Sky reflection (%)", ConfigType::SliderInt, std::to_string(g_set.sky), "0", "100")
+        .config("res_scale", "Reflection resolution (% of screen; 50 = half, 100 = full; lower = lighter)", ConfigType::SliderInt, std::to_string(g_set.resScale), "25", "100")
+        .config("max_dist", "Max reflection distance (blocks; 0 = unlimited; lower = lighter)", ConfigType::SliderInt, std::to_string(g_set.maxDist), "0", "512")
+        .config("dim_mode", "Sun/Clouds per dimension (0 Auto | 1 Always on (Overworld) | 2 Always off (End/Nether))", ConfigType::SliderInt, std::to_string(g_set.dimMode), "0", "2")
+        .config("dim_gap", "Dimension: minimum loading-screen time (s x0.1; 20 = 2 s; raise it if pausing/menus reset the sky, lower it if portals aren't detected)", ConfigType::SliderInt, std::to_string(g_set.dimGap), "10", "100")
+        .config("water_clarity", "Water: transparency (%; 100 = no blue tint, shows the bottom texture)", ConfigType::SliderInt, std::to_string(g_set.waterClear), "0", "100")
+        .config("water_tint", "Water: estimated blue opacity (%; raise if blue is left over, lower if the bottom turns dark/green)", ConfigType::SliderInt, std::to_string(g_set.waterTint), "0", "90")
+        .config("water_fres", "Water: Fresnel (0 = strong reflection with clouds | 100 = grazing angles only)", ConfigType::SliderInt, std::to_string(g_set.waterFres), "0", "100")
+        .config("water", "Water: sky/cloud reflection via Fresnel, no waves (%; 0 = off)", ConfigType::SliderInt, std::to_string(g_set.water), "0", "100")
+        .config("sun", "Sun: brightness (%; 0 = disables the sun, its reflection and the floor one)", ConfigType::SliderInt, std::to_string(g_set.sun), "0", "200")
+        .config("sun_follow", "Sun: follow the game time (you must see the vanilla sun once during the day; after that you can disable the vanilla one)", ConfigType::Toggle, g_set.sunFollow ? "true" : "false")
+        .config("sun_axis", "Sun: path rotation (degrees; change only if the sun rises on the wrong side)", ConfigType::SliderInt, std::to_string(g_set.sunAxis), "0", "359")
+        .config("sun_size", "Sun: size (radius x0.01; 20 ~ vanilla sun; also changes the water glint width and the floor spot)", ConfigType::SliderInt, std::to_string(g_set.sunSize), "6", "60")
+        .config("sun_azim", "Sun: FIXED direction in the world (degrees; only applies with follow off)", ConfigType::SliderInt, std::to_string(g_set.sunAz), "0", "359")
+        .config("sun_elev", "Sun: FIXED height in the sky (degrees; only applies with follow off)", ConfigType::SliderInt, std::to_string(g_set.sunEl), "5", "85")
+        .config("sun_water", "Sun: water reflection (%; Mie glint with waves, stretches at sunset)", ConfigType::SliderInt, std::to_string(g_set.sunWater), "0", "100")
+        .config("sun_ground", "Sun: floor spot (%; round and soft)", ConfigType::SliderInt, std::to_string(g_set.sunGround), "0", "100")
+        .config("sun_night", "Sun: fades at night (follows the sky darkening)", ConfigType::Toggle, g_set.sunNight ? "true" : "false")
+        .config("bh", "Black hole (End): brightness (%; 0 = off)", ConfigType::SliderInt, std::to_string(g_set.bh), "0", "200")
+        .config("bh_mode", "Black hole: when it shows (0 detected End only | 1 any sunless dimension if the End isn't detected | 2 always, for testing)", ConfigType::SliderInt, std::to_string(g_set.bhMode), "0", "2")
+        .config("bh_size", "Black hole: size (radius x0.01 of the whole effect; the black shadow is ~30% of it)", ConfigType::SliderInt, std::to_string(g_set.bhSize), "10", "120")
+        .config("bh_azim", "Black hole: FIXED direction in the world (degrees)", ConfigType::SliderInt, std::to_string(g_set.bhAz), "0", "359")
+        .config("bh_elev", "Black hole: FIXED height in the sky (degrees)", ConfigType::SliderInt, std::to_string(g_set.bhEl), "5", "85")
+        .config("bh_size_perf", "Black hole: size on the Performance preset (radius x0.01; other presets use bh_size)", ConfigType::SliderInt, std::to_string(g_set.bhSizePerf), "10", "120")
+        .config("bh_refl", "Black hole: floor/water reflection (%; 0 = off)", ConfigType::SliderInt, std::to_string(g_set.bhRefl), "0", "100")
+        .config("mali_fix", "Compatibility (Mali GPUs): skip glInvalidateFramebuffer in passes with no draws (Arm erratum 4312758). Turn off to test if it causes black blocks", ConfigType::Toggle, g_optMaliFix ? "true" : "false")
+        .config("alt_hooks", "Compatibility: substitute hooks (OES/EXT/ANGLE variants, swap with damage). Turn off to test if it causes black blocks", ConfigType::Toggle, g_optAltHooks ? "true" : "false")
+        .config("godrays", "God rays: sunbeams (strength %; 0 = off; needs the sun on, daytime in the Overworld)", ConfigType::SliderInt, std::to_string(g_set.godStr), "0", "100")
+        .config("godrays_samples", "God rays: steps per pixel (8..48; fewer = lighter, grainier)", ConfigType::SliderInt, std::to_string(g_set.godTaps), "8", "48")
+        .config("godrays_res", "God rays: resolution (% of screen per axis; 25 = 1/16 of the pixels; lower = lighter)", ConfigType::SliderInt, std::to_string(g_set.godRes), "15", "50")
+        .config("rain_splash", "Rain: ground splashes (0 off | 1 auto: detects rain streaks in the sky | 2 always on, for testing)", ConfigType::SliderInt, std::to_string(g_set.rainMode), "0", "2")
+        .config("rain_sens", "Rain: detection sensitivity from streaks in the sky (1..100; higher = triggers with fewer streaks)", ConfigType::SliderInt, std::to_string(g_set.rainSens), "1", "100")
+        .config("rain_splash_str", "Rain: splash strength (%)", ConfigType::SliderInt, std::to_string(g_set.rainStr), "0", "200")
+        .config("end_sky", "End: space skybox (purple nebula + stars; strength %; 0 = the game's original sky)", ConfigType::SliderInt, std::to_string(g_set.skyBox), "0", "100")
+        .config("end_shooting", "End: shooting stars (how many at once; 0 = off)", ConfigType::SliderInt, std::to_string(g_set.stars), "0", "10")
+        .config("end_shooting_bright", "End: shooting stars brightness (%)", ConfigType::SliderInt, std::to_string(g_set.starsBright), "0", "200")
+        .config("water_sub", "Water: turn off reflections underwater (0 never | 1 on)", ConfigType::SliderInt, std::to_string(g_set.waterSub), "0", "1")
+        .config("fres", "Fresnel: exponent (x0.1; lower = strong reflection up close)", ConfigType::SliderInt, std::to_string(g_set.fres), "10", "60")
+        .config("cloud_preset", "Clouds: preset (0 Off | 1 Light | 2 Balanced | 3 Quality | 4 Ultra)", ConfigType::SliderInt, std::to_string(g_set.cloudPreset), "0", "4")
+        .config("cloud_custom", "Clouds: manual settings (ignores the preset)", ConfigType::Toggle, g_set.cloudCustom ? "true" : "false")
+        .config("cloud_sky", "Clouds in the visible sky (%; 0 = reflection only)", ConfigType::SliderInt, std::to_string(g_set.cloudSky), "0", "100")
+        .config("cloud", "Clouds manual: POM steps (more = more accurate/heavier)", ConfigType::SliderInt, std::to_string(g_set.cloud), "1", "10", "cloud_custom")
+        .config("cloud_cover", "Clouds manual: coverage (%; higher = MORE clouds)", ConfigType::SliderInt, std::to_string(g_set.cloudCover), "0", "100", "cloud_custom")
+        .config("cloud_oct", "Clouds manual: detail octaves (fewer = lighter)", ConfigType::SliderInt, std::to_string(g_set.cloudOct), "1", "4", "cloud_custom")
+        .config("cloud_scale", "Clouds manual: size (x0.1; higher = smaller clouds)", ConfigType::SliderInt, std::to_string(g_set.cloudScale), "2", "30", "cloud_custom")
+        .config("cloud_speed", "Clouds manual: wind speed (x0.1)", ConfigType::SliderInt, std::to_string(g_set.cloudSpeed), "0", "50", "cloud_custom")
+        .config("cloud_bright", "Clouds manual: brightness (x0.1)", ConfigType::SliderInt, std::to_string(g_set.cloudBright), "5", "30", "cloud_custom")
+        .config("probe", "Probe: remember canopy/sky per direction (%)", ConfigType::SliderInt, std::to_string(g_set.probe), "0", "100")
+        .config("edge", "Edge: canopy/sky at the top of the screen (%)", ConfigType::SliderInt, std::to_string(g_set.edge), "0", "100")
+        .config("env", "Ambient: canopy/sky off-screen (%)", ConfigType::SliderInt, std::to_string(g_set.env), "0", "100")
+        .config("steps", "Manual: ray steps", ConfigType::SliderInt, std::to_string(g_set.steps), "8", "48", "custom")
+        .config("step_len", "Manual: first step size", ConfigType::SliderFloat, fmtF(g_set.stepLen), "0.04", "0.60", "custom")
+        .config("thickness", "Manual: thickness", ConfigType::SliderFloat, fmtF(g_set.thickness), "0.30", "2.00", "custom")
+        .config("leaf_fill", "Manual: fill leaf holes (pre-pass, heavy)", ConfigType::Toggle, g_set.leaf ? "true" : "false", "", "", "custom")
+        .registerModule();
+    if (ok && !g_buttonsRegistered) {   // v2.12.6: botoes flutuantes Undo / Reset (ligados ao modulo)
+        bool b1 = pl::modmenu::ButtonBuilder(kBtnUndo, "FloorReflect - Undo")
+            .modId(id).moduleId(kModuleId).label("Undo").androidKeyCode(0)
+            .behavior(pl::modmenu::ButtonBehavior::Click)
+            .onEvent(onUndoButton).registerButton();
+        bool b2 = pl::modmenu::ButtonBuilder(kBtnReset, "FloorReflect - Reset")
+            .modId(id).moduleId(kModuleId).label("Reset").androidKeyCode(0)
+            .behavior(pl::modmenu::ButtonBehavior::Click)
+            .onEvent(onResetButton).registerButton();
+        g_buttonsRegistered = b1 || b2;
+        LOGI("botoes registrados: undo=%d reset=%d", (int)b1, (int)b2);
+    }
+    g_menuRegistered = ok;
+    LOGI("menu registrado=%d id='%s' preset=%d custom=%d", (int)ok, id.c_str(), g_set.preset, (int)g_set.custom);
+    return ok;
+}
+static void unregisterMenu() {
+    if (!g_menuRegistered) return;
+    if (g_buttonsRegistered) { pl::modmenu::unregisterButton(kBtnUndo); pl::modmenu::unregisterButton(kBtnReset); g_buttonsRegistered = false; }
+    pl::modmenu::unregisterModule(kModuleId);
+    g_menuRegistered = false;
+}
+
+// ---------------- registro no preloader ----------------
+// Layout copiado do DynamicShadows: { objeto, load, enable, disable, unload, int = -1 }.
+// (confirmado desmontando o DynamicShadows: o 3o e o 4o callbacks chamam unregisterModule/unhook.)
+struct ModObj {};
+static ModObj g_mod;
+static bool cbLoad(void*)    { install(); return true; }
+static bool cbEnable(void*)  { install(); g_enabled = true; registerMenu(); return true; }
+static bool cbDisable(void*) { g_enabled = false; unregisterMenu(); return true; }
+static bool cbUnload(void*)  { g_enabled = false; unregisterMenu(); return true; }
+struct ModRegistration { void* self; bool (*c0)(void*); bool (*c1)(void*); bool (*c2)(void*); bool (*c3)(void*); int tail; };
+static ModRegistration g_reg = { &g_mod, cbLoad, cbEnable, cbDisable, cbUnload, -1 };
+
+extern "C" __attribute__((visibility("default"))) ModRegistration* PLGetModRegistration() { return &g_reg; }
